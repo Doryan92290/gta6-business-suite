@@ -1,45 +1,37 @@
 {
-  "updated_at": "2026-11-29T22:44:02Z",
+  "updated_at": "2026-11-30T08:43:12Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
     {
-      "url": "https://www.twitch.tv/tminnzy/clip/FineGlutenFreePlumberRedCoat-AohGQY2Z95W_bCXV",
-      "title": "BRO TRIED TO SLIDE CANCEL IN GTA 6 🚗🤣",
-      "creator": "Tminnzy",
-      "views": 60467,
-      "created_at": "2026-11-28T04:12:07Z",
-      "permission": "not_verified"
-    },
-    {
       "url": "https://www.twitch.tv/tminnzy/clip/CrazyAdventurousGrouseBibleThump-OozYPdgpqtNDGgsa",
       "title": "BRO WAS EATING GOOD IN GTA 6 🍽️",
       "creator": "Tminnzy",
-      "views": 10625,
+      "views": 415775,
       "created_at": "2026-11-29T21:55:13Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/buster/clip/FantasticTriangularBeaverStrawBeary-vGcBiUD5vgDQg0bb",
-      "title": "винлайн ww",
-      "creator": "buster",
-      "views": 9754,
-      "created_at": "2026-11-27T23:09:53Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/ohnepixel/clip/LovelyToughQueleaOSfrog-d1IRX5PNl052doOQ",
       "title": "graphic-cards-prices-price-nvidia",
       "creator": "ohnePixel",
-      "views": 5388,
+      "views": 6946,
       "created_at": "2026-11-28T14:53:12Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/rubius/clip/SucculentAdventurousRhinocerosGivePLZ-eCCjHd6niPAxcPw1",
+      "title": "Monsieur Handcock 💀",
+      "creator": "Rubius",
+      "views": 6526,
+      "created_at": "2026-11-28T23:07:59Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/buster/clip/CuteViscousWoodcockBCouch-J9fQAgl83mZ8kZTL",
       "title": "йота",
       "creator": "buster",
-      "views": 5011,
+      "views": 5936,
       "created_at": "2026-11-28T23:40:14Z",
       "permission": "not_verified"
     },
@@ -47,120 +39,128 @@
       "url": "https://www.twitch.tv/zoreee/clip/ApatheticAggressiveMosquitoPMSTwin-BgNaFk2wKrgHK9-g",
       "title": "The Worst Cow Fail in GTA6",
       "creator": "ZoReee",
-      "views": 4205,
+      "views": 4233,
       "created_at": "2026-11-28T22:23:11Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/rubius/clip/SucculentAdventurousRhinocerosGivePLZ-eCCjHd6niPAxcPw1",
-      "title": "Monsieur Handcock 💀",
-      "creator": "Rubius",
-      "views": 4149,
-      "created_at": "2026-11-28T23:07:59Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/adrianachechik_/clip/CourageousCorrectDootWTRuck-ar6VtXbbe8w4tLJg",
-      "title": "DAY 3 GTA | DROPS!! | COOKING | LETS SEE HOW LONG WE CAN PLAY FOR!",
-      "creator": "AdrianaChechik_",
-      "views": 3612,
-      "created_at": "2026-11-28T05:22:18Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/bratishkinoff/clip/ArtisticFitThymeStinkyCheese-VUZfqcY-lZFSkPOA",
       "title": "ого",
       "creator": "bratishkinOFF",
-      "views": 3117,
+      "views": 3349,
       "created_at": "2026-11-28T18:29:10Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/banksatkin/clip/FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n",
-      "title": "GTA6 Cop car glitch",
-      "creator": "BanksAtkin",
-      "views": 2749,
-      "created_at": "2026-11-28T16:08:30Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/ohnepixel/clip/MuddyThankfulHamburgerWOOP-32I2qIowZGpSVcd8",
       "title": "Ohne during his 60-second “breaks”",
       "creator": "ohnePixel",
-      "views": 2657,
+      "views": 3246,
       "created_at": "2026-11-28T17:44:07Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/buster/clip/DeadHeartlessCarrotArgieB8-xilIR2Xa0Lb--BYa",
-      "title": "маджестик",
-      "creator": "buster",
-      "views": 2597,
-      "created_at": "2026-11-28T23:42:26Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/ohnepixel/clip/AnimatedTriumphantMonkeyTwitchRPG-ChAhSNxiNA4_wa9D",
-      "title": "Set influencer on fire and threw her off xD",
-      "creator": "ohnePixel",
-      "views": 2442,
-      "created_at": "2026-11-28T15:59:06Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/joe_bartolozzi/clip/ArbitraryAntediluvianEchidnaTheTarFu-NupzY7-qBLkUeA0U",
       "title": "rough WHAT",
       "creator": "Joe_Bartolozzi",
-      "views": 2429,
+      "views": 3159,
       "created_at": "2026-11-28T20:57:58Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/stormfall33/clip/HonestDelightfulPigeonFeelsBadMan-WDRLOhUsGf1rnD6S",
-      "title": "but first",
-      "creator": "Stormfall33",
-      "views": 2360,
-      "created_at": "2026-11-28T00:38:33Z",
+      "url": "https://www.twitch.tv/buster/clip/DeadHeartlessCarrotArgieB8-xilIR2Xa0Lb--BYa",
+      "title": "маджестик",
+      "creator": "buster",
+      "views": 3144,
+      "created_at": "2026-11-28T23:42:26Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/banksatkin/clip/FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n",
+      "title": "GTA6 Cop car glitch",
+      "creator": "BanksAtkin",
+      "views": 2858,
+      "created_at": "2026-11-28T16:08:30Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/sashagrey/clip/AgitatedResourcefulClipzMau5-KGsyZ3kuzMwMqzm7",
+      "title": "🌴 !DROPS SEE ANY GOOD GIFS? GTA VI DAY 8 !DISCORD 4 FOOD PICS @SASHAGREY",
+      "creator": "sashagrey",
+      "views": 2721,
+      "created_at": "2026-11-29T07:27:06Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/ohnepixel/clip/AnimatedTriumphantMonkeyTwitchRPG-ChAhSNxiNA4_wa9D",
+      "title": "Set influencer on fire and threw her off xD",
+      "creator": "ohnePixel",
+      "views": 2699,
+      "created_at": "2026-11-28T15:59:06Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/buster/clip/RefinedCorrectChickenKeepo-qgoOVws5ujE5oLY1",
       "title": "винлайн WW",
       "creator": "buster",
-      "views": 2142,
+      "views": 2597,
       "created_at": "2026-11-28T23:44:12Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/banksatkin/clip/StupidCooperativeLatteLitFam-tAJFklqhd6dVkqme",
-      "title": "Getting curved by Lucia",
-      "creator": "BanksAtkin",
-      "views": 1994,
-      "created_at": "2026-11-28T20:27:25Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/noiadocentro011/clip/SaltyVictoriousSageStrawBeary-C6_43Tab6ZCfa9kP",
-      "title": "carta lg",
-      "creator": "NoiaDoCentro011",
-      "views": 1968,
-      "created_at": "2026-11-28T00:43:03Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/alekslevo/clip/DeterminedTransparentJalapenoSeemsGood-yef2wTs6TCgC6v49",
-      "title": "Aleks tried asking his chat how to control the fins of the plane while flying",
-      "creator": "AleksLeVO",
-      "views": 1901,
-      "created_at": "2026-11-28T11:44:38Z",
+      "url": "https://www.twitch.tv/rubius/clip/RespectfulEncouragingDragonflyPunchTrees-XCRsR9nN9FGQLrBF",
+      "title": "0_0",
+      "creator": "Rubius",
+      "views": 2409,
+      "created_at": "2026-11-29T23:21:04Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/everybodyh8zlee/clip/SilkyWrongRatSaltBae-H_5yv05SMDQTxryj",
       "title": "Easy Fast Money Bag Glitch / Small Ammount To Test Glitch",
       "creator": "everybodyh8zlee",
-      "views": 1897,
+      "views": 2355,
       "created_at": "2026-11-29T10:56:03Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/sashagrey/clip/PleasantHardSnakeEagleEye-4WJIULH4u70Ewt0r",
+      "title": "Chat typical complains",
+      "creator": "sashagrey",
+      "views": 2055,
+      "created_at": "2026-11-29T23:33:44Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/banksatkin/clip/StupidCooperativeLatteLitFam-tAJFklqhd6dVkqme",
+      "title": "Getting curved by Lucia",
+      "creator": "BanksAtkin",
+      "views": 2023,
+      "created_at": "2026-11-28T20:27:25Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/alekslevo/clip/DeterminedTransparentJalapenoSeemsGood-yef2wTs6TCgC6v49",
+      "title": "Aleks tried asking his chat how to control the fins of the plane while flying",
+      "creator": "AleksLeVO",
+      "views": 1962,
+      "created_at": "2026-11-28T11:44:38Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/azumona/clip/PricklyAuspiciousIcecreamNinjaGrumpy-xewpy9tDPlEfV4a4",
+      "title": "ギャル♡ダンス",
+      "creator": "あずもな",
+      "views": 1850,
+      "created_at": "2026-11-29T02:27:46Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/gotaga/clip/DistinctDeliciousYogurtPartyTime-uHESA-trfpOgTYmB",
+      "title": "x",
+      "creator": "Gotaga",
+      "views": 1818,
+      "created_at": "2026-11-28T13:59:44Z",
       "permission": "not_verified"
     }
   ]
