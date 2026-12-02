@@ -1,166 +1,166 @@
 {
-  "updated_at": "2026-12-01T22:51:21Z",
+  "updated_at": "2026-12-02T21:44:15Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
     {
-      "url": "https://www.twitch.tv/ohnepixel/clip/WildDeliciousStarVoteNay-wqeCzYPrB53PbXMg",
-      "title": "ohnePixel zap",
-      "creator": "ohnePixel",
-      "views": 13391,
-      "created_at": "2026-11-30T14:15:42Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/sashagrey/clip/PleasantHardSnakeEagleEye-4WJIULH4u70Ewt0r",
-      "title": "Chat typical complains",
-      "creator": "sashagrey",
-      "views": 12391,
-      "created_at": "2026-11-29T23:33:44Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/ohnepixel/clip/DaintyEndearingFiddleheadsChocolateRain-DAntBYcGD0dwitB-",
-      "title": "A gatti is a gatii",
-      "creator": "ohnePixel",
-      "views": 10537,
-      "created_at": "2026-11-30T19:28:57Z",
-      "permission": "not_verified"
-    },
-    {
       "url": "https://www.twitch.tv/lilypichu/clip/AbnegateFlaccidVampireBuddhaBar-1gY5cc6NENFtWGma",
       "title": "Lily let her guard down at the worst moment",
       "creator": "lilypichu",
-      "views": 8625,
+      "views": 13486,
       "created_at": "2026-12-01T04:55:55Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/baupenner/clip/ComfortableCutePeppermintPJSalt-1HWGV4GIcMRsfTd5",
-      "title": "OMG der Reifen 😂",
-      "creator": "BauPenner",
-      "views": 8331,
-      "created_at": "2026-11-30T11:14:19Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/nickeh30/clip/MushyRamshackleWaterFunRun-Fztfk7M2t1maMZyc",
-      "title": "NickEh30's thoughts on GTA 6 after completing it in 128 hours",
-      "creator": "NickEh30",
-      "views": 6482,
-      "created_at": "2026-11-30T02:55:49Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/rubius/clip/RespectfulEncouragingDragonflyPunchTrees-XCRsR9nN9FGQLrBF",
-      "title": "0_0",
-      "creator": "Rubius",
-      "views": 5929,
-      "created_at": "2026-11-29T23:21:04Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/zoreee/clip/SuccessfulCautiousBeanLitty-hAxxx4q0_07rraVq",
-      "title": "Why Didn't She Stop!!!?",
-      "creator": "ZoReee",
-      "views": 4917,
-      "created_at": "2026-11-30T12:26:44Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/cohhcarnage/clip/EsteemedSolidShallotWTRuck-GDvzgs-S8UKJYe2C",
       "title": "Cohh witnesses the most Florida Man moment in GTA 6",
       "creator": "CohhCarnage",
-      "views": 4039,
+      "views": 9698,
       "created_at": "2026-12-01T16:03:35Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/sashagrey/clip/ShakingMuddyJaguarDoubleRainbow-i5E6NlP0ubtAFdjj",
-      "title": "Another earthquake",
-      "creator": "sashagrey",
-      "views": 3769,
-      "created_at": "2026-11-30T00:04:34Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/ironmouse/clip/NurturingNastyOilUncleNox-lQuORqwPuYP08MN3",
-      "title": "Ironmouse encountered a creepy ghost in GTA 6",
-      "creator": "ironmouse",
-      "views": 3602,
-      "created_at": "2026-11-30T10:39:04Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/yourragegaming/clip/ClearSpunkyJamYouWHY-KqvYnFHRsAlN6nld",
-      "title": "😭😭😭",
-      "creator": "yourragegaming",
-      "views": 3170,
-      "created_at": "2026-11-30T10:47:36Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/avoidingthepuddle/clip/SolidTrappedOtterDoubleRainbow-PyZxLsgT3nfS2fFG",
-      "title": "Average Florida incident",
-      "creator": "AvoidingThePuddle",
-      "views": 3081,
-      "created_at": "2026-11-30T01:47:05Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/chloeyummyyy/clip/SmellyHardCrabKappaPride-ltjnMUTJWLcKNa3m",
-      "title": "Chloe a Victim of GTA! LUL",
-      "creator": "Chloeyummyyy",
-      "views": 2777,
-      "created_at": "2026-11-30T07:40:41Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/happydies/clip/NiceBashfulAlbatrossOSsloth-wlaz4H8tGS1f0mUh",
-      "title": "Сайлент хилл",
-      "creator": "HappyDies",
-      "views": 2764,
-      "created_at": "2026-11-30T18:57:15Z",
+      "url": "https://www.twitch.tv/kashi_neko/clip/ShortPatientHerringBatChest-UQ2gF-IZUps8Nko-",
+      "title": "気のせいじゃない1回転",
+      "creator": "かしわねこ",
+      "views": 6013,
+      "created_at": "2026-12-01T03:08:11Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/alanzoka/clip/CrazyUgliestBeaverBIRB-GE-QzcN_d3hMhAra",
       "title": "A praia da galeta oficial :0",
       "creator": "alanzoka",
-      "views": 2737,
+      "views": 5507,
       "created_at": "2026-12-01T01:02:49Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/baupenner/clip/ArtsyFamousWoodcockSquadGoals-SkQ46ITjyzqTGraR",
-      "title": "Hat Boom gemacht 🤣",
+      "url": "https://www.twitch.tv/rubius/clip/TriumphantFlaccidToothSSSsss-Ug4FPNPz8F3kUmSC",
+      "title": "NIKO BELLIC GTA 6 :O",
+      "creator": "Rubius",
+      "views": 4281,
+      "created_at": "2026-12-01T19:58:16Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/bratishkinoff/clip/SneakyHyperBaconPMSTwin-A9ecCY5_e18GAh0J",
+      "title": "Про релиз на ПК",
+      "creator": "bratishkinOFF",
+      "views": 3788,
+      "created_at": "2026-12-01T14:43:28Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/baupenner/clip/GleamingObliviousMonkeyTheThing-fdUiWSxpVxNNK3Si",
+      "title": "Kein sprung klappt 😅",
       "creator": "BauPenner",
-      "views": 2372,
-      "created_at": "2026-11-30T11:26:02Z",
+      "views": 3243,
+      "created_at": "2026-12-01T13:18:34Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/ohnepixel/clip/SmellyDrabPeachCurseLit--S6KLSkD5DpJaMZi",
-      "title": "arrow",
+      "url": "https://www.twitch.tv/bratishkinoff/clip/TenderRamshackleSandpiperPMSTwin-pNRa3ZoTtSqUDFQJ",
+      "title": "Прыжок веры GTA6",
+      "creator": "bratishkinOFF",
+      "views": 2782,
+      "created_at": "2026-12-01T15:47:57Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/ohnepixel/clip/HeadstrongSmilingChickpeaDancingBanana-AVYBurKX1mjFOYyA",
+      "title": "viewer unboxing kid baby pregnant",
       "creator": "ohnePixel",
-      "views": 2331,
-      "created_at": "2026-11-30T13:58:20Z",
+      "views": 2775,
+      "created_at": "2026-12-01T13:45:09Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/josie5297/clip/KnottyAffluentSardineTinyFace-nfJBMfcat-_ieTFK",
-      "title": "我第一次看這麼大的",
-      "creator": "喬希啊",
-      "views": 2300,
-      "created_at": "2026-11-30T12:38:42Z",
+      "url": "https://www.twitch.tv/swagg/clip/MoistNaiveSrirachaYouWHY-oknSoFkYE3OIWJaS",
+      "title": "dont drive slow",
+      "creator": "Swagg",
+      "views": 2677,
+      "created_at": "2026-11-30T21:45:48Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/sashagrey/clip/FaintBumblingRuffTakeNRG-UaP9XrSH5kf0ULJt",
-      "title": "Lag",
-      "creator": "sashagrey",
-      "views": 2199,
-      "created_at": "2026-11-30T20:13:41Z",
+      "url": "https://www.twitch.tv/cellbit/clip/AgreeableKindSquidPipeHype-B-Fnttt9JRVOvRZs",
+      "title": "Canto direito da tela",
+      "creator": "Cellbit",
+      "views": 2588,
+      "created_at": "2026-12-01T03:35:36Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/saber2080/clip/ExuberantHonorableArmadilloOneHand-tJ26EmIkuvt8eG1Z",
+      "title": "SABER'S INPIRATIONAL BIRTHDAY SPEECH GETS SH*T AND N*T*ED ON AS HE LOSES VIEWERS AFTER",
+      "creator": "saber2080",
+      "views": 2479,
+      "created_at": "2026-12-02T14:35:50Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/bratishkinoff/clip/TardyTiredBurritoPartyTime-17uBx8ggSNENL2w9",
+      "title": "ПРО GTA VI НА ПК (запомним)",
+      "creator": "bratishkinOFF",
+      "views": 2262,
+      "created_at": "2026-12-01T14:45:34Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/domingo/clip/ResilientCorrectCaribouTheThing-zEbU-dJ4V4MgnBRD",
+      "title": "GOAT",
+      "creator": "Domingo",
+      "views": 2104,
+      "created_at": "2026-12-01T12:54:50Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/joe_bartolozzi/clip/CuriousVictoriousTapirKeepo-pizs9ZdMzfs9s_R1",
+      "title": "ron ?",
+      "creator": "Joe_Bartolozzi",
+      "views": 2060,
+      "created_at": "2026-11-30T23:47:37Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/missmikkaa/clip/SuspiciousElatedPenguinPlanking-pJNaZm9CfHNqD3VF",
+      "title": "Gravity did it",
+      "creator": "MissMikkaa",
+      "views": 1768,
+      "created_at": "2026-11-30T22:01:30Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/bratishkinoff/clip/CrispyGenerousLEDCoolCat-bD1qkjVJo9BqRp1M",
+      "title": "УБЕРИ ТЕЛИФОН",
+      "creator": "bratishkinOFF",
+      "views": 1761,
+      "created_at": "2026-12-01T15:17:21Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/behzinga/clip/ObliviousSaltyJackalBibleThump-iKZU5bL5RlWGkw44",
+      "title": "🔥 GTA VI IS HERE 🔥 CHAPTER 4 - 77% 🔥 BEHZINGA FROM THE SIDEMEN BTW 🔥 GAMER OF THE YEAR RIGHT HERE 🔥",
+      "creator": "Behzinga",
+      "views": 1672,
+      "created_at": "2026-11-30T23:24:35Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/rubius/clip/DelightfulFastJamPJSugar-fn1p2YajShJ3rrI2",
+      "title": "WILSOOOOOOOON",
+      "creator": "Rubius",
+      "views": 1597,
+      "created_at": "2026-12-01T21:50:03Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/eliasn97/clip/CuriousTenderWrenchTakeNRG-gTKiyg7OzLdsBpnd",
+      "title": "psychogella in seiner reinsten form",
+      "creator": "eliasn97",
+      "views": 1561,
+      "created_at": "2026-12-01T22:26:59Z",
       "permission": "not_verified"
     }
   ]
