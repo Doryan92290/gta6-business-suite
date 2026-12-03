@@ -1,4 +1,4 @@
-# Veille Rockstar — 2026-12-02 02:28 UTC
+# Veille Rockstar — 2026-12-03 07:19 UTC
 
 **À vérifier manuellement. Aucun article publié automatiquement.**
 
