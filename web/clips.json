@@ -1,37 +1,37 @@
 {
-  "updated_at": "2026-12-04T01:14:13Z",
+  "updated_at": "2026-12-04T13:54:56Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
     {
-      "url": "https://www.twitch.tv/tminnzy/clip/VibrantNimbleWaterYee-aH3xBYrZGykbjCwi",
-      "title": "BRO MADE BENCH PRESSING SOUND FREAKY 🫣",
-      "creator": "Tminnzy",
-      "views": 100919,
-      "created_at": "2026-12-02T04:02:30Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/sashagrey/clip/InquisitiveFuriousChamoisPeteZarollTie-GYTSpU5I6V83EEbI",
-      "title": "Where Sasha learn to type?",
-      "creator": "sashagrey",
-      "views": 10107,
-      "created_at": "2026-12-02T06:05:00Z",
+      "url": "https://www.twitch.tv/dragonboba_vt/clip/ColdTalentedDogAMPTropPunch-Ur10fxQY-mhjU3Wy",
+      "title": "flip flop girl",
+      "creator": "dragonboba_vt",
+      "views": 44974,
+      "created_at": "2026-12-03T22:28:49Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/illojuan/clip/TubularFragileCourgetteKeepo-zSl_OCyUVWfYAe6B",
       "title": "VOY",
       "creator": "IlloJuan",
-      "views": 9534,
+      "views": 12380,
       "created_at": "2026-12-02T21:25:13Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/bratishkinoff/clip/BetterHeadstrongToothRaccAttack-IR4_1LRFYixQAKB-",
+      "title": "вот тот рык",
+      "creator": "bratishkinOFF",
+      "views": 9120,
+      "created_at": "2026-12-02T18:02:05Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/aryssa614/clip/ClumsyAmusedBurritoKappaClaus--aSGGrU-NWuGkC65",
       "title": "Price of being kind",
       "creator": "Aryssa614",
-      "views": 5393,
+      "views": 8931,
       "created_at": "2026-12-02T17:03:48Z",
       "permission": "not_verified"
     },
@@ -39,7 +39,7 @@
       "url": "https://www.twitch.tv/ohnepixel/clip/ClearSpoopyPartridgeTooSpicy-OcHiMe6OjZVqykq5",
       "title": "Girl GTA real life realization",
       "creator": "ohnePixel",
-      "views": 3619,
+      "views": 4763,
       "created_at": "2026-12-02T14:17:16Z",
       "permission": "not_verified"
     },
@@ -47,15 +47,23 @@
       "url": "https://www.twitch.tv/realkatieb/clip/HonestYawningWormFeelsBadMan-P2IV7Jd1iwAWaqJZ",
       "title": "GIMMIE SUM",
       "creator": "RealKatieB",
-      "views": 3402,
+      "views": 4250,
       "created_at": "2026-12-02T22:35:47Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/banda_chosuke/clip/ResourcefulFrailRedpandaUWot-CKDPxTKBo011luLE",
+      "title": "SHOW TIMEといこうか",
+      "creator": "番田長助",
+      "views": 3888,
+      "created_at": "2026-12-03T15:51:42Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/rubius/clip/SoftCreativeCaterpillarStrawBeary-dDUWIp3Ieu_BpArI",
       "title": "GOTY",
       "creator": "Rubius",
-      "views": 3314,
+      "views": 3587,
       "created_at": "2026-12-02T18:16:41Z",
       "permission": "not_verified"
     },
@@ -63,104 +71,96 @@
       "url": "https://www.twitch.tv/saber2080/clip/ExuberantHonorableArmadilloOneHand-tJ26EmIkuvt8eG1Z",
       "title": "SABER'S INPIRATIONAL BIRTHDAY SPEECH GETS SH*T AND N*T*ED ON AS HE LOSES VIEWERS AFTER",
       "creator": "saber2080",
-      "views": 2936,
+      "views": 3008,
       "created_at": "2026-12-02T14:35:50Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/sashagrey/clip/TastyGenerousSageGOWSkull-arsbX5aw_7EnI4KI",
-      "title": "🌴 !DROPS THUMB IN THUMB OUT GTA VI DAY 10 @SASHAGREY || !PATREON",
-      "creator": "sashagrey",
-      "views": 2816,
-      "created_at": "2026-12-02T08:13:16Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/ohnepixel/clip/ColorfulAliveCroissantSoonerLater-8Ub3YH006J6HQH5M",
-      "title": "OhnePixel's thoughts on GTA 6 after completing it in 110 hours",
-      "creator": "ohnePixel",
-      "views": 2367,
-      "created_at": "2026-12-02T21:10:47Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/voodoosh/clip/BoredInnocentMushroomGingerPower-b9u4sgb1yg2nZLOz",
-      "title": "Хочу такие игрушки",
-      "creator": "VooDooSh",
-      "views": 2326,
-      "created_at": "2026-12-02T02:06:01Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/illojuan/clip/ImpossiblePiliableMooseTBCheesePull-RWTEwH7bft2hqJ_C",
-      "title": "scarface",
-      "creator": "IlloJuan",
-      "views": 2314,
-      "created_at": "2026-12-02T23:43:42Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/bratishkinoff/clip/BetterHeadstrongToothRaccAttack-IR4_1LRFYixQAKB-",
-      "title": "вот тот рык",
-      "creator": "bratishkinOFF",
-      "views": 2134,
-      "created_at": "2026-12-02T18:02:05Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/alanzoka/clip/SassyCharmingCrabRaccAttack-EqOKbBLE7zcA_VsA",
-      "title": "F UBER?",
-      "creator": "alanzoka",
-      "views": 2000,
-      "created_at": "2026-12-02T20:52:48Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/sashagrey/clip/PlainFrailSharkYouWHY-3IvdG5JZHj_Gfs-T",
-      "title": "You know that YT chat...",
-      "creator": "sashagrey",
-      "views": 1818,
-      "created_at": "2026-12-02T12:03:27Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/punkcafe/clip/BetterSpunkyHornetArgieB8-S8p2EbI7yy7E3FqQ",
-      "title": "A typical day in the US.",
-      "creator": "PunkCafe",
-      "views": 1753,
-      "created_at": "2026-12-02T16:46:39Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/montanablack88/clip/CharmingCovertOstrichNononoCat-Sfasul2RdNPiha7c",
-      "title": "schulden",
-      "creator": "MontanaBlack88",
-      "views": 1746,
-      "created_at": "2026-12-03T08:12:54Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/aryssa614/clip/GiftedOddShrimpBrokeBack-HbFvm14GM04g4dOE",
       "title": "cute dogo",
       "creator": "Aryssa614",
-      "views": 1680,
+      "views": 2799,
       "created_at": "2026-12-02T17:15:38Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/happydies/clip/ScrumptiousSpinelessEggplantTheTarFu-SnY0Lutg47-Qfcue",
-      "title": "Дерево любви",
-      "creator": "HappyDies",
-      "views": 1634,
-      "created_at": "2026-12-03T17:59:18Z",
+      "url": "https://www.twitch.tv/illojuan/clip/ImpossiblePiliableMooseTBCheesePull-RWTEwH7bft2hqJ_C",
+      "title": "scarface",
+      "creator": "IlloJuan",
+      "views": 2763,
+      "created_at": "2026-12-02T23:43:42Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/ohnepixel/clip/ColorfulAliveCroissantSoonerLater-8Ub3YH006J6HQH5M",
+      "title": "OhnePixel's thoughts on GTA 6 after completing it in 110 hours",
+      "creator": "ohnePixel",
+      "views": 2621,
+      "created_at": "2026-12-02T21:10:47Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/liang_0714/clip/MoldyNastyTubersPunchTrees-_-NTPuBbWt6UX4VL",
+      "title": "加密語言狂罵!!",
+      "creator": "小亮",
+      "views": 2582,
+      "created_at": "2026-12-03T10:22:20Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/montanablack88/clip/CharmingCovertOstrichNononoCat-Sfasul2RdNPiha7c",
+      "title": "schulden",
+      "creator": "MontanaBlack88",
+      "views": 2548,
+      "created_at": "2026-12-03T08:12:54Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/alanzoka/clip/SassyCharmingCrabRaccAttack-EqOKbBLE7zcA_VsA",
+      "title": "F UBER?",
+      "creator": "alanzoka",
+      "views": 2431,
+      "created_at": "2026-12-02T20:52:48Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/veesylva/clip/BadSneakyGarageNerfBlueBlaster-Df7AS2BFt2A7Yz8a",
+      "title": "Dayum",
+      "creator": "VeeSylva",
+      "views": 2256,
+      "created_at": "2026-12-03T19:48:04Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/ohnepixel/clip/MotionlessNeighborlyWaffleDatSheffy-dmv0PqajFxfJGaGY",
       "title": "60 year of age",
       "creator": "ohnePixel",
-      "views": 1576,
+      "views": 2097,
       "created_at": "2026-12-02T14:28:19Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/punkcafe/clip/BetterSpunkyHornetArgieB8-S8p2EbI7yy7E3FqQ",
+      "title": "A typical day in the US.",
+      "creator": "PunkCafe",
+      "views": 2055,
+      "created_at": "2026-12-02T16:46:39Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/aryssa614/clip/MistyCrispyLEDYouDontSay-VcokIyoTM3hMBCtu",
+      "title": "door to the face",
+      "creator": "Aryssa614",
+      "views": 2023,
+      "created_at": "2026-12-02T17:23:36Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/emiru/clip/ObliqueSpeedyMangetoutOSfrog-a2uSlalZx1trvv0T",
+      "title": "?",
+      "creator": "Emiru",
+      "views": 2017,
+      "created_at": "2026-12-03T10:15:31Z",
       "permission": "not_verified"
     }
   ]
