@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T23:20:49Z",
+  "updated_at": "2026-12-05T08:03:18Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
@@ -7,7 +7,7 @@
       "url": "https://www.twitch.tv/dragonboba_vt/clip/ColdTalentedDogAMPTropPunch-Ur10fxQY-mhjU3Wy",
       "title": "flip flop girl",
       "creator": "dragonboba_vt",
-      "views": 79549,
+      "views": 101352,
       "created_at": "2026-12-03T22:28:49Z",
       "permission": "not_verified"
     },
@@ -15,7 +15,7 @@
       "url": "https://www.twitch.tv/veesylva/clip/BadSneakyGarageNerfBlueBlaster-Df7AS2BFt2A7Yz8a",
       "title": "Dayum",
       "creator": "VeeSylva",
-      "views": 7330,
+      "views": 11359,
       "created_at": "2026-12-03T19:48:04Z",
       "permission": "not_verified"
     },
@@ -23,7 +23,7 @@
       "url": "https://www.twitch.tv/banda_chosuke/clip/ResourcefulFrailRedpandaUWot-CKDPxTKBo011luLE",
       "title": "SHOW TIMEといこうか",
       "creator": "番田長助",
-      "views": 5158,
+      "views": 6405,
       "created_at": "2026-12-03T15:51:42Z",
       "permission": "not_verified"
     },
@@ -31,95 +31,71 @@
       "url": "https://www.twitch.tv/liang_0714/clip/MoldyNastyTubersPunchTrees-_-NTPuBbWt6UX4VL",
       "title": "加密語言狂罵!!",
       "creator": "小亮",
-      "views": 3699,
+      "views": 4623,
       "created_at": "2026-12-03T10:22:20Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/illojuan/clip/ImpossiblePiliableMooseTBCheesePull-RWTEwH7bft2hqJ_C",
-      "title": "scarface",
-      "creator": "IlloJuan",
-      "views": 3504,
-      "created_at": "2026-12-02T23:43:42Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/emiru/clip/ObliqueSpeedyMangetoutOSfrog-a2uSlalZx1trvv0T",
       "title": "?",
       "creator": "Emiru",
-      "views": 3126,
+      "views": 4263,
       "created_at": "2026-12-03T10:15:31Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/kashi_neko/clip/ExquisiteScaryBubbleteaBuddhaBar-AaCG08dc63daRZvZ",
+      "title": "バグって飛び跳ねる納品予定の車",
+      "creator": "かしわねこ",
+      "views": 3316,
+      "created_at": "2026-12-03T12:53:57Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/montanablack88/clip/CharmingCovertOstrichNononoCat-Sfasul2RdNPiha7c",
       "title": "schulden",
       "creator": "MontanaBlack88",
-      "views": 3066,
+      "views": 3179,
       "created_at": "2026-12-03T08:12:54Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/adrianachechik_/clip/CleverPlumpZucchiniCeilingCat-NQD_JZAlS2xrTBrb",
-      "title": "DAY 4 CH #1 GTA VI [PS5 Pro] | DROPS!! | SICK TODAY",
-      "creator": "AdrianaChechik_",
-      "views": 2850,
-      "created_at": "2026-12-03T02:36:31Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/sashagrey/clip/ClumsyJazzyPanDxCat-RuXJvnhgu8MmP_Db",
-      "title": "🌴 !DROPS 🌴 FAV GIF LATELY? GTA VI DAY 11 @SASHAGREY || !PATREON",
-      "creator": "sashagrey",
-      "views": 2541,
-      "created_at": "2026-12-03T03:41:42Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/illojuan/clip/CovertSquareJackalJonCarnage-Ci6XY7eKo7jlrzgo",
-      "title": "gore D:",
-      "creator": "IlloJuan",
-      "views": 2505,
-      "created_at": "2026-12-03T01:37:33Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/happydies/clip/ScrumptiousSpinelessEggplantTheTarFu-SnY0Lutg47-Qfcue",
-      "title": "Дерево любви",
-      "creator": "HappyDies",
-      "views": 2309,
-      "created_at": "2026-12-03T17:59:18Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/acie/clip/EncouragingPrettyWaspKappa-txocnxw6TRBu5RiY",
-      "title": "\"I will not get sidetracked\" - Couldnt even make it in the car",
-      "creator": "Acie",
-      "views": 2258,
-      "created_at": "2026-12-03T03:48:22Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/bratishkinoff/clip/SpotlessHonestPancakeDoggo-33ebRn6sFbEvXz50",
-      "title": "НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки",
-      "creator": "bratishkinOFF",
-      "views": 2257,
-      "created_at": "2026-12-03T16:30:32Z",
+      "url": "https://www.twitch.tv/voodoosh/clip/AltruisticPunchyAntBudBlast-7YXYLblkmsJjp3i5",
+      "title": "че с онлайном? - ответ",
+      "creator": "VooDooSh",
+      "views": 2968,
+      "created_at": "2026-12-04T01:09:21Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/swagg/clip/TenaciousBoldStingrayKevinTurtle-5ILYbQwk3c3YpWEo",
       "title": "bro",
       "creator": "Swagg",
-      "views": 2178,
+      "views": 2524,
       "created_at": "2026-12-03T20:50:07Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/happydies/clip/ScrumptiousSpinelessEggplantTheTarFu-SnY0Lutg47-Qfcue",
+      "title": "Дерево любви",
+      "creator": "HappyDies",
+      "views": 2433,
+      "created_at": "2026-12-03T17:59:18Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/bratishkinoff/clip/SpotlessHonestPancakeDoggo-33ebRn6sFbEvXz50",
+      "title": "НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки",
+      "creator": "bratishkinOFF",
+      "views": 2392,
+      "created_at": "2026-12-03T16:30:32Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/liang_0714/clip/SparklyAffluentPartridgePanicVis-bnnPPBgdWYElFR_F",
       "title": "假吵架真調情",
       "creator": "小亮",
-      "views": 2040,
+      "views": 2385,
       "created_at": "2026-12-03T10:29:10Z",
       "permission": "not_verified"
     },
@@ -127,40 +103,64 @@
       "url": "https://www.twitch.tv/stray228/clip/GlamorousNiceParrotAMPEnergyCherry-uS4evvHPs6nXjFRu",
       "title": "ОХОТНИК",
       "creator": "Stray228",
-      "views": 1939,
+      "views": 2340,
       "created_at": "2026-12-03T21:32:23Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/baupenner/clip/AdventurousFamousNeanderthalKippa-mXCTiENCK3-xM8Cz",
-      "title": "Will die Geld haben 🤣",
-      "creator": "BauPenner",
-      "views": 1937,
-      "created_at": "2026-12-03T12:39:40Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/baupenner/clip/MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV",
-      "title": "Sowas können Autos auch ? 🤣",
-      "creator": "BauPenner",
-      "views": 1683,
-      "created_at": "2026-12-04T13:14:08Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/sypherpk/clip/ExuberantAgileLadiesSoBayed-hpLCAOhuqCbYE8dl",
       "title": "lucia hand",
       "creator": "SypherPK",
-      "views": 1673,
+      "views": 2201,
       "created_at": "2026-12-03T14:06:37Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/hasanabi/clip/AntsyPlacidMangetoutMrDestructoid-UAGBi8h9ou6Oe9Sb",
-      "title": "POOL SHARK HASAN",
-      "creator": "HasanAbi",
-      "views": 1664,
-      "created_at": "2026-12-03T02:09:55Z",
+      "url": "https://www.twitch.tv/baupenner/clip/MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV",
+      "title": "Sowas können Autos auch ? 🤣",
+      "creator": "BauPenner",
+      "views": 2061,
+      "created_at": "2026-12-04T13:14:08Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/baupenner/clip/AdventurousFamousNeanderthalKippa-mXCTiENCK3-xM8Cz",
+      "title": "Will die Geld haben 🤣",
+      "creator": "BauPenner",
+      "views": 1971,
+      "created_at": "2026-12-03T12:39:40Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/maximilian_dood/clip/ShortImpossibleKittenGrammarKing-eFPUVxORPg30kX5_",
+      "title": "random ass hit and run",
+      "creator": "Maximilian_DOOD",
+      "views": 1716,
+      "created_at": "2026-12-04T09:36:57Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/voodoosh/clip/TalentedCredulousCurrySpicyBoy-3e1n7VLhbSNDAeH_",
+      "title": "Погоняем?",
+      "creator": "VooDooSh",
+      "views": 1668,
+      "created_at": "2026-12-03T22:12:38Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/missmikkaa/clip/ThoughtfulSpoopyCrabsTTours-3JQONv7qX_CzWixE",
+      "title": "How to be a professional, with MissMikkaa.",
+      "creator": "MissMikkaa",
+      "views": 1637,
+      "created_at": "2026-12-03T17:58:30Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/bratishkinoff/clip/ToughCutePlumTF2John-iF7OfHrtPAP1b1dy",
+      "title": "опа",
+      "creator": "bratishkinOFF",
+      "views": 1617,
+      "created_at": "2026-12-03T14:05:21Z",
       "permission": "not_verified"
     }
   ]
