@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:46:38Z",
+  "updated_at": "2026-12-06T13:42:26Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
@@ -7,39 +7,55 @@
       "url": "https://www.twitch.tv/cohhcarnage/clip/CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z",
       "title": "Cohh absolutely LOST it after meeting this Cyclist",
       "creator": "CohhCarnage",
-      "views": 16509,
+      "views": 22316,
       "created_at": "2026-12-05T14:03:24Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/baupenner/clip/MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV",
-      "title": "Sowas können Autos auch ? 🤣",
-      "creator": "BauPenner",
-      "views": 7013,
-      "created_at": "2026-12-04T13:14:08Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/maximilian_dood/clip/ShortImpossibleKittenGrammarKing-eFPUVxORPg30kX5_",
-      "title": "random ass hit and run",
-      "creator": "Maximilian_DOOD",
-      "views": 3522,
-      "created_at": "2026-12-04T09:36:57Z",
+      "url": "https://www.twitch.tv/yaritaiji/clip/FamousFurtiveGerbilBuddhaBar-BUE95TjMC7lx02P-",
+      "title": "StylishNoob...いや 銀色の稲妻",
+      "creator": "たいじ_たいちゃんねる",
+      "views": 10009,
+      "created_at": "2026-12-05T08:26:51Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/swagg/clip/ExcitedCrypticBobaBrokeBack-ULP6sHcVglAVYeDA",
       "title": "is he immortal",
       "creator": "Swagg",
-      "views": 3009,
+      "views": 3793,
       "created_at": "2026-12-04T22:55:17Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/missmikkaa/clip/SpeedyEasyGrouseCclamChamp-FR4YG5sUnmYtG4Sh",
+      "title": "MissMikkaa in \"The Great Escape\"",
+      "creator": "MissMikkaa",
+      "views": 2687,
+      "created_at": "2026-12-04T15:23:43Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/illojuan/clip/AbnegatePlainCakeThunBeast-j3MTfQwFp6s4RhU_",
+      "title": "LUCÍA",
+      "creator": "IlloJuan",
+      "views": 2548,
+      "created_at": "2026-12-05T21:33:44Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/baupenner/clip/BlatantRelatedClamCclamChamp-yUQUvnZggR58gqek",
+      "title": "Endlich einen Raketenwerfer 😂",
+      "creator": "BauPenner",
+      "views": 2372,
+      "created_at": "2026-12-05T09:12:29Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/saber2080/clip/ObservantFriendlyDragonflyTBTacoLeft-med0X354WtI0uMBu",
       "title": "KATNISS EVERDEEN THE GIRL ON FIRE",
       "creator": "saber2080",
-      "views": 2179,
+      "views": 2296,
       "created_at": "2026-12-05T08:51:06Z",
       "permission": "not_verified"
     },
@@ -47,120 +63,104 @@
       "url": "https://www.twitch.tv/saber2080/clip/BloodyRealHamsterCeilingCat-VwnaIVB6y2rn5pID",
       "title": "killing petite asian woman before covid spreads to save humanity",
       "creator": "saber2080",
-      "views": 1975,
+      "views": 2208,
       "created_at": "2026-12-05T06:58:52Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/yaritaiji/clip/FamousFurtiveGerbilBuddhaBar-BUE95TjMC7lx02P-",
-      "title": "StylishNoob...いや 銀色の稲妻",
-      "creator": "たいじ_たいちゃんねる",
-      "views": 1936,
-      "created_at": "2026-12-05T08:26:51Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/baupenner/clip/AmorphousTameGrassLitty-NNGJae7HS6l-XO04",
-      "title": "Vollgas auf der Autobahn 🤣",
-      "creator": "BauPenner",
-      "views": 1857,
-      "created_at": "2026-12-04T13:21:34Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/missmikkaa/clip/SpeedyEasyGrouseCclamChamp-FR4YG5sUnmYtG4Sh",
-      "title": "MissMikkaa in \"The Great Escape\"",
-      "creator": "MissMikkaa",
-      "views": 1804,
-      "created_at": "2026-12-04T15:23:43Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/dumpert/clip/AnnoyingHilariousWeaselCharlietheUnicorn-Sh7Ka2VZLR7La4EF",
       "title": "KEKW K E K W",
       "creator": "Dumpert",
-      "views": 1781,
+      "views": 2074,
       "created_at": "2026-12-04T14:07:21Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/baupenner/clip/BlatantRelatedClamCclamChamp-yUQUvnZggR58gqek",
-      "title": "Endlich einen Raketenwerfer 😂",
-      "creator": "BauPenner",
-      "views": 1706,
-      "created_at": "2026-12-05T09:12:29Z",
+      "url": "https://www.twitch.tv/stormfall33/clip/FreezingAlertWaspDxCat-du6ZvJKS2Ijj-H-V",
+      "title": "bafta longlist announcer",
+      "creator": "Stormfall33",
+      "views": 2062,
+      "created_at": "2026-12-04T21:04:29Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/adrianachechik_/clip/EncouragingMagnificentPeppermintUnSane-DjeFURP1YEQT-qG3",
+      "title": "DAY 5 CH #2 GTA VI [PS5 Pro] | SICK TODAY",
+      "creator": "AdrianaChechik_",
+      "views": 1906,
+      "created_at": "2026-12-05T04:25:32Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/montanablack88/clip/TangentialStormyMinkBleedPurple-gUiBQqJRNrhW-chc",
+      "title": "GTA Fluch",
+      "creator": "MontanaBlack88",
+      "views": 1826,
+      "created_at": "2026-12-06T08:33:40Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/staryuuki/clip/BigAttractivePieSuperVinlin-ibwIpHg43L_q1ETB",
+      "title": "SALIÓ EL POLICIA",
+      "creator": "Staryuuki",
+      "views": 1778,
+      "created_at": "2026-12-05T03:45:20Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/saber2080/clip/HumbleGoodChamoisGrammarKing-iGRCj2kP7PlOsRo1",
       "title": "g-wagon becomes omnipotent and gains godly powers of levitation mid kidnapping",
       "creator": "saber2080",
-      "views": 1651,
+      "views": 1759,
       "created_at": "2026-12-05T07:01:58Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/kashi_neko/clip/OpenExpensiveTaroPoooound-HJrhBajwKF5ukYrN",
-      "title": "ほんとに見せられない撮影会",
-      "creator": "かしわねこ",
-      "views": 1608,
-      "created_at": "2026-12-04T02:53:27Z",
+      "url": "https://www.twitch.tv/montanablack88/clip/CrypticSucculentElkANELE-mAvt_pFl35dDRgS1",
+      "title": "Die machz ja richtig Show",
+      "creator": "MontanaBlack88",
+      "views": 1741,
+      "created_at": "2026-12-05T12:18:54Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/voodoosh/clip/SoftPlausibleSashimiImGlitch-f9V3CrZ9TYE1ki31",
-      "title": "Долечу на мотоке (без)",
-      "creator": "VooDooSh",
-      "views": 1593,
-      "created_at": "2026-12-04T03:34:36Z",
+      "url": "https://www.twitch.tv/yaritaiji/clip/BovineMiniatureTurtleOptimizePrime-D98OrWr8RSSFJ6ly",
+      "title": "REJECTからのお知らせ",
+      "creator": "たいじ_たいちゃんねる",
+      "views": 1670,
+      "created_at": "2026-12-05T14:41:47Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/adrianachechik_/clip/CulturedPricklyShallotStinkyCheese-eyu1ePYuPqHqSePR",
+      "title": "AdrianaChechik · Grand Theft Auto VI",
+      "creator": "AdrianaChechik_",
+      "views": 1643,
+      "created_at": "2026-12-05T04:35:04Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/dumpert/clip/BoringFreezingCobraDancingBanana-QvATGiSO1w8NJDvY",
       "title": "GTA VI - met Gina",
       "creator": "Dumpert",
-      "views": 1570,
+      "views": 1635,
       "created_at": "2026-12-04T15:17:49Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/patstaresat/clip/SarcasticAltruisticShrimpBIRB-F5wTHHEy638n9nYo",
-      "title": "Jason accidentally the whole waterfall",
-      "creator": "PatStaresAt",
-      "views": 1409,
-      "created_at": "2026-12-04T02:40:13Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/voodoosh/clip/PopularFantasticKangarooVoteNay-L-I8ZKm6uA8YyKbm",
-      "title": "Веселый аллигатор",
-      "creator": "VooDooSh",
-      "views": 1403,
-      "created_at": "2026-12-04T02:41:22Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/egorkreed/clip/LivelyCredulousPeppermintSSSsss-Ua78dKuXIQji7txO",
-      "title": "котёнок",
-      "creator": "egorkreed",
-      "views": 1400,
-      "created_at": "2026-12-04T07:55:38Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/baupenner/clip/VastHorribleHyenaSquadGoals-rdtq9NfOTTovB_EF",
-      "title": "Was ist da passiert ? 🤣",
-      "creator": "BauPenner",
-      "views": 1379,
-      "created_at": "2026-12-04T13:29:00Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/baupenner/clip/NastyPricklyRhinocerosChocolateRain-GGQ46tvtltzq6CMe",
       "title": "Das ist nur ein Ball !!",
       "creator": "BauPenner",
-      "views": 1359,
+      "views": 1455,
       "created_at": "2026-12-05T09:05:00Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/baupenner/clip/EsteemedSparklingHumanRiPepperonis-5Z46tmyj0tAELl3W",
+      "title": "Wenn die Faulheit kickt 😂😂😂",
+      "creator": "BauPenner",
+      "views": 1396,
+      "created_at": "2026-12-05T09:19:05Z",
       "permission": "not_verified"
     }
   ]
