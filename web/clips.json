@@ -1,166 +1,166 @@
 {
-  "updated_at": "2026-12-07T08:35:30Z",
+  "updated_at": "2026-12-08T02:18:38Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
     {
-      "url": "https://www.twitch.tv/cohhcarnage/clip/CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z",
-      "title": "Cohh absolutely LOST it after meeting this Cyclist",
-      "creator": "CohhCarnage",
-      "views": 28018,
-      "created_at": "2026-12-05T14:03:24Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/illojuan/clip/AbnegatePlainCakeThunBeast-j3MTfQwFp6s4RhU_",
-      "title": "LUCÍA",
-      "creator": "IlloJuan",
-      "views": 9347,
-      "created_at": "2026-12-05T21:33:44Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/aryssa614/clip/PlacidBusyRadishDancingBaby-0ZtOO-5IDkOHz6hb",
-      "title": "classic littering",
-      "creator": "Aryssa614",
-      "views": 5056,
-      "created_at": "2026-12-05T15:45:39Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/yaritaiji/clip/BovineMiniatureTurtleOptimizePrime-D98OrWr8RSSFJ6ly",
-      "title": "REJECTからのお知らせ",
-      "creator": "たいじ_たいちゃんねる",
-      "views": 4260,
-      "created_at": "2026-12-05T14:41:47Z",
+      "url": "https://www.twitch.tv/happydies/clip/OnerousBigIcecreamDogFace-6ubee-kuApKQR-vV",
+      "title": "Труп на болоте, начало загадки",
+      "creator": "HappyDies",
+      "views": 10712,
+      "created_at": "2026-12-07T04:30:30Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/montanablack88/clip/TangentialStormyMinkBleedPurple-gUiBQqJRNrhW-chc",
       "title": "GTA Fluch",
       "creator": "MontanaBlack88",
-      "views": 4046,
+      "views": 5243,
       "created_at": "2026-12-06T08:33:40Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/baupenner/clip/BlatantRelatedClamCclamChamp-yUQUvnZggR58gqek",
-      "title": "Endlich einen Raketenwerfer 😂",
-      "creator": "BauPenner",
-      "views": 3332,
-      "created_at": "2026-12-05T09:12:29Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/goddesstota/clip/ProudPiliablePeafowlBlargNaut-V6nLgnxQDJXZLw2f",
-      "title": "feet",
-      "creator": "GoddessTota",
-      "views": 2911,
-      "created_at": "2026-12-05T18:03:23Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/illojuan/clip/DistinctBoringCrocodileUWot-7_As1IozoErW70Q5",
       "title": "Aterizaje que?",
       "creator": "IlloJuan",
-      "views": 2760,
+      "views": 4811,
       "created_at": "2026-12-07T00:58:16Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/happydies/clip/OnerousBigIcecreamDogFace-6ubee-kuApKQR-vV",
-      "title": "Труп на болоте, начало загадки",
-      "creator": "HappyDies",
-      "views": 2633,
-      "created_at": "2026-12-07T04:30:30Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/montanablack88/clip/CrypticSucculentElkANELE-mAvt_pFl35dDRgS1",
-      "title": "Die machz ja richtig Show",
-      "creator": "MontanaBlack88",
-      "views": 2324,
-      "created_at": "2026-12-05T12:18:54Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/anyme023/clip/WrongConfidentSaladPrimeMe-B9hcDEOK-oxGAbXg",
-      "title": "C'est de l'art",
-      "creator": "Anyme023",
-      "views": 2249,
-      "created_at": "2026-12-06T01:00:42Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/zoreee/clip/PoorJazzySwordRlyTho-quVJRlsQ8MkzTT7E",
-      "title": "Found The New Skyrim Horse",
-      "creator": "ZoReee",
-      "views": 2209,
-      "created_at": "2026-12-06T18:49:19Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/missmikkaa/clip/MiniatureSmallChowderPermaSmug-QIT6yQvbz9T-XLMt",
-      "title": "pancaked by truck",
-      "creator": "MissMikkaa",
-      "views": 2155,
-      "created_at": "2026-12-05T15:59:25Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/goddesstota/clip/PoisedTolerantHerdMingLee-7NN8kAVR3BNXLeRh",
-      "title": "feeeeett",
-      "creator": "GoddessTota",
-      "views": 2143,
-      "created_at": "2026-12-05T18:05:38Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/nyanners/clip/OriginalCaringWolfOMGScoots-fOk3zu0cBejFJABb",
-      "title": "VTuber farts live on stream",
-      "creator": "nyanners",
-      "views": 1942,
-      "created_at": "2026-12-06T01:46:04Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/baupenner/clip/TastyFriendlyBatteryPJSugar-v_KPmoBmhzDlrT3d",
-      "title": "Klettern will gelernt sein 🤣",
-      "creator": "BauPenner",
-      "views": 1820,
-      "created_at": "2026-12-06T09:49:02Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/illojuan/clip/ColdSpookyLobsterKippa-lCIxDV2eOlXz4wM4",
       "title": "adio",
       "creator": "IlloJuan",
-      "views": 1730,
+      "views": 2372,
       "created_at": "2026-12-06T19:47:07Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/goddesstota/clip/TardyIntelligentPlumberDendiFace-2-5fnm2KieJzkx0z",
-      "title": "1",
-      "creator": "GoddessTota",
-      "views": 1706,
-      "created_at": "2026-12-06T00:51:56Z",
+      "url": "https://www.twitch.tv/zoreee/clip/PoorJazzySwordRlyTho-quVJRlsQ8MkzTT7E",
+      "title": "Found The New Skyrim Horse",
+      "creator": "ZoReee",
+      "views": 2331,
+      "created_at": "2026-12-06T18:49:19Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/goddesstota/clip/ChillyFitTermiteYee-0DsbYRUiK6bTO4KM",
-      "title": "2",
-      "creator": "GoddessTota",
-      "views": 1583,
-      "created_at": "2026-12-06T01:00:46Z",
+      "url": "https://www.twitch.tv/illojuan/clip/AgreeableNeighborlyWallabyDatBoi-iCkv5IgEUgrpfM6a",
+      "title": "venga, pero primero comer",
+      "creator": "IlloJuan",
+      "views": 2143,
+      "created_at": "2026-12-06T19:21:11Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/baupenner/clip/EsteemedSparklingHumanRiPepperonis-5Z46tmyj0tAELl3W",
-      "title": "Wenn die Faulheit kickt 😂😂😂",
+      "url": "https://www.twitch.tv/happydies/clip/FamousYawningSandwichNomNom-Ed2tWPkk2bJEut1m",
+      "title": "Загадочный труп в багажнике",
+      "creator": "HappyDies",
+      "views": 2129,
+      "created_at": "2026-12-07T04:26:26Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/baupenner/clip/TastyFriendlyBatteryPJSugar-v_KPmoBmhzDlrT3d",
+      "title": "Klettern will gelernt sein 🤣",
       "creator": "BauPenner",
-      "views": 1566,
-      "created_at": "2026-12-05T09:19:05Z",
+      "views": 2038,
+      "created_at": "2026-12-06T09:49:02Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/missmikkaa/clip/AbrasiveGoldenChickpeaTBTacoRight-ZdXRhdAMGoOgsDs7",
+      "title": "She really like this guys art style",
+      "creator": "MissMikkaa",
+      "views": 1988,
+      "created_at": "2026-12-06T19:36:20Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/nyanners/clip/CarelessRenownedAntelopeBuddhaBar-C_5bY42mz0bqBxL6",
+      "title": "Oops...",
+      "creator": "nyanners",
+      "views": 1970,
+      "created_at": "2026-12-07T01:57:14Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/illojuan/clip/ScrumptiousWanderingSproutANELE-SxsVrtRBDZn39UgL",
+      "title": "0 IQ",
+      "creator": "IlloJuan",
+      "views": 1891,
+      "created_at": "2026-12-07T00:58:11Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/zearxy/clip/ModernCooperativeDugongPanicVis-Jp_-GlcWr8cMNyX2",
+      "title": "How in the world did that happen?",
+      "creator": "Zearxy",
+      "views": 1884,
+      "created_at": "2026-12-06T10:55:14Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/yaritaiji/clip/AdventurousAltruisticWebAMPEnergy-5NoLMsnHXlw13azO",
+      "title": "foooooo!!",
+      "creator": "たいじ_たいちゃんねる",
+      "views": 1703,
+      "created_at": "2026-12-06T09:12:09Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/baupenner/clip/SpoopyRelatedAsteriskDBstyle-zCWqqL9VHNaMlWPk",
+      "title": "Die Kugel kommt 🤣🤣",
+      "creator": "BauPenner",
+      "views": 1556,
+      "created_at": "2026-12-06T10:04:30Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/vei/clip/PolishedThirstyRaisinPRChase-pVvOSm9vuGNVq7ur",
+      "title": "wheelie",
+      "creator": "vei",
+      "views": 1554,
+      "created_at": "2026-12-06T22:02:01Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/happydies/clip/MushyInterestingAyeayeBleedPurple-PgyroBkZ8Cs9Zife",
+      "title": "Третья жертва серийника",
+      "creator": "HappyDies",
+      "views": 1510,
+      "created_at": "2026-12-07T04:56:26Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/sabaku_no_sutoriimaa/clip/EnergeticChillyScorpionThisIsSparta-MldkPlVRLKNdNjuq",
+      "title": "Non posso gambizzarlo",
+      "creator": "Sabaku_no_Sutoriimaa",
+      "views": 1485,
+      "created_at": "2026-12-06T17:34:09Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/goddesstota/clip/AdorableCuteAlmondArgieB8-zYqLYWU2WIK29NPt",
+      "title": "قراند",
+      "creator": "GoddessTota",
+      "views": 1432,
+      "created_at": "2026-12-06T10:04:44Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/kashi_neko/clip/GorgeousInnocentGullBCWarrior-XsqQtZVwZfMJyVV8",
+      "title": "豆知識披露",
+      "creator": "かしわねこ",
+      "views": 1428,
+      "created_at": "2026-12-06T03:25:31Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/duncan/clip/EagerInquisitivePhoneArsonNoSexy-zBjYN1ClalTmmzbO",
+      "title": "er zit wat in je neus",
+      "creator": "Duncan",
+      "views": 1404,
+      "created_at": "2026-12-06T16:27:06Z",
       "permission": "not_verified"
     }
   ]
