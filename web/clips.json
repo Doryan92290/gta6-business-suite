@@ -1,109 +1,45 @@
 {
-  "updated_at": "2026-12-11T05:58:46Z",
+  "updated_at": "2026-12-12T01:39:45Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
     {
-      "url": "https://www.twitch.tv/zoreee/clip/WonderfulImportantDragonflyTBTacoRight-CWTsC6y6flyr8fMb",
-      "title": "My First Bike 360 Attempt",
-      "creator": "ZoReee",
-      "views": 5503,
-      "created_at": "2026-12-09T19:03:31Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/cohhcarnage/clip/ShortImpossibleWolverineKeyboardCat-en7eFJbCWLmm6DiJ",
-      "title": "It is worth it?",
-      "creator": "CohhCarnage",
-      "views": 4307,
-      "created_at": "2026-12-09T14:05:27Z",
+      "url": "https://www.twitch.tv/blackufa/clip/KnottyPlayfulPizzaRitzMitz-4dnl0PJzIJN9Jlxo",
+      "title": "буль буль",
+      "creator": "BlackUFA",
+      "views": 4576,
+      "created_at": "2026-12-10T15:34:39Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/woolieversus/clip/AcceptableBusyCocoaTwitchRaid-IMUF4oXxgmHLU9Q2",
       "title": "reggie dealing direct psychic damage to woolie",
       "creator": "WoolieVersus",
-      "views": 3123,
+      "views": 4492,
       "created_at": "2026-12-10T21:39:29Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/blackufa/clip/KnottyPlayfulPizzaRitzMitz-4dnl0PJzIJN9Jlxo",
-      "title": "буль буль",
-      "creator": "BlackUFA",
-      "views": 2345,
-      "created_at": "2026-12-10T15:34:39Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/cohhcarnage/clip/CourageousReliableCheesePogChamp-sQFKTxuhNwx4V9Ot",
-      "title": "POE2 free",
-      "creator": "CohhCarnage",
-      "views": 2282,
-      "created_at": "2026-12-09T14:34:28Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/ludwig/clip/AffluentSavageSageFloof-4bYi3a1D495j_Aoo",
       "title": "NOPE",
       "creator": "Ludwig",
-      "views": 2115,
+      "views": 2330,
       "created_at": "2026-12-10T05:15:54Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/swagg/clip/BraveObeseOysterFailFish-BA7iyDJYN1GufIDz",
-      "title": "LMFAO",
-      "creator": "Swagg",
-      "views": 1903,
-      "created_at": "2026-12-09T23:50:13Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/missmikkaa/clip/ColdbloodedMistyFennelSpicyBoy-kopoq9WoSaW5sgB-",
-      "title": "Between the squirts!",
-      "creator": "MissMikkaa",
-      "views": 1788,
-      "created_at": "2026-12-09T18:42:33Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/typicalgamer/clip/PleasantPlacidLasagnaStinkyCheese-jviUmK8ty-KWjsGe",
       "title": "Tiger",
       "creator": "TypicalGamer",
-      "views": 1742,
+      "views": 2266,
       "created_at": "2026-12-10T03:53:37Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/happydies/clip/MoldyElegantMinkBudStar-77omBrgmkjXG723Z",
-      "title": "Пасхалка на ОНО",
-      "creator": "HappyDies",
-      "views": 1649,
-      "created_at": "2026-12-09T21:35:10Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/moogplays/clip/AttractiveSavageSalsifyGrammarKing-wTooPnY5DsemWKHJ",
-      "title": "Run! It's the blerp!",
-      "creator": "MoogPlays",
-      "views": 1519,
-      "created_at": "2026-12-09T18:22:55Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/bebahan/clip/TangentialGiftedCurlewMcaT-lA3ElC1A9yDuKxWk",
-      "title": "timeout lol",
-      "creator": "Bebahan",
-      "views": 1502,
-      "created_at": "2026-12-09T12:21:48Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/yourragegaming/clip/SillyVainTaroDerp-ofmM9Vjc7vDBsDJb",
       "title": "Timing",
       "creator": "yourragegaming",
-      "views": 1335,
+      "views": 2149,
       "created_at": "2026-12-10T05:42:01Z",
       "permission": "not_verified"
     },
@@ -111,56 +47,120 @@
       "url": "https://www.twitch.tv/ludwig/clip/SmoggySpikyWalletNerfBlueBlaster-diNfIpZAm_DnW1nR",
       "title": "CLip",
       "creator": "Ludwig",
-      "views": 1330,
+      "views": 1478,
       "created_at": "2026-12-10T05:26:22Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/baupenner/clip/OutstandingAgreeableWaspMikeHogu-mK1w2vzrSgnunIsh",
-      "title": "Der Sprung 🤣🤣",
-      "creator": "BauPenner",
-      "views": 1187,
-      "created_at": "2026-12-09T17:38:47Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/swagg/clip/SpineySeductiveDonutDxCat-VWC25xt2gyNsDGB0",
-      "title": "crashout1",
+      "url": "https://www.twitch.tv/swagg/clip/BoredRelentlessKiwiKevinTurtle-2VPLQ1Xo1ApIvhxo",
+      "title": "stop talking",
       "creator": "Swagg",
-      "views": 1155,
-      "created_at": "2026-12-09T23:11:06Z",
+      "views": 1095,
+      "created_at": "2026-12-10T18:22:44Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/baupenner/clip/SpicyHonorableHamburgerSpicyBoy-bUNIPQZbkq4swmSA",
-      "title": "Überraschung 🤣🤣",
+      "url": "https://www.twitch.tv/sabaku_no_sutoriimaa/clip/ViscousAverageNikudonM4xHeh-_rtckvwmcr6ReuEU",
+      "title": "test",
+      "creator": "Sabaku_no_Sutoriimaa",
+      "views": 1094,
+      "created_at": "2026-12-10T15:33:53Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/baupenner/clip/ResilientYummyWerewolfFreakinStinkin-_e_quhOQdQeQDGmL",
+      "title": "Mit BMX in die Militärbasis 🤣🤣",
       "creator": "BauPenner",
-      "views": 1117,
-      "created_at": "2026-12-09T17:40:33Z",
+      "views": 1085,
+      "created_at": "2026-12-10T13:27:00Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/everybodyh8zlee/clip/PeppyRacyMeerkatLitty-TJ_p4MkoT7_LORc3",
-      "title": "I Am The First Player In The World To Glitch Gloves Onto Outfit #EveryBodyH8zLeeI",
-      "creator": "everybodyh8zlee",
-      "views": 1105,
-      "created_at": "2026-12-09T06:48:28Z",
+      "url": "https://www.twitch.tv/chloe__irl/clip/CuteCulturedApeKappaClaus-2c2xTfJUrgtGY_bD",
+      "title": "Crocodilobombardiro",
+      "creator": "Chloe__IRL",
+      "views": 1067,
+      "created_at": "2026-12-10T19:52:02Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/baupenner/clip/HomelyAlertMangoMau5-bsf9yXcbQoiFru6q",
-      "title": "Krokodile Dandy iss da 😅",
+      "url": "https://www.twitch.tv/baupenner/clip/ResilientDrabDoveEagleEye-39nRVApuogWzpBRH",
+      "title": "Wenn man wieder nur Mist im Kopf hat 🤣🤣🤣",
       "creator": "BauPenner",
-      "views": 1101,
-      "created_at": "2026-12-09T18:03:44Z",
+      "views": 1050,
+      "created_at": "2026-12-10T13:12:01Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/voodoosh/clip/PuzzledLovelyFungusNinjaGrumpy-mniknMOBVJ3SEz5_",
-      "title": "СПАСИБО дружище!",
-      "creator": "VooDooSh",
-      "views": 1086,
-      "created_at": "2026-12-09T20:36:18Z",
+      "url": "https://www.twitch.tv/vinesauce/clip/ScaryCarefulMangoPlanking-QcTQFzl4OobDcXy5",
+      "title": "Climb Fridge",
+      "creator": "Vinesauce",
+      "views": 1016,
+      "created_at": "2026-12-10T04:17:21Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/bavin_e/clip/DeadGoodBatSpicyBoy-1E9BhbzgAxs7gvl0",
+      "title": "ГТа у меня брали вождение!",
+      "creator": "bavin_e",
+      "views": 1004,
+      "created_at": "2026-12-11T00:13:33Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/alyska/clip/CogentEncouragingMangetoutShadyLulu-vwSNDOw0Dx5zco92",
+      "title": "GET IN THE CAR JASON",
+      "creator": "Alyska",
+      "views": 994,
+      "created_at": "2026-12-10T19:03:07Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/typicalgamer/clip/DifferentVastCardPermaSmug-nxKc9y4mUUHgD3V8",
+      "title": "lmaoo",
+      "creator": "TypicalGamer",
+      "views": 973,
+      "created_at": "2026-12-11T03:11:04Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/baupenner/clip/JoyousPeppyTardigradePeoplesChamp-KzMsp1Q5ILzzcsNg",
+      "title": "Mit BOOT in die Militärbasis 🤣",
+      "creator": "BauPenner",
+      "views": 949,
+      "created_at": "2026-12-10T13:44:02Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/typicalgamer/clip/DeadHomelyCattleHumbleLife-kLn2jUvxmV1jxQQl",
+      "title": "TypicalGamer GTA 6 moment",
+      "creator": "TypicalGamer",
+      "views": 925,
+      "created_at": "2026-12-10T08:26:57Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/vegetta777/clip/SpeedySavoryHerdTBTacoRight-gJkENj4VacqcHwsp",
+      "title": "final",
+      "creator": "VEGETTA777",
+      "views": 894,
+      "created_at": "2026-12-10T16:45:28Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/goddesstota/clip/ColdGoodHorseradishWTRuck-TX0AoCtI3xSyH4Qr",
+      "title": "foreigners subs scare meee",
+      "creator": "GoddessTota",
+      "views": 874,
+      "created_at": "2026-12-10T09:04:18Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/nyanners/clip/ConsiderateSpinelessBisonArgieB8--iBc-WSStPJXbVXf",
+      "title": "mom, no!",
+      "creator": "nyanners",
+      "views": 871,
+      "created_at": "2026-12-10T02:11:02Z",
       "permission": "not_verified"
     }
   ]
