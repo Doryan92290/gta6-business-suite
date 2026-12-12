@@ -1,166 +1,166 @@
 {
-  "updated_at": "2026-12-12T01:39:45Z",
+  "updated_at": "2026-12-12T19:50:15Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
     {
-      "url": "https://www.twitch.tv/blackufa/clip/KnottyPlayfulPizzaRitzMitz-4dnl0PJzIJN9Jlxo",
-      "title": "буль буль",
-      "creator": "BlackUFA",
-      "views": 4576,
-      "created_at": "2026-12-10T15:34:39Z",
+      "url": "https://www.twitch.tv/erobb221/clip/ElatedComfortableNoodleTBTacoRight-MAQx7BXD5W_5-kBl",
+      "title": "Evicted from yet another house, Erobb dances with his new girl from Antarctica",
+      "creator": "erobb221",
+      "views": 12137,
+      "created_at": "2026-12-12T01:04:56Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/woolieversus/clip/AcceptableBusyCocoaTwitchRaid-IMUF4oXxgmHLU9Q2",
       "title": "reggie dealing direct psychic damage to woolie",
       "creator": "WoolieVersus",
-      "views": 4492,
+      "views": 4900,
       "created_at": "2026-12-10T21:39:29Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/ludwig/clip/AffluentSavageSageFloof-4bYi3a1D495j_Aoo",
-      "title": "NOPE",
-      "creator": "Ludwig",
-      "views": 2330,
-      "created_at": "2026-12-10T05:15:54Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/typicalgamer/clip/PleasantPlacidLasagnaStinkyCheese-jviUmK8ty-KWjsGe",
-      "title": "Tiger",
-      "creator": "TypicalGamer",
-      "views": 2266,
-      "created_at": "2026-12-10T03:53:37Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/yourragegaming/clip/SillyVainTaroDerp-ofmM9Vjc7vDBsDJb",
-      "title": "Timing",
-      "creator": "yourragegaming",
-      "views": 2149,
-      "created_at": "2026-12-10T05:42:01Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/ludwig/clip/SmoggySpikyWalletNerfBlueBlaster-diNfIpZAm_DnW1nR",
-      "title": "CLip",
-      "creator": "Ludwig",
-      "views": 1478,
-      "created_at": "2026-12-10T05:26:22Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/swagg/clip/BoredRelentlessKiwiKevinTurtle-2VPLQ1Xo1ApIvhxo",
-      "title": "stop talking",
-      "creator": "Swagg",
-      "views": 1095,
-      "created_at": "2026-12-10T18:22:44Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/sabaku_no_sutoriimaa/clip/ViscousAverageNikudonM4xHeh-_rtckvwmcr6ReuEU",
-      "title": "test",
-      "creator": "Sabaku_no_Sutoriimaa",
-      "views": 1094,
-      "created_at": "2026-12-10T15:33:53Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/baupenner/clip/ResilientYummyWerewolfFreakinStinkin-_e_quhOQdQeQDGmL",
-      "title": "Mit BMX in die Militärbasis 🤣🤣",
-      "creator": "BauPenner",
-      "views": 1085,
-      "created_at": "2026-12-10T13:27:00Z",
+      "url": "https://www.twitch.tv/carmen/clip/ThoughtfulSplendidTireThisIsSparta-Gfg7dyWLKYh3baQw",
+      "title": "ON THE STATUE???",
+      "creator": "carmen",
+      "views": 1403,
+      "created_at": "2026-12-11T22:50:58Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/chloe__irl/clip/CuteCulturedApeKappaClaus-2c2xTfJUrgtGY_bD",
       "title": "Crocodilobombardiro",
       "creator": "Chloe__IRL",
-      "views": 1067,
+      "views": 1369,
       "created_at": "2026-12-10T19:52:02Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/baupenner/clip/ResilientDrabDoveEagleEye-39nRVApuogWzpBRH",
-      "title": "Wenn man wieder nur Mist im Kopf hat 🤣🤣🤣",
-      "creator": "BauPenner",
-      "views": 1050,
-      "created_at": "2026-12-10T13:12:01Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/vinesauce/clip/ScaryCarefulMangoPlanking-QcTQFzl4OobDcXy5",
-      "title": "Climb Fridge",
-      "creator": "Vinesauce",
-      "views": 1016,
-      "created_at": "2026-12-10T04:17:21Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/bavin_e/clip/DeadGoodBatSpicyBoy-1E9BhbzgAxs7gvl0",
-      "title": "ГТа у меня брали вождение!",
-      "creator": "bavin_e",
-      "views": 1004,
-      "created_at": "2026-12-11T00:13:33Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/alyska/clip/CogentEncouragingMangetoutShadyLulu-vwSNDOw0Dx5zco92",
-      "title": "GET IN THE CAR JASON",
-      "creator": "Alyska",
-      "views": 994,
-      "created_at": "2026-12-10T19:03:07Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/typicalgamer/clip/DifferentVastCardPermaSmug-nxKc9y4mUUHgD3V8",
       "title": "lmaoo",
       "creator": "TypicalGamer",
-      "views": 973,
+      "views": 1352,
       "created_at": "2026-12-11T03:11:04Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/baupenner/clip/JoyousPeppyTardigradePeoplesChamp-KzMsp1Q5ILzzcsNg",
-      "title": "Mit BOOT in die Militärbasis 🤣",
-      "creator": "BauPenner",
-      "views": 949,
-      "created_at": "2026-12-10T13:44:02Z",
+      "url": "https://www.twitch.tv/aryssa614/clip/CoweringCrowdedBatteryPeteZaroll-Wfsvv43ARMHltR_u",
+      "title": "Chimp having fun",
+      "creator": "Aryssa614",
+      "views": 1210,
+      "created_at": "2026-12-11T15:41:37Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/typicalgamer/clip/DeadHomelyCattleHumbleLife-kLn2jUvxmV1jxQQl",
-      "title": "TypicalGamer GTA 6 moment",
-      "creator": "TypicalGamer",
-      "views": 925,
-      "created_at": "2026-12-10T08:26:57Z",
+      "url": "https://www.twitch.tv/voodoosh/clip/TriangularSuccessfulOwlBrainSlug-0F_iTD0ORmPMJMgl",
+      "title": "15 самая плохая концовка",
+      "creator": "VooDooSh",
+      "views": 1118,
+      "created_at": "2026-12-12T01:49:32Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/vegetta777/clip/SpeedySavoryHerdTBTacoRight-gJkENj4VacqcHwsp",
-      "title": "final",
-      "creator": "VEGETTA777",
-      "views": 894,
-      "created_at": "2026-12-10T16:45:28Z",
+      "url": "https://www.twitch.tv/gom4rt/clip/AttractiveSmoggyDillGingerPower-aa3ZXmHRue6TpLmw",
+      "title": "c'est bon !!! j'ai rien ^^",
+      "creator": "Gom4rt",
+      "views": 1061,
+      "created_at": "2026-12-10T21:25:04Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/goddesstota/clip/ColdGoodHorseradishWTRuck-TX0AoCtI3xSyH4Qr",
-      "title": "foreigners subs scare meee",
-      "creator": "GoddessTota",
-      "views": 874,
-      "created_at": "2026-12-10T09:04:18Z",
+      "url": "https://www.twitch.tv/swagg/clip/RepleteProudCarabeefKeyboardCat-4tVt9rP2rgaTLdLW",
+      "title": "volleyball",
+      "creator": "Swagg",
+      "views": 1055,
+      "created_at": "2026-12-10T20:06:22Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/nyanners/clip/ConsiderateSpinelessBisonArgieB8--iBc-WSStPJXbVXf",
-      "title": "mom, no!",
-      "creator": "nyanners",
-      "views": 871,
-      "created_at": "2026-12-10T02:11:02Z",
+      "url": "https://www.twitch.tv/bavin_e/clip/DeadGoodBatSpicyBoy-1E9BhbzgAxs7gvl0",
+      "title": "ГТа у меня брали вождение!",
+      "creator": "bavin_e",
+      "views": 1018,
+      "created_at": "2026-12-11T00:13:33Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/vanillamace/clip/StylishSillySushiAsianGlow-pt9vu-I781eXW1Zw",
+      "title": "<3 <3",
+      "creator": "vanillamace",
+      "views": 964,
+      "created_at": "2026-12-11T06:53:24Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/yourragegaming/clip/RespectfulNastyAppleSoonerLater-QapJEjCUzM7tMVPu",
+      "title": "BRO WTF",
+      "creator": "yourragegaming",
+      "views": 916,
+      "created_at": "2026-12-12T03:24:05Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/stylishnoob4/clip/OddRelievedDumplingsKappaRoss-M7z30dFbLWBBFBn2",
+      "title": "🤭",
+      "creator": "stylishnoob4",
+      "views": 873,
+      "created_at": "2026-12-11T10:21:22Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/kaicenat/clip/CogentNimbleMoonKeyboardCat-Egm9z4LnXIH9DDtN",
+      "title": ".?",
+      "creator": "KaiCenat",
+      "views": 766,
+      "created_at": "2026-12-11T00:06:46Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/voodoosh/clip/WonderfulVictoriousWebPeanutButterJellyTime-LH86U1KqVuQkuDmk",
+      "title": "Классная система лояльности",
+      "creator": "VooDooSh",
+      "views": 750,
+      "created_at": "2026-12-12T01:50:37Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/bonjwa/clip/EsteemedCleverChickenDancingBanana-C9BOQEkKncBricrG",
+      "title": "Gelandet wie ein Macher",
+      "creator": "Bonjwa",
+      "views": 748,
+      "created_at": "2026-12-11T20:13:15Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/swagg/clip/SplendidUgliestRabbitStrawBeary-reIZu87wO2whT9MP",
+      "title": "stamp",
+      "creator": "Swagg",
+      "views": 740,
+      "created_at": "2026-12-10T20:58:15Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/scopic_tv/clip/SuspiciousDarlingRaccoonStrawBeary--_H4wKoEAEI-Uq6J",
+      "title": "🦎 THE SCOPIDEX IS LIVE | Catch Aussie critter cards in chat: !catch !dex !battle !trade",
+      "creator": "scopic_tv",
+      "views": 736,
+      "created_at": "2026-12-11T07:19:09Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/vanillamace/clip/TalentedSpinelessTitanAMPEnergyCherry-yr4Cgpi9AakYcAXj",
+      "title": "strip",
+      "creator": "vanillamace",
+      "views": 734,
+      "created_at": "2026-12-11T05:51:15Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/quarterjade/clip/DelightfulMildWolfItsBoshyTime-bD0Mc4P1uYV9XGdi",
+      "title": "LEARNING HOW TO COMMIT CRIME | Live on !YouTube | @quarterjade247",
+      "creator": "QuarterJade",
+      "views": 692,
+      "created_at": "2026-12-11T04:58:47Z",
       "permission": "not_verified"
     }
   ]
