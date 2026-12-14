@@ -1,166 +1,166 @@
 {
-  "updated_at": "2026-12-13T08:43:56Z",
+  "updated_at": "2026-12-14T03:52:06Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
     {
-      "url": "https://www.twitch.tv/erobb221/clip/ElatedComfortableNoodleTBTacoRight-MAQx7BXD5W_5-kBl",
-      "title": "Evicted from yet another house, Erobb dances with his new girl from Antarctica",
-      "creator": "erobb221",
-      "views": 16574,
-      "created_at": "2026-12-12T01:04:56Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/carmen/clip/ThoughtfulSplendidTireThisIsSparta-Gfg7dyWLKYh3baQw",
-      "title": "ON THE STATUE???",
-      "creator": "carmen",
-      "views": 2152,
-      "created_at": "2026-12-11T22:50:58Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/voodoosh/clip/TriangularSuccessfulOwlBrainSlug-0F_iTD0ORmPMJMgl",
-      "title": "15 самая плохая концовка",
-      "creator": "VooDooSh",
-      "views": 1860,
-      "created_at": "2026-12-12T01:49:32Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/yourragegaming/clip/RespectfulNastyAppleSoonerLater-QapJEjCUzM7tMVPu",
-      "title": "BRO WTF",
-      "creator": "yourragegaming",
-      "views": 1613,
-      "created_at": "2026-12-12T03:24:05Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/stylishnoob4/clip/FreezingBreakableJuiceCharlieBitMe-yiqU6jFvy7Q47Cq7",
-      "title": "a",
-      "creator": "stylishnoob4",
-      "views": 1499,
-      "created_at": "2026-12-12T09:06:23Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/aryssa614/clip/CoweringCrowdedBatteryPeteZaroll-Wfsvv43ARMHltR_u",
-      "title": "Chimp having fun",
-      "creator": "Aryssa614",
-      "views": 1441,
-      "created_at": "2026-12-11T15:41:37Z",
+      "url": "https://www.twitch.tv/vei/clip/EnchantingBashfulSandpiperThisIsSparta-3jbnJZSRETvhBc0I",
+      "title": "what happens if I stand in it?",
+      "creator": "vei",
+      "views": 2258,
+      "created_at": "2026-12-12T18:07:49Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/vinesauce/clip/CovertCarefulBasenjiBudStar-apRWx12NylFucQm1",
       "title": "PIGEON DOWN",
       "creator": "Vinesauce",
-      "views": 1400,
+      "views": 2189,
       "created_at": "2026-12-12T20:53:23Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/voodoosh/clip/WonderfulVictoriousWebPeanutButterJellyTime-LH86U1KqVuQkuDmk",
-      "title": "Классная система лояльности",
-      "creator": "VooDooSh",
-      "views": 1324,
-      "created_at": "2026-12-12T01:50:37Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/vei/clip/EnchantingBashfulSandpiperThisIsSparta-3jbnJZSRETvhBc0I",
-      "title": "what happens if I stand in it?",
-      "creator": "vei",
-      "views": 1155,
-      "created_at": "2026-12-12T18:07:49Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/scopic_tv/clip/BillowingDeadBananaOpieOP-26sFlDzwENIx_q7G",
-      "title": "🦎 THE SCOPIDEX IS LIVE | Catch Aussie critter cards in chat: !catch !dex !battle !trade",
-      "creator": "scopic_tv",
-      "views": 976,
-      "created_at": "2026-12-12T07:50:56Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/stylishnoob4/clip/OddRelievedDumplingsKappaRoss-M7z30dFbLWBBFBn2",
-      "title": "🤭",
-      "creator": "stylishnoob4",
-      "views": 968,
-      "created_at": "2026-12-11T10:21:22Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/gom4rt/clip/SillyAnimatedJayDansGame-RBA7Q24Kx4GNuRxU",
-      "title": "dans le trou",
-      "creator": "Gom4rt",
-      "views": 958,
-      "created_at": "2026-12-11T18:54:40Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/adrianachechik_/clip/NeighborlyCarefulCattleSuperVinlin-LxFqUXu9zoCZ2Cff",
-      "title": "DAY 7 CH #3 GTA VI [PS5 Pro] | SICK TODAY",
-      "creator": "AdrianaChechik_",
-      "views": 956,
-      "created_at": "2026-12-12T05:01:43Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/fanum/clip/BoldEnjoyableDillTheTarFu-zWse56oH3wNR4p6m",
       "title": "fanut start is gta planning to rob a bank",
       "creator": "Fanum",
-      "views": 914,
+      "views": 1914,
       "created_at": "2026-12-12T05:09:07Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/voodoosh/clip/HappySincereRavenOhMyDog-Eh0_-yy9v9C03-9c",
-      "title": "Женская база",
-      "creator": "VooDooSh",
-      "views": 900,
-      "created_at": "2026-12-12T02:12:28Z",
+      "url": "https://www.twitch.tv/stylishnoob4/clip/FreezingBreakableJuiceCharlieBitMe-yiqU6jFvy7Q47Cq7",
+      "title": "a",
+      "creator": "stylishnoob4",
+      "views": 1843,
+      "created_at": "2026-12-12T09:06:23Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/goddesstota/clip/GrossProtectiveMangetoutBIRB-JzCOv54De_iCVTGP",
+      "title": "..",
+      "creator": "GoddessTota",
+      "views": 1512,
+      "created_at": "2026-12-13T03:25:19Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/emiru/clip/FaintIncredulousArugulaKappa-wklHXHRWLrVPKEF1",
+      "title": "participate?",
+      "creator": "Emiru",
+      "views": 1425,
+      "created_at": "2026-12-12T21:22:39Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/vei/clip/AltruisticAthleticTurnipTinyFace-CjgIBaNJev16EAwq",
+      "title": "LMAO",
+      "creator": "vei",
+      "views": 1236,
+      "created_at": "2026-12-12T18:32:56Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/vinesauce/clip/EagerAgileRabbitGingerPower-PQSfernAT7a66IVg",
+      "title": "Scooter Revenge",
+      "creator": "Vinesauce",
+      "views": 1133,
+      "created_at": "2026-12-12T19:26:12Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/staryuuki/clip/ThirstyFunnySoymilkPupper-pG0sO67ie2Usrn_v",
+      "title": "NO FUE CULPA MIA",
+      "creator": "Staryuuki",
+      "views": 1129,
+      "created_at": "2026-12-13T05:47:50Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/adrianachechik_/clip/NeighborlyCarefulCattleSuperVinlin-LxFqUXu9zoCZ2Cff",
+      "title": "DAY 7 CH #3 GTA VI [PS5 Pro] | SICK TODAY",
+      "creator": "AdrianaChechik_",
+      "views": 1087,
+      "created_at": "2026-12-12T05:01:43Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/emiru/clip/TameDistinctLEDMcaT-MItrjkwkQhR5PAQH",
+      "title": "helping a lady",
+      "creator": "Emiru",
+      "views": 1018,
+      "created_at": "2026-12-12T21:18:00Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/scopic_tv/clip/BillowingDeadBananaOpieOP-26sFlDzwENIx_q7G",
+      "title": "🦎 THE SCOPIDEX IS LIVE | Catch Aussie critter cards in chat: !catch !dex !battle !trade",
+      "creator": "scopic_tv",
+      "views": 1002,
+      "created_at": "2026-12-12T07:50:56Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/acie/clip/BlindingStylishGrouseTakeNRG-N5vwGoPzoRA3yQGe",
+      "title": "Chill saturday stream",
+      "creator": "Acie",
+      "views": 953,
+      "created_at": "2026-12-13T00:00:38Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/adrianachechik_/clip/FunEncouragingIcecreamSuperVinlin-OqcyfjIkuMF0IAI3",
+      "title": "DAY 8 CH #3 GTA VI [PS5 Pro] | SICK TODAY",
+      "creator": "AdrianaChechik_",
+      "views": 952,
+      "created_at": "2026-12-13T06:25:10Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/scopic_tv/clip/FlaccidAthleticPuddingKappaPride-Ll6T68RH031ZxsLe",
       "title": "🦎 THE SCOPIDEX IS LIVE | Catch Aussie critter cards in chat: !catch !dex !battle !trade",
       "creator": "scopic_tv",
-      "views": 892,
+      "views": 906,
       "created_at": "2026-12-12T07:49:34Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/voodoosh/clip/ColorfulFrailWalrusBuddhaBar-vPoNQ0vc8y5rS2Bu",
-      "title": "взаимная база Андрею от Сани",
-      "creator": "VooDooSh",
-      "views": 884,
-      "created_at": "2026-12-12T03:44:20Z",
+      "url": "https://www.twitch.tv/stylishnoob4/clip/GracefulDeadWolfDxCat-L1_hnCeZ0RDvDNmb",
+      "title": "んーケツ🍑",
+      "creator": "stylishnoob4",
+      "views": 890,
+      "created_at": "2026-12-12T11:58:34Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/bonjwa/clip/EsteemedCleverChickenDancingBanana-C9BOQEkKncBricrG",
-      "title": "Gelandet wie ein Macher",
-      "creator": "Bonjwa",
-      "views": 856,
-      "created_at": "2026-12-11T20:13:15Z",
+      "url": "https://www.twitch.tv/nyanners/clip/HardGoodOwlPastaThat-wHyr-UGLUbWZ6LhG",
+      "title": "check jasons phone",
+      "creator": "nyanners",
+      "views": 882,
+      "created_at": "2026-12-13T02:23:21Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/scopic_tv/clip/CrackyArtisticAlligatorAllenHuhu-MI30ORSytJlXbOkT",
       "title": "🦎 THE SCOPIDEX IS LIVE | Catch Aussie critter cards in chat: !catch !dex !battle !trade",
       "creator": "scopic_tv",
-      "views": 851,
+      "views": 861,
       "created_at": "2026-12-12T07:48:03Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/voodoosh/clip/SpunkyBrainyHyenaKippa-hEdQ98dwsvpVIIFp",
-      "title": "Сделка ради сына",
-      "creator": "VooDooSh",
-      "views": 820,
-      "created_at": "2026-12-12T02:13:38Z",
+      "url": "https://www.twitch.tv/maximilian_dood/clip/SquareSpunkyLlamaTheRinger-CRO107CjbMO9y5NY",
+      "title": "His name is Theo Theodopulous",
+      "creator": "Maximilian_DOOD",
+      "views": 851,
+      "created_at": "2026-12-13T08:58:58Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/staryuuki/clip/PowerfulReliablePepperHeyGuys-fweW0ZUt0gfcBmJT",
+      "title": "SE ENOJA",
+      "creator": "Staryuuki",
+      "views": 834,
+      "created_at": "2026-12-13T05:52:41Z",
       "permission": "not_verified"
     }
   ]
