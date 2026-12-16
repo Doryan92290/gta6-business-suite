@@ -1,166 +1,166 @@
 {
-  "updated_at": "2026-12-15T19:40:07Z",
+  "updated_at": "2026-12-16T09:14:32Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
     {
+      "url": "https://www.twitch.tv/tminnzy/clip/AgitatedDrabLampStinkyCheese-jxcNBS7zErvvuFoc",
+      "title": "BRO DIDN'T EVEN MAKE IT OUT OF THE GARAGE 🤣🚗",
+      "creator": "Tminnzy",
+      "views": 53858,
+      "created_at": "2026-12-15T01:08:27Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/tminnzy/clip/BlindingProtectiveOkapiBleedPurple-N66JI6pnbfm8xiFv",
+      "title": "I WAS NOT READY FOR GTA 6'S ENDING 🫨",
+      "creator": "Tminnzy",
+      "views": 25333,
+      "created_at": "2026-12-16T05:07:21Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/tminnzy/clip/HilariousTubularChinchillaPanicBasket-y8OjSlJmPYmFkkR_",
+      "title": "BRO, THIS IS GRAND THEFT AUTO, NOT THE SIMS 🤦🏽‍♂️",
+      "creator": "Tminnzy",
+      "views": 15163,
+      "created_at": "2026-12-16T02:26:25Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/tminnzy/clip/HedonisticThoughtfulFlyFloof--wSIn8fy1TdCHnOr",
+      "title": "IT'S ME AND YOU, LUCIA… RIDE OR DIE FOR LIFE 🤞❤️",
+      "creator": "Tminnzy",
+      "views": 8813,
+      "created_at": "2026-12-15T03:10:57Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/tminnzy/clip/YummySuperCurlewDxAbomb-m7ftbiquzIG0yBsh",
+      "title": "WE'RE FINALLY FREE!! JASON & LUCIA MADE IT 🥹❤️",
+      "creator": "Tminnzy",
+      "views": 7903,
+      "created_at": "2026-12-15T03:12:31Z",
+      "permission": "not_verified"
+    },
+    {
       "url": "https://www.twitch.tv/fuslie/clip/QuaintHelpfulBatteryHoneyBadger-iU2hi7yYWCJBpY-A",
       "title": "leapin' Leslie",
       "creator": "fuslie",
-      "views": 2283,
+      "views": 3174,
       "created_at": "2026-12-14T13:51:14Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/parkenharbor/clip/CarelessCrunchyShrewYee-UjvWV2DH-kjWVm_D",
-      "title": "Titanic",
-      "creator": "parkenharbor",
-      "views": 1586,
-      "created_at": "2026-12-14T03:18:33Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/goddesstota/clip/CogentTallCheesecake4Head-Ds-VLJFt7ClSVCzK",
-      "title": "feeling myself lowk",
-      "creator": "GoddessTota",
-      "views": 1319,
-      "created_at": "2026-12-14T03:31:12Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/shylily/clip/BoredSincereWatercressTebowing-kMdeUzSANQYPQqWS",
-      "title": "lmaoo",
-      "creator": "Shylily",
-      "views": 1083,
-      "created_at": "2026-12-14T00:22:15Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/samwitch/clip/NimbleAgileRingSuperVinlin-W_mItDSiHAN8dAid",
       "title": "woahno",
       "creator": "Samwitch",
-      "views": 1072,
+      "views": 2108,
       "created_at": "2026-12-15T03:44:44Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/chiblee/clip/PiliableDistinctMochaRiPepperonis-44-iNPiqFHzxGHpZ",
+      "title": "Chiblee tries to meet chatter's mom",
+      "creator": "chiblee",
+      "views": 1931,
+      "created_at": "2026-12-15T22:20:26Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/fuslie/clip/OutstandingLazyBasenjiPunchTrees-NecG32LoUPr1kock",
       "title": "ignite",
       "creator": "fuslie",
-      "views": 1026,
+      "views": 1203,
       "created_at": "2026-12-14T23:32:41Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/terroriser/clip/ObedientHandsomeSwallowSeemsGood-sGEfXZlgnXHLpBUI",
-      "title": "HE WHIPPED IT OUT",
-      "creator": "Terroriser",
-      "views": 1017,
-      "created_at": "2026-12-13T23:49:19Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/goddesstota/clip/NastyIncredulousPandaStoneLightning-p4M5_ZE70fs7Fn1W",
-      "title": "2 inches but heavy ??",
-      "creator": "GoddessTota",
-      "views": 951,
-      "created_at": "2026-12-14T04:09:30Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/baupenner/clip/ScrumptiousSpookyShieldLitFam-gt-ZyrlhoBmi0X8_",
       "title": "Militärbasis ich komme 🤣🤣🤣🤣",
       "creator": "BauPenner",
-      "views": 892,
+      "views": 911,
       "created_at": "2026-12-14T18:19:20Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/goddesstota/clip/BumblingAnimatedDeerDansGame-5JLWUT5g1Cxy1xiL",
-      "title": "why she look this good",
-      "creator": "GoddessTota",
-      "views": 854,
-      "created_at": "2026-12-14T03:56:47Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/goddesstota/clip/PoisedCorrectLarkStinkyCheese-44C2Y5qBewkTdgQH",
-      "title": "lol",
-      "creator": "GoddessTota",
-      "views": 827,
-      "created_at": "2026-12-14T04:11:56Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/dahlia/clip/MoistStylishWoodpeckerKappaClaus-fbxxMvhcZJY7c5kF",
       "title": "Where are you off to?",
       "creator": "Dahlia",
-      "views": 825,
+      "views": 872,
       "created_at": "2026-12-14T19:25:33Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/shylily/clip/OptimisticTangentialAsparagusCopyThis-j1b-jQ_6zg1KahWx",
-      "title": "BOUNCY",
-      "creator": "Shylily",
-      "views": 817,
-      "created_at": "2026-12-13T21:33:28Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/goddesstota/clip/RoundPuzzledSpiderGingerPower-MOa-hlERemKz8Z4Y",
-      "title": "lets rob this place",
-      "creator": "GoddessTota",
-      "views": 798,
-      "created_at": "2026-12-14T03:52:29Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/goddesstota/clip/SpineyDeadTruffleNinjaGrumpy-xzPlUs5RU5fNYJ7F",
-      "title": "i tried fr",
-      "creator": "GoddessTota",
-      "views": 796,
-      "created_at": "2026-12-14T04:13:11Z",
+      "url": "https://www.twitch.tv/kyootbot/clip/PlausibleHappyTapirThunBeast-sqXQtNXy7KaTqhyF",
+      "title": "wasted",
+      "creator": "kyootbot",
+      "views": 836,
+      "created_at": "2026-12-15T00:58:50Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/baupenner/clip/VibrantZealousRavenPanicBasket-hrJPTTDG39gO_qE-",
       "title": "BMX in Militärbasis die 2te 🤣🤣",
       "creator": "BauPenner",
-      "views": 783,
+      "views": 792,
       "created_at": "2026-12-14T18:25:46Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/darkviperau/clip/CreativeSingleAyeayePanicVis-mN78wneFpXx7ZIgO",
-      "title": "test",
-      "creator": "DarkViperAU",
-      "views": 733,
-      "created_at": "2026-12-13T23:38:07Z",
+      "url": "https://www.twitch.tv/vinesauce/clip/FurryCheerfulWerewolfAsianGlow-UVQCPgDt_JzpBX-G",
+      "title": "Squirrel gets red-misted",
+      "creator": "Vinesauce",
+      "views": 768,
+      "created_at": "2026-12-15T06:34:19Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/notyoungmulti/clip/SavoryTriumphantReindeerSeemsGood-7bEUE6jIeGM5BMUc",
-      "title": "notyoungmulti – moment z czatu",
-      "creator": "notyoungmulti",
-      "views": 699,
-      "created_at": "2026-12-13T20:13:02Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/goddesstota/clip/SmellyProductiveInternSwiftRage-bHsTCGDLfarYa-nr",
-      "title": "its distractimg",
-      "creator": "GoddessTota",
-      "views": 686,
-      "created_at": "2026-12-14T04:16:27Z",
+      "url": "https://www.twitch.tv/roier/clip/OilySuspiciousPterodactylMcaT-LLK3uqNyGY2U0LUD",
+      "title": "habla como quackity",
+      "creator": "Roier",
+      "views": 701,
+      "created_at": "2026-12-15T01:21:14Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/dahlia/clip/DaintyAgitatedDonutTwitchRaid-4aoGPvhAEbd2Et-X",
       "title": "Police Brutality",
       "creator": "Dahlia",
-      "views": 670,
+      "views": 682,
       "created_at": "2026-12-14T19:15:20Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/baupenner/clip/SteamyDarkWhaleGrammarKing-O5D_tZP9t8eGE90d",
+      "title": "Wenn man verfolt wird 🤣",
+      "creator": "BauPenner",
+      "views": 664,
+      "created_at": "2026-12-15T19:19:38Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/aryssa614/clip/PiliableSucculentDeerTebowing-iLI7qsxaTCZC0_ks",
+      "title": "look at my wife",
+      "creator": "Aryssa614",
+      "views": 641,
+      "created_at": "2026-12-14T17:22:33Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/loserfruit/clip/MildHelpfulBeefFutureMan-iZsOhwGVbf7ojGTV",
+      "title": "this Lambo wasnt meant for flying",
+      "creator": "Loserfruit",
+      "views": 633,
+      "created_at": "2026-12-15T12:02:18Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/fuslie/clip/CuriousFlaccidMeerkatSMOrc-t5w5ks56gE1AH-2N",
+      "title": "shooting hairdresser in the head",
+      "creator": "fuslie",
+      "views": 629,
+      "created_at": "2026-12-14T23:20:05Z",
       "permission": "not_verified"
     }
   ]
