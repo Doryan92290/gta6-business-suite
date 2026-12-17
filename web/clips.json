@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:08:40Z",
+  "updated_at": "2026-12-17T15:12:18Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
@@ -7,7 +7,7 @@
       "url": "https://www.twitch.tv/tminnzy/clip/BlindingProtectiveOkapiBleedPurple-N66JI6pnbfm8xiFv",
       "title": "I WAS NOT READY FOR GTA 6'S ENDING 🫨",
       "creator": "Tminnzy",
-      "views": 112790,
+      "views": 200003,
       "created_at": "2026-12-16T05:07:21Z",
       "permission": "not_verified"
     },
@@ -15,7 +15,7 @@
       "url": "https://www.twitch.tv/tminnzy/clip/HilariousTubularChinchillaPanicBasket-y8OjSlJmPYmFkkR_",
       "title": "BRO, THIS IS GRAND THEFT AUTO, NOT THE SIMS 🤦🏽‍♂️",
       "creator": "Tminnzy",
-      "views": 20589,
+      "views": 20779,
       "created_at": "2026-12-16T02:26:25Z",
       "permission": "not_verified"
     },
@@ -23,7 +23,7 @@
       "url": "https://www.twitch.tv/chiblee/clip/PiliableDistinctMochaRiPepperonis-44-iNPiqFHzxGHpZ",
       "title": "Chiblee tries to meet chatter's mom",
       "creator": "chiblee",
-      "views": 3069,
+      "views": 3276,
       "created_at": "2026-12-15T22:20:26Z",
       "permission": "not_verified"
     },
@@ -31,15 +31,31 @@
       "url": "https://www.twitch.tv/dunc/clip/SpikyWittyClipsdadSaltBae-OpU_1-CVH6y8rmVH",
       "title": "Jessikah Stream Trailer",
       "creator": "Dunc",
-      "views": 2625,
+      "views": 3233,
       "created_at": "2026-12-16T07:07:04Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/dunc/clip/AverageFunnyKoupreyShadyLulu-d8DsgiB9MNaxsuY0",
+      "title": "Body Check !!!",
+      "creator": "Dunc",
+      "views": 2316,
+      "created_at": "2026-12-16T06:34:01Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/jerma985/clip/HelpfulPreciousGarageMoreCowbell-Uq69vs5ZjJkEIi3R",
+      "title": "why did he shoot her?",
+      "creator": "Jerma985",
+      "views": 1456,
+      "created_at": "2026-12-16T21:11:42Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/emiru/clip/TangentialVastOpossumAMPTropPunch-qFKy6_3SY3jiP0FZ",
       "title": "uh",
       "creator": "Emiru",
-      "views": 1248,
+      "views": 1448,
       "created_at": "2026-12-15T23:00:37Z",
       "permission": "not_verified"
     },
@@ -47,87 +63,63 @@
       "url": "https://www.twitch.tv/emiru/clip/IntelligentAnimatedMarjoramYouWHY-S0eRiZ-ovSOglvpI",
       "title": "S OMEGALUL Y",
       "creator": "Emiru",
-      "views": 1202,
+      "views": 1422,
       "created_at": "2026-12-15T23:52:45Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/vinesauce/clip/FurryCheerfulWerewolfAsianGlow-UVQCPgDt_JzpBX-G",
-      "title": "Squirrel gets red-misted",
-      "creator": "Vinesauce",
-      "views": 1166,
-      "created_at": "2026-12-15T06:34:19Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/loserfruit/clip/MildHelpfulBeefFutureMan-iZsOhwGVbf7ojGTV",
-      "title": "this Lambo wasnt meant for flying",
-      "creator": "Loserfruit",
-      "views": 1153,
-      "created_at": "2026-12-15T12:02:18Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/emiru/clip/EphemeralBlightedEndiveRitzMitz-vMm-SAxCm-1JgWbs",
-      "title": "AI Bot Lol",
-      "creator": "Emiru",
-      "views": 1132,
-      "created_at": "2026-12-16T00:25:02Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/dunc/clip/AverageFunnyKoupreyShadyLulu-d8DsgiB9MNaxsuY0",
-      "title": "Body Check !!!",
-      "creator": "Dunc",
-      "views": 1128,
-      "created_at": "2026-12-16T06:34:01Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/baupenner/clip/CleverImportantStinkbugDxCat-0mzberS8lVD1vFYu",
-      "title": "E- Scooter Profi 🤣🤣",
-      "creator": "BauPenner",
-      "views": 1081,
-      "created_at": "2026-12-15T19:33:08Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/jerma985/clip/HelpfulPreciousGarageMoreCowbell-Uq69vs5ZjJkEIi3R",
-      "title": "why did he shoot her?",
-      "creator": "Jerma985",
-      "views": 1038,
-      "created_at": "2026-12-16T21:11:42Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/aryssa614/clip/ObedientDependableScallionDxAbomb-DqI3ZWvGNFalW8mP",
-      "title": "is that a bug on the wall?????",
-      "creator": "Aryssa614",
-      "views": 1030,
-      "created_at": "2026-12-15T19:04:25Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/lru_rose/clip/SpikyPuzzledTireYouDontSay-CYUYr1G-KZ-kwA8T",
       "title": "я сгорел",
       "creator": "LRU_ROSE",
-      "views": 1011,
+      "views": 1366,
       "created_at": "2026-12-16T17:45:04Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/emiru/clip/EphemeralBlightedEndiveRitzMitz-vMm-SAxCm-1JgWbs",
+      "title": "AI Bot Lol",
+      "creator": "Emiru",
+      "views": 1319,
+      "created_at": "2026-12-16T00:25:02Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/schradin/clip/VictoriousIncredulousPigeonCclamChamp-ZB_DtW9fNldGwzgX",
       "title": "elusa",
       "creator": "SCHRADIN",
-      "views": 984,
+      "views": 1226,
       "created_at": "2026-12-15T22:11:52Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/aryssa614/clip/ObedientDependableScallionDxAbomb-DqI3ZWvGNFalW8mP",
+      "title": "is that a bug on the wall?????",
+      "creator": "Aryssa614",
+      "views": 1165,
+      "created_at": "2026-12-15T19:04:25Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/baupenner/clip/WonderfulStylishGarbageGivePLZ-C3nn9RZfrx-HcFLg",
+      "title": "Tanklaster challange ERFOLGREICH 🤣",
+      "creator": "BauPenner",
+      "views": 1129,
+      "created_at": "2026-12-16T19:14:40Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/baupenner/clip/CleverImportantStinkbugDxCat-0mzberS8lVD1vFYu",
+      "title": "E- Scooter Profi 🤣🤣",
+      "creator": "BauPenner",
+      "views": 1088,
+      "created_at": "2026-12-15T19:33:08Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/elquaria/clip/CharmingBlightedFalconSpicyBoy-A2A52gSQddRzcJTO",
       "title": "Sam noch nie so sprachlos gewesen",
       "creator": "Elquaria",
-      "views": 929,
+      "views": 1003,
       "created_at": "2026-12-15T17:42:55Z",
       "permission": "not_verified"
     },
@@ -135,31 +127,39 @@
       "url": "https://www.twitch.tv/lru_rose/clip/ExpensiveAdventurousSandpiperOptimizePrime-xsEhrQtWuA_V0zbD",
       "title": "магазин фигня",
       "creator": "LRU_ROSE",
-      "views": 909,
+      "views": 1001,
       "created_at": "2026-12-16T18:42:06Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/baupenner/clip/SmokyGlutenFreeWolfStrawBeary-MQ9j_Rgvi5p58DBv",
-      "title": "Die Ohrfeige ! 🤣 🤣",
-      "creator": "BauPenner",
-      "views": 878,
-      "created_at": "2026-12-15T19:36:20Z",
+      "url": "https://www.twitch.tv/jerma985/clip/NaiveSparklyUdonFrankerZ-rpI4_iQmc8uEIRA4",
+      "title": "into orbit",
+      "creator": "Jerma985",
+      "views": 946,
+      "created_at": "2026-12-16T22:42:42Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/catsen/clip/EncouragingLazyPuffinOpieOP-ov-lnLMLmLVwqtp7",
-      "title": "Im a good driver watch this",
-      "creator": "catsen",
-      "views": 865,
-      "created_at": "2026-12-15T06:45:55Z",
+      "url": "https://www.twitch.tv/teamtrannos/clip/BashfulFrozenSageArsonNoSexy-ZPmT9rJUtAe3GV-s",
+      "title": "😂",
+      "creator": "teamtrannos",
+      "views": 942,
+      "created_at": "2026-12-17T00:03:28Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/spite/clip/SwissNiceAntelopePunchTrees-jqdptkGK8yPOdK46",
+      "title": "Love is in, Love is romantic! <3 LOL",
+      "creator": "Spite",
+      "views": 933,
+      "created_at": "2026-12-15T16:57:56Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/lru_rose/clip/AmorphousAgileCougarWholeWheat-O6mM8TEYLZy00MLc",
       "title": "не в настроении",
       "creator": "LRU_ROSE",
-      "views": 838,
+      "views": 907,
       "created_at": "2026-12-16T17:34:15Z",
       "permission": "not_verified"
     }
