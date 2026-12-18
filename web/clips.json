@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:07:27Z",
+  "updated_at": "2026-12-18T20:37:54Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
@@ -7,7 +7,7 @@
       "url": "https://www.twitch.tv/mcpieoff/clip/RelentlessVastDadPJSugar-QwvuDjI53ApyND7R",
       "title": "GTA 6 Moment",
       "creator": "McPieoff",
-      "views": 9243,
+      "views": 9407,
       "created_at": "2026-12-18T10:42:34Z",
       "permission": "not_verified"
     },
@@ -15,7 +15,7 @@
       "url": "https://www.twitch.tv/jerma985/clip/HelpfulPreciousGarageMoreCowbell-Uq69vs5ZjJkEIi3R",
       "title": "why did he shoot her?",
       "creator": "Jerma985",
-      "views": 3190,
+      "views": 3884,
       "created_at": "2026-12-16T21:11:42Z",
       "permission": "not_verified"
     },
@@ -23,7 +23,7 @@
       "url": "https://www.twitch.tv/kyootbot/clip/AssiduousEsteemedSrirachaOMGScoots-JFpDZB-ItHYh8vaX",
       "title": "Driver",
       "creator": "kyootbot",
-      "views": 3084,
+      "views": 3589,
       "created_at": "2026-12-18T05:43:00Z",
       "permission": "not_verified"
     },
@@ -31,7 +31,7 @@
       "url": "https://www.twitch.tv/illojuan/clip/PiercingResourcefulKiwiYee-oa3a9durj3MGRFNi",
       "title": "uy lucia",
       "creator": "IlloJuan",
-      "views": 2704,
+      "views": 3343,
       "created_at": "2026-12-18T00:06:55Z",
       "permission": "not_verified"
     },
@@ -39,31 +39,15 @@
       "url": "https://www.twitch.tv/jerma985/clip/NaiveSparklyUdonFrankerZ-rpI4_iQmc8uEIRA4",
       "title": "into orbit",
       "creator": "Jerma985",
-      "views": 2501,
+      "views": 2927,
       "created_at": "2026-12-16T22:42:42Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/teamtrannos/clip/BashfulFrozenSageArsonNoSexy-ZPmT9rJUtAe3GV-s",
-      "title": "😂",
-      "creator": "teamtrannos",
-      "views": 1605,
-      "created_at": "2026-12-17T00:03:28Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/lru_rose/clip/IntelligentShyBatteryDancingBaby-xWytGmnsJzGe5UJD",
-      "title": "50 лет разработки",
-      "creator": "LRU_ROSE",
-      "views": 1562,
-      "created_at": "2026-12-17T18:51:41Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/chloeyummyyy/clip/AlertObliqueAardvarkBuddhaBar-fFt19-3FIwT0jXvn",
       "title": "Get’Em",
       "creator": "Chloeyummyyy",
-      "views": 1525,
+      "views": 1891,
       "created_at": "2026-12-17T07:36:38Z",
       "permission": "not_verified"
     },
@@ -71,71 +55,47 @@
       "url": "https://www.twitch.tv/illojuan/clip/QuaintPoliteMarjoramBlargNaut-QaOZrhwcoHRr4DX8",
       "title": "cagada viva",
       "creator": "IlloJuan",
-      "views": 1488,
+      "views": 1829,
       "created_at": "2026-12-17T23:30:34Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/teamtrannos/clip/BashfulFrozenSageArsonNoSexy-ZPmT9rJUtAe3GV-s",
+      "title": "😂",
+      "creator": "teamtrannos",
+      "views": 1647,
+      "created_at": "2026-12-17T00:03:28Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/lru_rose/clip/IntelligentShyBatteryDancingBaby-xWytGmnsJzGe5UJD",
+      "title": "50 лет разработки",
+      "creator": "LRU_ROSE",
+      "views": 1623,
+      "created_at": "2026-12-17T18:51:41Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/fuslie/clip/WealthyOddChickpeaKreygasm-0Yin1VTZ5BNjDjtz",
       "title": "high",
       "creator": "fuslie",
-      "views": 1468,
+      "views": 1604,
       "created_at": "2026-12-17T03:34:56Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/lru_rose/clip/SpikyPuzzledTireYouDontSay-CYUYr1G-KZ-kwA8T",
-      "title": "я сгорел",
-      "creator": "LRU_ROSE",
-      "views": 1451,
-      "created_at": "2026-12-16T17:45:04Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/baupenner/clip/WonderfulStylishGarbageGivePLZ-C3nn9RZfrx-HcFLg",
-      "title": "Tanklaster challange ERFOLGREICH 🤣",
-      "creator": "BauPenner",
-      "views": 1241,
-      "created_at": "2026-12-16T19:14:40Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/jerma985/clip/EnchantingWanderingDootDancingBaby-7kQ7-OVVb1MhFZWz",
       "title": "Computer. Put me in the game, computer.",
       "creator": "Jerma985",
-      "views": 1172,
+      "views": 1269,
       "created_at": "2026-12-16T21:16:16Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/teamtrannos/clip/RacyCoweringBorkPJSalt-4ZOB1I5uJsF5offW",
-      "title": "17 του μηνα με τοκο",
-      "creator": "teamtrannos",
-      "views": 1110,
-      "created_at": "2026-12-16T23:55:10Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/lru_rose/clip/ExpensiveAdventurousSandpiperOptimizePrime-xsEhrQtWuA_V0zbD",
-      "title": "магазин фигня",
-      "creator": "LRU_ROSE",
-      "views": 1101,
-      "created_at": "2026-12-16T18:42:06Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/lru_rose/clip/BlazingLitigiousCucumberChocolateRain-ntd1jtUrYrYc00Ph",
-      "title": "лусия не в настроении",
-      "creator": "LRU_ROSE",
-      "views": 1028,
-      "created_at": "2026-12-17T18:13:11Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/illojuan/clip/MoldyEphemeralCatOneHand-yg9aVHqsLBjEgmYZ",
       "title": "año",
       "creator": "IlloJuan",
-      "views": 1025,
+      "views": 1257,
       "created_at": "2026-12-17T21:49:15Z",
       "permission": "not_verified"
     },
@@ -143,24 +103,64 @@
       "url": "https://www.twitch.tv/nyanners/clip/ExquisiteSpotlessLardAllenHuhu-cp4eCOQ8W_XlHO0d",
       "title": "I'm a REALLY good driver",
       "creator": "nyanners",
-      "views": 1006,
+      "views": 1174,
       "created_at": "2026-12-17T00:53:55Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/lru_rose/clip/AmorphousAgileCougarWholeWheat-O6mM8TEYLZy00MLc",
-      "title": "не в настроении",
-      "creator": "LRU_ROSE",
-      "views": 969,
-      "created_at": "2026-12-16T17:34:15Z",
+      "url": "https://www.twitch.tv/teamtrannos/clip/RacyCoweringBorkPJSalt-4ZOB1I5uJsF5offW",
+      "title": "17 του μηνα με τοκο",
+      "creator": "teamtrannos",
+      "views": 1137,
+      "created_at": "2026-12-16T23:55:10Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/baupenner/clip/SpunkyDepressedPartridgePeoplesChamp-5kbogMRg6x5npS_v",
-      "title": "Will nur ein bisschen Schaden machen !!",
+      "url": "https://www.twitch.tv/lru_rose/clip/BlazingLitigiousCucumberChocolateRain-ntd1jtUrYrYc00Ph",
+      "title": "лусия не в настроении",
+      "creator": "LRU_ROSE",
+      "views": 1080,
+      "created_at": "2026-12-17T18:13:11Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/illojuan/clip/PunchyBusyPhoneStrawBeary-89Egz7Ua_SS6q_nZ",
+      "title": "pedete",
+      "creator": "IlloJuan",
+      "views": 1042,
+      "created_at": "2026-12-17T18:57:56Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/michou/clip/HealthyLongGoblinBigBrother-0Dnp63X3iVUmRpab",
+      "title": ".",
+      "creator": "Michou",
+      "views": 1035,
+      "created_at": "2026-12-17T21:49:45Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/jerma985/clip/TsundereBoringEagleKippa-XGWvgbWgxYhHN-kV",
+      "title": "THIS IS SPARTA!",
+      "creator": "Jerma985",
+      "views": 987,
+      "created_at": "2026-12-16T23:01:26Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/baupenner/clip/StupidFriendlyMosquitoNinjaGrumpy-iElm-oyNna0QysaZ",
+      "title": "OMG voll Normal 🤣🤣",
       "creator": "BauPenner",
-      "views": 905,
-      "created_at": "2026-12-16T19:10:45Z",
+      "views": 941,
+      "created_at": "2026-12-17T18:43:34Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/illojuan/clip/GrossAstuteOkapiMikeHogu-wGPC5ztZn5EoBEo7",
+      "title": "joer lucia",
+      "creator": "IlloJuan",
+      "views": 875,
+      "created_at": "2026-12-18T00:10:39Z",
       "permission": "not_verified"
     }
   ]
