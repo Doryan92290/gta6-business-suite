@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:21:39Z",
+  "updated_at": "2026-12-19T19:53:21Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
@@ -7,15 +7,23 @@
       "url": "https://www.twitch.tv/mcpieoff/clip/RelentlessVastDadPJSugar-QwvuDjI53ApyND7R",
       "title": "GTA 6 Moment",
       "creator": "McPieoff",
-      "views": 9816,
+      "views": 9915,
       "created_at": "2026-12-18T10:42:34Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/tvgnobrega/clip/SourArtsyRaccoonSSSsss-ePHE69uwpRMy5E_R",
+      "title": "Medico ia Colocar o Jason para MIMI!!!",
+      "creator": "TvgNobrega",
+      "views": 5653,
+      "created_at": "2026-12-19T11:39:55Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/illojuan/clip/PiercingResourcefulKiwiYee-oa3a9durj3MGRFNi",
       "title": "uy lucia",
       "creator": "IlloJuan",
-      "views": 4696,
+      "views": 5078,
       "created_at": "2026-12-18T00:06:55Z",
       "permission": "not_verified"
     },
@@ -23,47 +31,47 @@
       "url": "https://www.twitch.tv/kyootbot/clip/AssiduousEsteemedSrirachaOMGScoots-JFpDZB-ItHYh8vaX",
       "title": "Driver",
       "creator": "kyootbot",
-      "views": 4384,
+      "views": 4694,
       "created_at": "2026-12-18T05:43:00Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/illojuan/clip/QuaintPoliteMarjoramBlargNaut-QaOZrhwcoHRr4DX8",
-      "title": "cagada viva",
-      "creator": "IlloJuan",
-      "views": 2918,
-      "created_at": "2026-12-17T23:30:34Z",
+      "url": "https://www.twitch.tv/tvgnobrega/clip/ExuberantWiseTaroRuleFive-Dn_XG-IbN81rhp_B",
+      "title": "Como Matar um DODO hehehehe",
+      "creator": "TvgNobrega",
+      "views": 3330,
+      "created_at": "2026-12-19T11:25:12Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/isthisemmiep/clip/AdventurousFamousClintmullinsNomNom-pDj3Wt5ZV_sueImY",
       "title": "ARE WE BOB THE BUILDER! !socials !discord",
       "creator": "isthisemmiep",
-      "views": 2340,
+      "views": 3261,
       "created_at": "2026-12-18T04:24:58Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/tvgnobrega/clip/SourArtsyRaccoonSSSsss-ePHE69uwpRMy5E_R",
-      "title": "Medico ia Colocar o Jason para MIMI!!!",
-      "creator": "TvgNobrega",
-      "views": 1751,
-      "created_at": "2026-12-19T11:39:55Z",
+      "url": "https://www.twitch.tv/illojuan/clip/QuaintPoliteMarjoramBlargNaut-QaOZrhwcoHRr4DX8",
+      "title": "cagada viva",
+      "creator": "IlloJuan",
+      "views": 3211,
+      "created_at": "2026-12-17T23:30:34Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/lru_rose/clip/IntelligentShyBatteryDancingBaby-xWytGmnsJzGe5UJD",
-      "title": "50 лет разработки",
-      "creator": "LRU_ROSE",
-      "views": 1654,
-      "created_at": "2026-12-17T18:51:41Z",
+      "url": "https://www.twitch.tv/tvgnobrega/clip/RelatedLongEelKAPOW-M93HjXrWA8-8c89M",
+      "title": "Ensinando a forma errada de Pousar hehehehe!!! Deu ruim",
+      "creator": "TvgNobrega",
+      "views": 2633,
+      "created_at": "2026-12-19T11:59:10Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/illojuan/clip/MoldyEphemeralCatOneHand-yg9aVHqsLBjEgmYZ",
       "title": "año",
       "creator": "IlloJuan",
-      "views": 1625,
+      "views": 1724,
       "created_at": "2026-12-17T21:49:15Z",
       "permission": "not_verified"
     },
@@ -71,96 +79,88 @@
       "url": "https://www.twitch.tv/michou/clip/HealthyLongGoblinBigBrother-0Dnp63X3iVUmRpab",
       "title": ".",
       "creator": "Michou",
-      "views": 1528,
+      "views": 1669,
       "created_at": "2026-12-17T21:49:45Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/vinesauce/clip/EagerInnocentTildePeteZaroll-m8QcElDqYN2bsLM0",
-      "title": "It's GONE",
-      "creator": "Vinesauce",
-      "views": 1437,
-      "created_at": "2026-12-18T05:50:03Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/illojuan/clip/PunchyBusyPhoneStrawBeary-89Egz7Ua_SS6q_nZ",
-      "title": "pedete",
-      "creator": "IlloJuan",
-      "views": 1314,
-      "created_at": "2026-12-17T18:57:56Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/tvgnobrega/clip/ExuberantWiseTaroRuleFive-Dn_XG-IbN81rhp_B",
-      "title": "Como Matar um DODO hehehehe",
-      "creator": "TvgNobrega",
-      "views": 1310,
-      "created_at": "2026-12-19T11:25:12Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/illojuan/clip/GrossAstuteOkapiMikeHogu-wGPC5ztZn5EoBEo7",
-      "title": "joer lucia",
-      "creator": "IlloJuan",
-      "views": 1291,
-      "created_at": "2026-12-18T00:10:39Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/michou/clip/EvilFreezingFloofThunBeast-W_gdfQxEAOWmnQ7w",
-      "title": "Distributeur OUI",
-      "creator": "Michou",
-      "views": 1224,
-      "created_at": "2026-12-17T21:25:16Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/jerma985/clip/WiseCogentCourgetteGOWSkull--3njuIy9fLiVbJuB",
       "title": "SHOTGUN",
       "creator": "Jerma985",
-      "views": 1213,
+      "views": 1579,
       "created_at": "2026-12-19T01:17:49Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/pokelawls/clip/GoodPopularSparrowVoteYea-iN1Gghg-rqwjt1HL",
-      "title": "yeet",
-      "creator": "pokelawls",
-      "views": 1184,
-      "created_at": "2026-12-17T16:43:58Z",
+      "url": "https://www.twitch.tv/vinesauce/clip/EagerInnocentTildePeteZaroll-m8QcElDqYN2bsLM0",
+      "title": "It's GONE",
+      "creator": "Vinesauce",
+      "views": 1578,
+      "created_at": "2026-12-18T05:50:03Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/lru_rose/clip/BlazingLitigiousCucumberChocolateRain-ntd1jtUrYrYc00Ph",
-      "title": "лусия не в настроении",
-      "creator": "LRU_ROSE",
-      "views": 1113,
-      "created_at": "2026-12-17T18:13:11Z",
+      "url": "https://www.twitch.tv/illojuan/clip/GrossAstuteOkapiMikeHogu-wGPC5ztZn5EoBEo7",
+      "title": "joer lucia",
+      "creator": "IlloJuan",
+      "views": 1432,
+      "created_at": "2026-12-18T00:10:39Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/alinarinrin/clip/GrossColorfulYakinikuDatSheffy-FX75W4fa7O21uT9a",
       "title": "Ах ты с..ка!😈",
       "creator": "AlinaRinRin",
-      "views": 1049,
+      "views": 1310,
       "created_at": "2026-12-17T21:05:10Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/sabaku_no_sutoriimaa/clip/SmoothBlindingAnteaterPipeHype-kpQUDMwbblEgsqZy",
-      "title": "Il lato oscuro di Mike",
-      "creator": "Sabaku_no_Sutoriimaa",
-      "views": 1039,
-      "created_at": "2026-12-17T15:07:48Z",
+      "url": "https://www.twitch.tv/michou/clip/EvilFreezingFloofThunBeast-W_gdfQxEAOWmnQ7w",
+      "title": "Distributeur OUI",
+      "creator": "Michou",
+      "views": 1278,
+      "created_at": "2026-12-17T21:25:16Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/baupenner/clip/StupidFriendlyMosquitoNinjaGrumpy-iElm-oyNna0QysaZ",
-      "title": "OMG voll Normal 🤣🤣",
-      "creator": "BauPenner",
-      "views": 972,
-      "created_at": "2026-12-17T18:43:34Z",
+      "url": "https://www.twitch.tv/aryssa614/clip/SpunkyTrustworthyHyenaDeIlluminati-DiiUtioyXdV0AwfM",
+      "title": "you have nice tatas",
+      "creator": "Aryssa614",
+      "views": 1121,
+      "created_at": "2026-12-18T18:32:19Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/illojuan/clip/SucculentUnusualPlumberVoHiYo-sEHejUUQrQ74MT9l",
+      "title": "??",
+      "creator": "IlloJuan",
+      "views": 1029,
+      "created_at": "2026-12-18T00:06:47Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/jerma985/clip/SucculentFrigidCheesecakeVoteNay-AxdwbrG-oWz3XSTA",
+      "title": "jumpscare",
+      "creator": "Jerma985",
+      "views": 1019,
+      "created_at": "2026-12-19T00:39:17Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/kyootbot/clip/MagnificentSassyCattleTooSpicy-7Maiwo8yY97S9E0E",
+      "title": "Kyoot makin it rain (Stunlocked)",
+      "creator": "kyootbot",
+      "views": 870,
+      "created_at": "2026-12-18T02:41:19Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/illojuan/clip/SaltyThirstyQueleaTBTacoLeft-KokUpPZA1mzvOnKs",
+      "title": "porque odias a jason?",
+      "creator": "IlloJuan",
+      "views": 847,
+      "created_at": "2026-12-17T23:47:49Z",
       "permission": "not_verified"
     }
   ]
