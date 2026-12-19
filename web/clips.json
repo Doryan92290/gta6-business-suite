@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:53:21Z",
+  "updated_at": "2026-12-19T23:11:31Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
@@ -7,7 +7,7 @@
       "url": "https://www.twitch.tv/mcpieoff/clip/RelentlessVastDadPJSugar-QwvuDjI53ApyND7R",
       "title": "GTA 6 Moment",
       "creator": "McPieoff",
-      "views": 9915,
+      "views": 9969,
       "created_at": "2026-12-18T10:42:34Z",
       "permission": "not_verified"
     },
@@ -15,7 +15,7 @@
       "url": "https://www.twitch.tv/tvgnobrega/clip/SourArtsyRaccoonSSSsss-ePHE69uwpRMy5E_R",
       "title": "Medico ia Colocar o Jason para MIMI!!!",
       "creator": "TvgNobrega",
-      "views": 5653,
+      "views": 5817,
       "created_at": "2026-12-19T11:39:55Z",
       "permission": "not_verified"
     },
@@ -23,7 +23,7 @@
       "url": "https://www.twitch.tv/illojuan/clip/PiercingResourcefulKiwiYee-oa3a9durj3MGRFNi",
       "title": "uy lucia",
       "creator": "IlloJuan",
-      "views": 5078,
+      "views": 5304,
       "created_at": "2026-12-18T00:06:55Z",
       "permission": "not_verified"
     },
@@ -31,23 +31,15 @@
       "url": "https://www.twitch.tv/kyootbot/clip/AssiduousEsteemedSrirachaOMGScoots-JFpDZB-ItHYh8vaX",
       "title": "Driver",
       "creator": "kyootbot",
-      "views": 4694,
+      "views": 4917,
       "created_at": "2026-12-18T05:43:00Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/tvgnobrega/clip/ExuberantWiseTaroRuleFive-Dn_XG-IbN81rhp_B",
-      "title": "Como Matar um DODO hehehehe",
-      "creator": "TvgNobrega",
-      "views": 3330,
-      "created_at": "2026-12-19T11:25:12Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/isthisemmiep/clip/AdventurousFamousClintmullinsNomNom-pDj3Wt5ZV_sueImY",
       "title": "ARE WE BOB THE BUILDER! !socials !discord",
       "creator": "isthisemmiep",
-      "views": 3261,
+      "views": 3849,
       "created_at": "2026-12-18T04:24:58Z",
       "permission": "not_verified"
     },
@@ -55,39 +47,47 @@
       "url": "https://www.twitch.tv/illojuan/clip/QuaintPoliteMarjoramBlargNaut-QaOZrhwcoHRr4DX8",
       "title": "cagada viva",
       "creator": "IlloJuan",
-      "views": 3211,
+      "views": 3442,
       "created_at": "2026-12-17T23:30:34Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/tvgnobrega/clip/ExuberantWiseTaroRuleFive-Dn_XG-IbN81rhp_B",
+      "title": "Como Matar um DODO hehehehe",
+      "creator": "TvgNobrega",
+      "views": 3416,
+      "created_at": "2026-12-19T11:25:12Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/tvgnobrega/clip/RelatedLongEelKAPOW-M93HjXrWA8-8c89M",
       "title": "Ensinando a forma errada de Pousar hehehehe!!! Deu ruim",
       "creator": "TvgNobrega",
-      "views": 2633,
+      "views": 2683,
       "created_at": "2026-12-19T11:59:10Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/illojuan/clip/MoldyEphemeralCatOneHand-yg9aVHqsLBjEgmYZ",
-      "title": "año",
-      "creator": "IlloJuan",
-      "views": 1724,
-      "created_at": "2026-12-17T21:49:15Z",
+      "url": "https://www.twitch.tv/zoreee/clip/SpeedyDirtyHorseradishBudBlast-HIO8vESmdaAI1LOL",
+      "title": "Scooter Trick Jumps",
+      "creator": "ZoReee",
+      "views": 2429,
+      "created_at": "2026-12-19T20:21:12Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/michou/clip/HealthyLongGoblinBigBrother-0Dnp63X3iVUmRpab",
-      "title": ".",
-      "creator": "Michou",
-      "views": 1669,
-      "created_at": "2026-12-17T21:49:45Z",
+      "url": "https://www.twitch.tv/zoreee/clip/VainSeductiveKangarooFreakinStinkin-sAmyQ_IaQBNDJItn",
+      "title": "I FOUND MY BABY",
+      "creator": "ZoReee",
+      "views": 1769,
+      "created_at": "2026-12-19T19:49:25Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/jerma985/clip/WiseCogentCourgetteGOWSkull--3njuIy9fLiVbJuB",
       "title": "SHOTGUN",
       "creator": "Jerma985",
-      "views": 1579,
+      "views": 1716,
       "created_at": "2026-12-19T01:17:49Z",
       "permission": "not_verified"
     },
@@ -95,7 +95,7 @@
       "url": "https://www.twitch.tv/vinesauce/clip/EagerInnocentTildePeteZaroll-m8QcElDqYN2bsLM0",
       "title": "It's GONE",
       "creator": "Vinesauce",
-      "views": 1578,
+      "views": 1709,
       "created_at": "2026-12-18T05:50:03Z",
       "permission": "not_verified"
     },
@@ -103,64 +103,64 @@
       "url": "https://www.twitch.tv/illojuan/clip/GrossAstuteOkapiMikeHogu-wGPC5ztZn5EoBEo7",
       "title": "joer lucia",
       "creator": "IlloJuan",
-      "views": 1432,
+      "views": 1566,
       "created_at": "2026-12-18T00:10:39Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/alinarinrin/clip/GrossColorfulYakinikuDatSheffy-FX75W4fa7O21uT9a",
-      "title": "Ах ты с..ка!😈",
-      "creator": "AlinaRinRin",
-      "views": 1310,
-      "created_at": "2026-12-17T21:05:10Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/michou/clip/EvilFreezingFloofThunBeast-W_gdfQxEAOWmnQ7w",
-      "title": "Distributeur OUI",
-      "creator": "Michou",
-      "views": 1278,
-      "created_at": "2026-12-17T21:25:16Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/aryssa614/clip/SpunkyTrustworthyHyenaDeIlluminati-DiiUtioyXdV0AwfM",
       "title": "you have nice tatas",
       "creator": "Aryssa614",
-      "views": 1121,
+      "views": 1229,
       "created_at": "2026-12-18T18:32:19Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/illojuan/clip/SucculentUnusualPlumberVoHiYo-sEHejUUQrQ74MT9l",
-      "title": "??",
-      "creator": "IlloJuan",
-      "views": 1029,
-      "created_at": "2026-12-18T00:06:47Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/jerma985/clip/SucculentFrigidCheesecakeVoteNay-AxdwbrG-oWz3XSTA",
       "title": "jumpscare",
       "creator": "Jerma985",
-      "views": 1019,
+      "views": 1130,
       "created_at": "2026-12-19T00:39:17Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/illojuan/clip/SucculentUnusualPlumberVoHiYo-sEHejUUQrQ74MT9l",
+      "title": "??",
+      "creator": "IlloJuan",
+      "views": 1073,
+      "created_at": "2026-12-18T00:06:47Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/staryuuki/clip/CrackyBraveBatteryPartyTime-B5g4QdUs1DxxmlhX",
+      "title": "AL FIN",
+      "creator": "Staryuuki",
+      "views": 955,
+      "created_at": "2026-12-19T05:48:16Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/illojuan/clip/QuaintFrozenParrotKAPOW-go0SENX1SSfl08Pz",
+      "title": "13 Anos",
+      "creator": "IlloJuan",
+      "views": 947,
+      "created_at": "2026-12-17T23:56:36Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/acie/clip/ImportantHedonisticPigPunchTrees-O6RWMN_1XdLQymKv",
+      "title": "LMAO",
+      "creator": "Acie",
+      "views": 946,
+      "created_at": "2026-12-19T01:10:03Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/kyootbot/clip/MagnificentSassyCattleTooSpicy-7Maiwo8yY97S9E0E",
       "title": "Kyoot makin it rain (Stunlocked)",
       "creator": "kyootbot",
-      "views": 870,
+      "views": 934,
       "created_at": "2026-12-18T02:41:19Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/illojuan/clip/SaltyThirstyQueleaTBTacoLeft-KokUpPZA1mzvOnKs",
-      "title": "porque odias a jason?",
-      "creator": "IlloJuan",
-      "views": 847,
-      "created_at": "2026-12-17T23:47:49Z",
       "permission": "not_verified"
     }
   ]
