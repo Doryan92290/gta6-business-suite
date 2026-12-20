@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:40:37Z",
+  "updated_at": "2026-12-20T20:11:25Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
@@ -7,7 +7,7 @@
       "url": "https://www.twitch.tv/dragonboba_vt/clip/CuriousHealthyAyeayeJKanStyle-uD14lhpVUL9KO0zk",
       "title": "woman with a bike",
       "creator": "dragonboba_vt",
-      "views": 16071,
+      "views": 36384,
       "created_at": "2026-12-19T21:56:58Z",
       "permission": "not_verified"
     },
@@ -15,7 +15,7 @@
       "url": "https://www.twitch.tv/tvgnobrega/clip/SourArtsyRaccoonSSSsss-ePHE69uwpRMy5E_R",
       "title": "Medico ia Colocar o Jason para MIMI!!!",
       "creator": "TvgNobrega",
-      "views": 6276,
+      "views": 6409,
       "created_at": "2026-12-19T11:39:55Z",
       "permission": "not_verified"
     },
@@ -23,15 +23,23 @@
       "url": "https://www.twitch.tv/tvgnobrega/clip/ExuberantWiseTaroRuleFive-Dn_XG-IbN81rhp_B",
       "title": "Como Matar um DODO hehehehe",
       "creator": "TvgNobrega",
-      "views": 3661,
+      "views": 3713,
       "created_at": "2026-12-19T11:25:12Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/acie/clip/ImportantHedonisticPigPunchTrees-O6RWMN_1XdLQymKv",
+      "title": "LMAO",
+      "creator": "Acie",
+      "views": 3594,
+      "created_at": "2026-12-19T01:10:03Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/tvgnobrega/clip/RelatedLongEelKAPOW-M93HjXrWA8-8c89M",
       "title": "Ensinando a forma errada de Pousar hehehehe!!! Deu ruim",
       "creator": "TvgNobrega",
-      "views": 2844,
+      "views": 2865,
       "created_at": "2026-12-19T11:59:10Z",
       "permission": "not_verified"
     },
@@ -39,23 +47,15 @@
       "url": "https://www.twitch.tv/zoreee/clip/SpeedyDirtyHorseradishBudBlast-HIO8vESmdaAI1LOL",
       "title": "Scooter Trick Jumps",
       "creator": "ZoReee",
-      "views": 2621,
+      "views": 2741,
       "created_at": "2026-12-19T20:21:12Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/acie/clip/ImportantHedonisticPigPunchTrees-O6RWMN_1XdLQymKv",
-      "title": "LMAO",
-      "creator": "Acie",
-      "views": 2571,
-      "created_at": "2026-12-19T01:10:03Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/jerma985/clip/WiseCogentCourgetteGOWSkull--3njuIy9fLiVbJuB",
       "title": "SHOTGUN",
       "creator": "Jerma985",
-      "views": 2140,
+      "views": 2352,
       "created_at": "2026-12-19T01:17:49Z",
       "permission": "not_verified"
     },
@@ -63,7 +63,7 @@
       "url": "https://www.twitch.tv/salomelons/clip/PleasantSuccessfulSowAMPEnergyCherry-Xpnxtbny3VqjJBzS",
       "title": "rogue fit check",
       "creator": "salomelons",
-      "views": 2029,
+      "views": 2186,
       "created_at": "2026-12-19T07:12:08Z",
       "permission": "not_verified"
     },
@@ -71,96 +71,96 @@
       "url": "https://www.twitch.tv/zoreee/clip/VainSeductiveKangarooFreakinStinkin-sAmyQ_IaQBNDJItn",
       "title": "I FOUND MY BABY",
       "creator": "ZoReee",
-      "views": 1896,
+      "views": 1985,
       "created_at": "2026-12-19T19:49:25Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/staryuuki/clip/CrackyBraveBatteryPartyTime-B5g4QdUs1DxxmlhX",
-      "title": "AL FIN",
-      "creator": "Staryuuki",
-      "views": 1632,
-      "created_at": "2026-12-19T05:48:16Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/barbarousking/clip/BenevolentHelplessGnatWutFace-yUQycA4LPgpb0sKY",
       "title": "Triangle Boost",
       "creator": "BarbarousKing",
-      "views": 1619,
+      "views": 1900,
       "created_at": "2026-12-19T18:11:40Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/aryssa614/clip/SpunkyTrustworthyHyenaDeIlluminati-DiiUtioyXdV0AwfM",
-      "title": "you have nice tatas",
-      "creator": "Aryssa614",
-      "views": 1590,
-      "created_at": "2026-12-18T18:32:19Z",
+      "url": "https://www.twitch.tv/staryuuki/clip/CrackyBraveBatteryPartyTime-B5g4QdUs1DxxmlhX",
+      "title": "AL FIN",
+      "creator": "Staryuuki",
+      "views": 1722,
+      "created_at": "2026-12-19T05:48:16Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/jerma985/clip/SucculentFrigidCheesecakeVoteNay-AxdwbrG-oWz3XSTA",
       "title": "jumpscare",
       "creator": "Jerma985",
-      "views": 1355,
+      "views": 1470,
       "created_at": "2026-12-19T00:39:17Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/quarterjade/clip/TolerantColdbloodedCrabsPJSugar-WI0gRHJ8JfquibG1",
-      "title": "lol",
-      "creator": "QuarterJade",
-      "views": 997,
-      "created_at": "2026-12-19T04:42:05Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/adrianachechik_/clip/SpineyFlaccidWormChocolateRain-UEJqaMFyKYGgzgYj",
       "title": "DAY 9 CH #3 GTA VI [PS5 Pro]",
       "creator": "AdrianaChechik_",
-      "views": 926,
+      "views": 1117,
       "created_at": "2026-12-19T06:13:00Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/yaritaiji/clip/DeterminedGeniusLardOSkomodo-2eZEAzdzopX4nrKw",
-      "title": "るーちゃんぶっとんだー⒲",
-      "creator": "たいじ_たいちゃんねる",
-      "views": 915,
-      "created_at": "2026-12-18T15:59:17Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/jerma985/clip/BlindingAuspiciousYogurtMrDestructoid-g4WbOwJeYrcqTMS1",
-      "title": "EXECUTION",
-      "creator": "Jerma985",
-      "views": 910,
-      "created_at": "2026-12-19T01:19:43Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/acie/clip/ObeseBrightLadiesTwitchRaid-uRJ1DUTPvffOKUxu",
       "title": "come hang <3 !balls",
       "creator": "Acie",
-      "views": 893,
+      "views": 1094,
       "created_at": "2026-12-19T01:00:11Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/quarterjade/clip/TolerantColdbloodedCrabsPJSugar-WI0gRHJ8JfquibG1",
+      "title": "lol",
+      "creator": "QuarterJade",
+      "views": 1064,
+      "created_at": "2026-12-19T04:42:05Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/dark_yosip/clip/GrotesqueDependableCheetahHassaanChop-ppfp9I1nOygtA6Ql",
+      "title": "帰国前にカイキの死を聞くヨシャパテ",
+      "creator": "よしぴ",
+      "views": 997,
+      "created_at": "2026-12-20T13:17:54Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/bobbypoffgaming/clip/AgileRealClintmullinsKAPOW-gJk7_RC7WsnWtlAq",
       "title": "\"I just ate an empanada!\"",
       "creator": "BobbyPoffGaming",
-      "views": 886,
+      "views": 951,
       "created_at": "2026-12-18T22:04:50Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/takamiyarion/clip/DrabFamousPorpoiseDogFace-o4XPxiOYdPzc9LB-",
-      "title": "豚",
-      "creator": "鷹宮リオン_にじさんじ",
-      "views": 882,
-      "created_at": "2026-12-18T15:00:51Z",
+      "url": "https://www.twitch.tv/jerma985/clip/BlindingAuspiciousYogurtMrDestructoid-g4WbOwJeYrcqTMS1",
+      "title": "EXECUTION",
+      "creator": "Jerma985",
+      "views": 951,
+      "created_at": "2026-12-19T01:19:43Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/illojuan/clip/AlluringConfidentAlbatrossResidentSleeper-5dcUqmDkM6C4cy6e",
+      "title": "holaa",
+      "creator": "IlloJuan",
+      "views": 842,
+      "created_at": "2026-12-19T19:30:21Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/persephanii/clip/KawaiiTriangularTigerJonCarnage-BFM9swiRHPkHeRYd",
+      "title": "😭rockstar sickash",
+      "creator": "PERSEPHANII",
+      "views": 802,
+      "created_at": "2026-12-20T01:38:04Z",
       "permission": "not_verified"
     }
   ]
