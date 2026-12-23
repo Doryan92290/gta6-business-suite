@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:38:56Z",
+  "updated_at": "2026-12-23T19:08:46Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
@@ -7,7 +7,7 @@
       "url": "https://www.twitch.tv/dragonboba_vt/clip/TrappedCulturedDelicataSMOrc-Dhb2N_b1wZOzJQw5",
       "title": "best car ever",
       "creator": "dragonboba_vt",
-      "views": 151963,
+      "views": 180124,
       "created_at": "2026-12-21T19:13:41Z",
       "permission": "not_verified"
     },
@@ -15,15 +15,39 @@
       "url": "https://www.twitch.tv/stormfall33/clip/FrailPoliteSnakeTooSpicy-Wm9AIwLkgFRflBiM",
       "title": "Storm out of context",
       "creator": "Stormfall33",
-      "views": 7022,
+      "views": 7526,
       "created_at": "2026-12-22T01:27:06Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/michou/clip/CrypticHandsomeLlamaPeteZarollTie-1eZnC98bIxcUAYmI",
+      "title": "FIN 1",
+      "creator": "Michou",
+      "views": 2928,
+      "created_at": "2026-12-23T07:55:10Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/illojuan/clip/LazyDeliciousCoyoteFunRun-laTqtuxr3e7T_c2g",
+      "title": "cómo?",
+      "creator": "IlloJuan",
+      "views": 2438,
+      "created_at": "2026-12-22T21:23:40Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/michou/clip/HomelyAuspiciousKuduSeemsGood-tEQWl6U_QVdgopQ-",
+      "title": "1ERE FIN",
+      "creator": "Michou",
+      "views": 2153,
+      "created_at": "2026-12-23T08:25:17Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/fuslie/clip/TenuousProtectiveTigerSwiftRage-Y9jY9J5OT2Isp0O0",
       "title": "fuslie finds out lenny can't be BOUGHT!!",
       "creator": "fuslie",
-      "views": 1951,
+      "views": 2130,
       "created_at": "2026-12-22T02:50:02Z",
       "permission": "not_verified"
     },
@@ -31,136 +55,112 @@
       "url": "https://www.twitch.tv/stormfall33/clip/KawaiiSincereGoshawkWutFace-XX5zalhHKiGc9Jf3",
       "title": "a big auuaauauughh",
       "creator": "Stormfall33",
-      "views": 1682,
+      "views": 1951,
       "created_at": "2026-12-21T20:26:32Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/illojuan/clip/LazyDeliciousCoyoteFunRun-laTqtuxr3e7T_c2g",
-      "title": "cómo?",
-      "creator": "IlloJuan",
-      "views": 1539,
-      "created_at": "2026-12-22T21:23:40Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/vinesauce/clip/TubularHandsomeMeatloafWTRuck-gx7peEsxcGOwT31c",
-      "title": "8.5 hot beef",
-      "creator": "Vinesauce",
-      "views": 1262,
-      "created_at": "2026-12-22T05:43:50Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/michou/clip/CrypticHandsomeLlamaPeteZarollTie-1eZnC98bIxcUAYmI",
-      "title": "FIN 1",
-      "creator": "Michou",
-      "views": 1232,
-      "created_at": "2026-12-23T07:55:10Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/shylily/clip/ConcernedCalmIguanaAliens-jd3PZ1pBRYX5D7C6",
-      "title": "🦐 GTA 6 TIME! CHAPTER 4 - LIFE IS FINALLY GOOD! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
-      "creator": "Shylily",
-      "views": 1192,
-      "created_at": "2026-12-21T22:32:16Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/michou/clip/AgitatedSolidBulgogiCclamChamp-jjSqxKRlEah3qqMe",
-      "title": "michou kit d'hygiene #1",
-      "creator": "Michou",
-      "views": 1149,
-      "created_at": "2026-12-21T12:07:17Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/michou/clip/HomelyAuspiciousKuduSeemsGood-tEQWl6U_QVdgopQ-",
-      "title": "1ERE FIN",
-      "creator": "Michou",
-      "views": 998,
-      "created_at": "2026-12-23T08:25:17Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/aryssa614/clip/BlitheFaintTardigradeTBCheesePull-VtJSfFpAYZb5kA_H",
-      "title": "amazing start for GTA 6",
-      "creator": "Aryssa614",
-      "views": 995,
-      "created_at": "2026-12-21T16:38:10Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/arckon/clip/AlluringLivelyDragonfruitCclamChamp-o3rBz2DNt_OCT9V_",
-      "title": "Chat-Reaktion",
-      "creator": "Arckon",
-      "views": 964,
-      "created_at": "2026-12-22T16:29:49Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/yaritaiji/clip/ArbitraryDiligentInternMoreCowbell-tFRIab2-MnEm9Z1T",
-      "title": "悪魔の所業",
-      "creator": "たいじ_たいちゃんねる",
-      "views": 963,
-      "created_at": "2026-12-21T17:03:23Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/nyusza/clip/SullenGoldenKuduLitty-BBIvGOMcurvyZKpY",
-      "title": "nyeheheheheh",
-      "creator": "Nyusza",
-      "views": 956,
-      "created_at": "2026-12-21T19:48:23Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/chloe__irl/clip/TsundereUnsightlyHerringTheRinger-e5E9RaT_GFyo9fx0",
-      "title": "Commercial, first try",
-      "creator": "Chloe__IRL",
-      "views": 866,
-      "created_at": "2026-12-22T20:33:57Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/badgalshay/clip/PerfectDeterminedCourgetteAsianGlow-3pSSu71cmJMD1zK4",
-      "title": "let shay suck?",
-      "creator": "BadGalShay",
-      "views": 851,
-      "created_at": "2026-12-21T13:53:39Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/michou/clip/DeadWildSpiderBrainSlug-MkIcXk8QwJ90G3Lp",
       "title": "2EME FIN",
       "creator": "Michou",
-      "views": 793,
+      "views": 1695,
       "created_at": "2026-12-23T08:25:24Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/sabaku_no_sutoriimaa/clip/EnchantingSleepyFlyPeanutButterJellyTime-KLakwhlomvYyZfM3",
-      "title": "frisona",
-      "creator": "Sabaku_no_Sutoriimaa",
-      "views": 780,
-      "created_at": "2026-12-21T16:31:31Z",
+      "url": "https://www.twitch.tv/vinesauce/clip/TubularHandsomeMeatloafWTRuck-gx7peEsxcGOwT31c",
+      "title": "8.5 hot beef",
+      "creator": "Vinesauce",
+      "views": 1418,
+      "created_at": "2026-12-22T05:43:50Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/shylily/clip/ConcernedCalmIguanaAliens-jd3PZ1pBRYX5D7C6",
+      "title": "🦐 GTA 6 TIME! CHAPTER 4 - LIFE IS FINALLY GOOD! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
+      "creator": "Shylily",
+      "views": 1296,
+      "created_at": "2026-12-21T22:32:16Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/arckon/clip/AlluringLivelyDragonfruitCclamChamp-o3rBz2DNt_OCT9V_",
+      "title": "Chat-Reaktion",
+      "creator": "Arckon",
+      "views": 1173,
+      "created_at": "2026-12-22T16:29:49Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/chloe__irl/clip/TsundereUnsightlyHerringTheRinger-e5E9RaT_GFyo9fx0",
+      "title": "Commercial, first try",
+      "creator": "Chloe__IRL",
+      "views": 1163,
+      "created_at": "2026-12-22T20:33:57Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/michou/clip/ExquisitePolitePenguinSpicyBoy-6rkVhmducqEf9OAF",
+      "title": "FIN 3",
+      "creator": "Michou",
+      "views": 1061,
+      "created_at": "2026-12-23T07:55:28Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/nyusza/clip/SullenGoldenKuduLitty-BBIvGOMcurvyZKpY",
+      "title": "nyeheheheheh",
+      "creator": "Nyusza",
+      "views": 985,
+      "created_at": "2026-12-21T19:48:23Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/illojuan/clip/SmilingIntelligentChickpeaAMPTropPunch-3h2Gz6EVQ0rOU7NS",
+      "title": "esquivada épica",
+      "creator": "IlloJuan",
+      "views": 904,
+      "created_at": "2026-12-22T21:14:44Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/ohnepixel/clip/SmoggyCreativeJellyfishPRChase-jaQuk310C5PiIdTA",
+      "title": "gta vi",
+      "creator": "ohnePixel",
+      "views": 862,
+      "created_at": "2026-12-21T19:23:50Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/roier/clip/StormyFamousPangolinWow-mb43HtnqolFrIT3N",
       "title": "Santa cantando 🗣️🎄",
       "creator": "Roier",
-      "views": 775,
+      "views": 814,
       "created_at": "2026-12-21T23:12:44Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/juansguarnizo/clip/AttractiveSilkyHumanSoBayed-fgdECj9xq3PaLkdE",
-      "title": "clip",
-      "creator": "juansguarnizo",
-      "views": 715,
-      "created_at": "2026-12-21T23:28:49Z",
+      "url": "https://www.twitch.tv/chloe__irl/clip/BlightedHilariousHabaneroRuleFive-iYuzPGOUPcnG29zF",
+      "title": "Chloé..... Kiss, OK, now fu@K off",
+      "creator": "Chloe__IRL",
+      "views": 761,
+      "created_at": "2026-12-22T20:46:33Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/mastersnakou/clip/AmusedBillowingDaikonBudStar-MQBLkSs6qBmZ5NJN",
+      "title": "Il a glissé 😄",
+      "creator": "MasterSnakou",
+      "views": 755,
+      "created_at": "2026-12-21T22:39:46Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/angelmelly/clip/BlatantPunchyDonutAliens-RYnPQMQjY_nwpkZD",
+      "title": "early bird gets the worm🌹im the girl that sings on gta 6!!🌹 hiiiiiyaaaa 🌹",
+      "creator": "AngelMelly",
+      "views": 754,
+      "created_at": "2026-12-21T23:53:43Z",
       "permission": "not_verified"
     }
   ]
