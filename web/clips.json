@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:28:04Z",
+  "updated_at": "2026-12-23T00:34:05Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
@@ -7,7 +7,7 @@
       "url": "https://www.twitch.tv/dragonboba_vt/clip/TrappedCulturedDelicataSMOrc-Dhb2N_b1wZOzJQw5",
       "title": "best car ever",
       "creator": "dragonboba_vt",
-      "views": 90556,
+      "views": 110092,
       "created_at": "2026-12-21T19:13:41Z",
       "permission": "not_verified"
     },
@@ -15,79 +15,63 @@
       "url": "https://www.twitch.tv/stormfall33/clip/FrailPoliteSnakeTooSpicy-Wm9AIwLkgFRflBiM",
       "title": "Storm out of context",
       "creator": "Stormfall33",
-      "views": 4905,
+      "views": 5826,
       "created_at": "2026-12-22T01:27:06Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/stormfall33/clip/ProudHomelyPuddingThunBeast-Tlz0y_17QJqsjJSt",
-      "title": "MOVE",
-      "creator": "Stormfall33",
-      "views": 2950,
-      "created_at": "2026-12-20T22:36:30Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/alcapoutee/clip/DifferentMiniatureHeronSSSsss-qJT_Cme4YWgx6iAY",
       "title": "WTF fermer les yeux MDRR",
       "creator": "Alcapoutee",
-      "views": 1529,
+      "views": 1646,
       "created_at": "2026-12-21T00:36:28Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/adrianachechik_/clip/CreativeGrossTrayOneHand-Ylt44tt4MdOsLV4Z",
-      "title": "DAY 10 CH #3 GTA VI [PS5 Pro]",
-      "creator": "AdrianaChechik_",
-      "views": 1255,
-      "created_at": "2026-12-21T06:34:50Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/fuslie/clip/TenuousProtectiveTigerSwiftRage-Y9jY9J5OT2Isp0O0",
       "title": "fuslie finds out lenny can't be BOUGHT!!",
       "creator": "fuslie",
-      "views": 1236,
+      "views": 1599,
       "created_at": "2026-12-22T02:50:02Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/adrianachechik_/clip/CreativeGrossTrayOneHand-Ylt44tt4MdOsLV4Z",
+      "title": "DAY 10 CH #3 GTA VI [PS5 Pro]",
+      "creator": "AdrianaChechik_",
+      "views": 1396,
+      "created_at": "2026-12-21T06:34:50Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/stormfall33/clip/KawaiiSincereGoshawkWutFace-XX5zalhHKiGc9Jf3",
       "title": "a big auuaauauughh",
       "creator": "Stormfall33",
-      "views": 1057,
+      "views": 1348,
       "created_at": "2026-12-21T20:26:32Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/parkenharbor/clip/PrettiestSarcasticKeyboardKreygasm-HMe8aZ6vcQ2WJ4r9",
-      "title": "🚨GTA 6 IS BACKK | !BALLS !NEW",
-      "creator": "parkenharbor",
-      "views": 1015,
-      "created_at": "2026-12-21T00:18:36Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/shylily/clip/FragileLovelyClintBrokeBack-vdYnnZOqFsSImJTC",
-      "title": "Ending on a High Note. (Build back that Relationship~)",
-      "creator": "Shylily",
-      "views": 923,
-      "created_at": "2026-12-20T23:01:23Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/shylily/clip/ConcernedCalmIguanaAliens-jd3PZ1pBRYX5D7C6",
       "title": "🦐 GTA 6 TIME! CHAPTER 4 - LIFE IS FINALLY GOOD! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
       "creator": "Shylily",
-      "views": 860,
+      "views": 1080,
       "created_at": "2026-12-21T22:32:16Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/vinesauce/clip/TubularHandsomeMeatloafWTRuck-gx7peEsxcGOwT31c",
+      "title": "8.5 hot beef",
+      "creator": "Vinesauce",
+      "views": 985,
+      "created_at": "2026-12-22T05:43:50Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/adrianachechik_/clip/CrackyDarlingVelociraptorHassanChop-W_RNNyOH8re3TlHE",
       "title": "DAY 10 CH #3 GTA VI [PS5 Pro]",
       "creator": "AdrianaChechik_",
-      "views": 859,
+      "views": 938,
       "created_at": "2026-12-21T06:51:43Z",
       "permission": "not_verified"
     },
@@ -95,15 +79,31 @@
       "url": "https://www.twitch.tv/nyanners/clip/ObedientEasyOrcaBCWarrior-Mn2Sjqzz5w8rjT7k",
       "title": "😖STUPID TIME WITH PINGK CAT😖COZY SUNDAY CRIMINAL ACTIVITY😖 !merch !supps !nyanpc",
       "creator": "nyanners",
-      "views": 852,
+      "views": 925,
       "created_at": "2026-12-21T02:17:00Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/aryssa614/clip/BlitheFaintTardigradeTBCheesePull-VtJSfFpAYZb5kA_H",
+      "title": "amazing start for GTA 6",
+      "creator": "Aryssa614",
+      "views": 876,
+      "created_at": "2026-12-21T16:38:10Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/nyusza/clip/SullenGoldenKuduLitty-BBIvGOMcurvyZKpY",
+      "title": "nyeheheheheh",
+      "creator": "Nyusza",
+      "views": 867,
+      "created_at": "2026-12-21T19:48:23Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/brucedropemoff/clip/EnthusiasticFastTurnipTheThing-xaxZcGWt6hP_JU6O",
       "title": "w",
       "creator": "BruceDropEmOff",
-      "views": 797,
+      "views": 839,
       "created_at": "2026-12-21T06:24:50Z",
       "permission": "not_verified"
     },
@@ -111,56 +111,56 @@
       "url": "https://www.twitch.tv/yaritaiji/clip/ArbitraryDiligentInternMoreCowbell-tFRIab2-MnEm9Z1T",
       "title": "悪魔の所業",
       "creator": "たいじ_たいちゃんねる",
-      "views": 790,
+      "views": 817,
       "created_at": "2026-12-21T17:03:23Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/nyusza/clip/SullenGoldenKuduLitty-BBIvGOMcurvyZKpY",
-      "title": "nyeheheheheh",
-      "creator": "Nyusza",
-      "views": 778,
-      "created_at": "2026-12-21T19:48:23Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/aryssa614/clip/BlitheFaintTardigradeTBCheesePull-VtJSfFpAYZb5kA_H",
-      "title": "amazing start for GTA 6",
-      "creator": "Aryssa614",
-      "views": 752,
-      "created_at": "2026-12-21T16:38:10Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/vinesauce/clip/TubularHandsomeMeatloafWTRuck-gx7peEsxcGOwT31c",
-      "title": "8.5 hot beef",
-      "creator": "Vinesauce",
-      "views": 691,
-      "created_at": "2026-12-22T05:43:50Z",
+      "url": "https://www.twitch.tv/roier/clip/StormyFamousPangolinWow-mb43HtnqolFrIT3N",
+      "title": "Santa cantando 🗣️🎄",
+      "creator": "Roier",
+      "views": 707,
+      "created_at": "2026-12-21T23:12:44Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/mastersnakou/clip/CarefulBoredCormorantKappaClaus-T5yoZDg4Z9qrQoFW",
       "title": "🤣",
       "creator": "MasterSnakou",
-      "views": 658,
+      "views": 679,
       "created_at": "2026-12-21T17:03:59Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/mastersnakou/clip/ImpossibleBlightedRadicchioOneHand-2FZpsrufxs-H-Fwd",
-      "title": "CHEF 😂",
-      "creator": "MasterSnakou",
-      "views": 650,
-      "created_at": "2026-12-21T17:59:05Z",
+      "url": "https://www.twitch.tv/sabaku_no_sutoriimaa/clip/EnchantingSleepyFlyPeanutButterJellyTime-KLakwhlomvYyZfM3",
+      "title": "frisona",
+      "creator": "Sabaku_no_Sutoriimaa",
+      "views": 679,
+      "created_at": "2026-12-21T16:31:31Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/gingy/clip/IgnorantVastJuiceKlappa-3FJAuAXBElMjjhj2",
       "title": "sorry",
       "creator": "Gingy",
-      "views": 637,
+      "views": 676,
       "created_at": "2026-12-21T01:22:47Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/mastersnakou/clip/ImpossibleBlightedRadicchioOneHand-2FZpsrufxs-H-Fwd",
+      "title": "CHEF 😂",
+      "creator": "MasterSnakou",
+      "views": 667,
+      "created_at": "2026-12-21T17:59:05Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/juansguarnizo/clip/AttractiveSilkyHumanSoBayed-fgdECj9xq3PaLkdE",
+      "title": "clip",
+      "creator": "juansguarnizo",
+      "views": 665,
+      "created_at": "2026-12-21T23:28:49Z",
       "permission": "not_verified"
     }
   ]
