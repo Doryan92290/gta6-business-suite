@@ -1,45 +1,37 @@
 {
-  "updated_at": "2026-12-25T15:49:52Z",
+  "updated_at": "2026-12-25T21:22:50Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
     {
-      "url": "https://www.twitch.tv/dark_yosip/clip/KathishWanderingHamburgerVoteNay--F16TCwsYx4hJ00T",
-      "title": "夢か現(うつつ)かヨシャパテは今日も夢を見る",
-      "creator": "よしぴ",
-      "views": 2582,
-      "created_at": "2026-12-23T16:31:31Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/vinesauce/clip/RespectfulAffluentPotatoMVGame-7zv-VTInmXQiDFBx",
-      "title": "Death by parachute",
-      "creator": "Vinesauce",
-      "views": 1674,
-      "created_at": "2026-12-23T21:05:02Z",
-      "permission": "not_verified"
-    },
-    {
       "url": "https://www.twitch.tv/patstaresat/clip/ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8",
       "title": "Crazy Talk claims another victim",
       "creator": "PatStaresAt",
-      "views": 1563,
+      "views": 1831,
       "created_at": "2026-12-24T20:15:16Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/dark_yosip/clip/EmpathicFantasticSheepTinyFace--AM3YYyzukKmjbcs",
-      "title": "あの続きをもう一度",
-      "creator": "よしぴ",
-      "views": 1535,
-      "created_at": "2026-12-23T16:28:53Z",
+      "url": "https://www.twitch.tv/5opka/clip/TubularMoralTofuMau5-gaBS3wiOIO0u5Coi",
+      "title": "ТОП 5 БАГОВ В ГТА 6",
+      "creator": "5opka",
+      "views": 1154,
+      "created_at": "2026-12-24T20:29:17Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/elquaria/clip/LitigiousTenderShrimpPeanutButterJellyTime-K3wDs9o51G2efo0b",
+      "title": "Bike Fahrer machte alles kaputt",
+      "creator": "Elquaria",
+      "views": 1138,
+      "created_at": "2026-12-24T05:03:17Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/dark_yosip/clip/FragileAbstemiousOrangeHassanChop-vMVPJSBJ3QvRa8Fi",
       "title": "ボス見てますか？",
       "creator": "よしぴ",
-      "views": 1040,
+      "views": 1126,
       "created_at": "2026-12-24T20:01:07Z",
       "permission": "not_verified"
     },
@@ -47,7 +39,7 @@
       "url": "https://www.twitch.tv/parkenharbor/clip/DarkZanyCarabeefPastaThat-kUbPHnZDulqpzjZD",
       "title": "LUCIA WHY?",
       "creator": "parkenharbor",
-      "views": 965,
+      "views": 1093,
       "created_at": "2026-12-24T07:27:56Z",
       "permission": "not_verified"
     },
@@ -55,112 +47,120 @@
       "url": "https://www.twitch.tv/paigethewitch/clip/AmericanPoorHamPanicBasket-iO9QAgIHBu0Ke5Ha",
       "title": "Drop And Roll",
       "creator": "PaigeTheWitch",
-      "views": 885,
+      "views": 963,
       "created_at": "2026-12-24T00:21:04Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/elquaria/clip/LitigiousTenderShrimpPeanutButterJellyTime-K3wDs9o51G2efo0b",
-      "title": "Bike Fahrer machte alles kaputt",
-      "creator": "Elquaria",
-      "views": 865,
-      "created_at": "2026-12-24T05:03:17Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/samwitch/clip/PoorPoisedMetalTakeNRG-8oVdhUKO86Y_WsyM",
-      "title": "done now",
-      "creator": "Samwitch",
-      "views": 833,
-      "created_at": "2026-12-23T21:19:30Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/mads_frandsen/clip/FlirtyCrazyVultureGOWSkull-jHdUDsS1d7GrjDA2",
       "title": "mads frandsen brækathon",
       "creator": "Mads_Frandsen",
-      "views": 823,
+      "views": 859,
       "created_at": "2026-12-23T21:36:15Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/5opka/clip/TubularMoralTofuMau5-gaBS3wiOIO0u5Coi",
-      "title": "ТОП 5 БАГОВ В ГТА 6",
-      "creator": "5opka",
-      "views": 816,
-      "created_at": "2026-12-24T20:29:17Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/orakeloli/clip/AbstemiousRockyArtichokeVoteYea-So3o70GBO9t1K3LM",
       "title": "Hej sønder",
       "creator": "orakeloli",
-      "views": 722,
+      "views": 818,
       "created_at": "2026-12-24T12:28:35Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/darkviperau/clip/UgliestYawningCaribouDatSheffy-Mt-k2PtY8QQuXVuZ",
-      "title": "wrong way around lksldsksjd",
-      "creator": "DarkViperAU",
-      "views": 693,
-      "created_at": "2026-12-24T00:25:50Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/fibii/clip/PeacefulIgnorantRatFrankerZ-3MuPOW8xswrjk5Xi",
-      "title": "kekse",
-      "creator": "Fibii",
-      "views": 648,
-      "created_at": "2026-12-23T17:30:39Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/samwitch/clip/ShyZealousPizzaGrammarKing-rz1dITqQx9QVYIjx",
-      "title": "Raina",
-      "creator": "Samwitch",
-      "views": 633,
-      "created_at": "2026-12-23T21:15:09Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/elquaria/clip/ElatedMoldyMangoFrankerZ-_xZo4K9e7Dp4p9BM",
       "title": "Dachte GTA ging um Autos klauen und sowas",
       "creator": "Elquaria",
-      "views": 631,
+      "views": 815,
       "created_at": "2026-12-23T23:50:27Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/tvgnobrega/clip/WanderingFlirtyNostrilNotATK-cktyPSx_xyL1VKUd",
-      "title": "Em uma boa hora",
-      "creator": "TvgNobrega",
-      "views": 620,
-      "created_at": "2026-12-23T19:14:37Z",
+      "url": "https://www.twitch.tv/darkviperau/clip/UgliestYawningCaribouDatSheffy-Mt-k2PtY8QQuXVuZ",
+      "title": "wrong way around lksldsksjd",
+      "creator": "DarkViperAU",
+      "views": 752,
+      "created_at": "2026-12-24T00:25:50Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/tvgnobrega/clip/GentleSleepyWheelPeanutButterJellyTime-xmkYGaF_1NwO7EyI",
-      "title": "Roubei o Tank hehehe",
-      "creator": "TvgNobrega",
-      "views": 602,
-      "created_at": "2026-12-23T16:37:03Z",
+      "url": "https://www.twitch.tv/ohlivez/clip/PolishedMiniatureBananaNerfRedBlaster-dnH5Lz_jmiVkKQRN",
+      "title": "Merry Christmas🧑‍🎄| Finishing GTA6 -> Starting 100% After | !Discord (Join The Cord frfr)",
+      "creator": "OhLivez",
+      "views": 589,
+      "created_at": "2026-12-25T04:25:25Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/alinarinrin/clip/JazzyShakingPoultryDansGame-SFwlp5jL3xsWujrk",
-      "title": "сиси",
-      "creator": "AlinaRinRin",
-      "views": 601,
-      "created_at": "2026-12-23T19:15:04Z",
+      "url": "https://www.twitch.tv/salomelons/clip/TenuousDarkCaribouShazBotstix-ZdRTX8Ezm8oNodlm",
+      "title": "Outfit xmas check",
+      "creator": "salomelons",
+      "views": 559,
+      "created_at": "2026-12-24T03:45:07Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/tvgnobrega/clip/SucculentTalentedMartenTooSpicy-fcv3pFMNaKCg1d3f",
-      "title": "Helicoptero que perigo",
+      "url": "https://www.twitch.tv/tvgnobrega/clip/GoldenNiceSquirrelPJSalt-8LU3Ldaw0CInl6mo",
+      "title": "Deu ruim de novo gente que isso desmontou o caminhão",
       "creator": "TvgNobrega",
-      "views": 557,
-      "created_at": "2026-12-23T16:28:49Z",
+      "views": 540,
+      "created_at": "2026-12-25T15:50:08Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/orakeloli/clip/ThirstyAnimatedSkirretBCouch-ueEr9A9fgu6XKAd3",
+      "title": "så der storheds",
+      "creator": "orakeloli",
+      "views": 531,
+      "created_at": "2026-12-24T12:33:43Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/marzzzzy/clip/TawdrySuaveSandwichPJSalt-ueB1OpqMoKEHytzY",
+      "title": "Rough landing",
+      "creator": "Marzzzzy",
+      "views": 452,
+      "created_at": "2026-12-23T23:53:01Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/avery/clip/BombasticDiligentHerdOMGScoots-GMnw8kr6o4FJSNri",
+      "title": "LUCIA NOOOOOOO",
+      "creator": "Avery",
+      "views": 432,
+      "created_at": "2026-12-24T07:43:41Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/darkviperau/clip/LittleNaiveLocustCopyThis-HceZ4gLHijPHgXkD",
+      "title": "Merry Christmas! - Solving GTA 6's Mysteries - Ghost Lady, Unique Pets + Zombie Cat, Human Sacrifice, Candy Fish, Abandoned Cat House",
+      "creator": "DarkViperAU",
+      "views": 401,
+      "created_at": "2026-12-24T22:55:35Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/xiuder_/clip/ShyRichYamRitzMitz-ye0wgVtizjogjhb5",
+      "title": "Tutto regolare,🍆più o meno!",
+      "creator": "Xiuder_",
+      "views": 398,
+      "created_at": "2026-12-24T12:52:31Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/luckychamu/clip/TameRoundFishGrammarKing-uGlhpwELYvI19t_X",
+      "title": "Why is Lucia outside?",
+      "creator": "LuckyChamu",
+      "views": 397,
+      "created_at": "2026-12-24T08:51:36Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK",
+      "title": "Drifting A Helicopter Gone Wrong",
+      "creator": "NolzWanted",
+      "views": 378,
+      "created_at": "2026-12-24T00:24:47Z",
       "permission": "not_verified"
     }
   ]
