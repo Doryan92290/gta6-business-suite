@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:22:35Z",
+  "updated_at": "2026-12-25T06:37:08Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
@@ -7,7 +7,7 @@
       "url": "https://www.twitch.tv/michou/clip/CrypticHandsomeLlamaPeteZarollTie-1eZnC98bIxcUAYmI",
       "title": "FIN 1",
       "creator": "Michou",
-      "views": 6356,
+      "views": 6755,
       "created_at": "2026-12-23T07:55:10Z",
       "permission": "not_verified"
     },
@@ -15,7 +15,7 @@
       "url": "https://www.twitch.tv/michou/clip/HomelyAuspiciousKuduSeemsGood-tEQWl6U_QVdgopQ-",
       "title": "1ERE FIN",
       "creator": "Michou",
-      "views": 3655,
+      "views": 3773,
       "created_at": "2026-12-23T08:25:17Z",
       "permission": "not_verified"
     },
@@ -23,7 +23,7 @@
       "url": "https://www.twitch.tv/michou/clip/DeadWildSpiderBrainSlug-MkIcXk8QwJ90G3Lp",
       "title": "2EME FIN",
       "creator": "Michou",
-      "views": 2722,
+      "views": 2856,
       "created_at": "2026-12-23T08:25:24Z",
       "permission": "not_verified"
     },
@@ -31,23 +31,15 @@
       "url": "https://www.twitch.tv/dark_yosip/clip/KathishWanderingHamburgerVoteNay--F16TCwsYx4hJ00T",
       "title": "夢か現(うつつ)かヨシャパテは今日も夢を見る",
       "creator": "よしぴ",
-      "views": 2344,
+      "views": 2410,
       "created_at": "2026-12-23T16:31:31Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/samwitch/clip/EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq",
-      "title": "everyone has guns",
-      "creator": "Samwitch",
-      "views": 1886,
-      "created_at": "2026-12-23T02:10:14Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/michou/clip/ExquisitePolitePenguinSpicyBoy-6rkVhmducqEf9OAF",
       "title": "FIN 3",
       "creator": "Michou",
-      "views": 1636,
+      "views": 1689,
       "created_at": "2026-12-23T07:55:28Z",
       "permission": "not_verified"
     },
@@ -55,7 +47,7 @@
       "url": "https://www.twitch.tv/vinesauce/clip/RespectfulAffluentPotatoMVGame-7zv-VTInmXQiDFBx",
       "title": "Death by parachute",
       "creator": "Vinesauce",
-      "views": 1431,
+      "views": 1553,
       "created_at": "2026-12-23T21:05:02Z",
       "permission": "not_verified"
     },
@@ -63,7 +55,7 @@
       "url": "https://www.twitch.tv/dark_yosip/clip/EmpathicFantasticSheepTinyFace--AM3YYyzukKmjbcs",
       "title": "あの続きをもう一度",
       "creator": "よしぴ",
-      "views": 1372,
+      "views": 1421,
       "created_at": "2026-12-23T16:28:53Z",
       "permission": "not_verified"
     },
@@ -71,47 +63,31 @@
       "url": "https://www.twitch.tv/stokes/clip/GenerousBigDinosaurTBTacoLeft-uGwtYNuleVnidXmp",
       "title": "WOKESSSS",
       "creator": "Stokes",
-      "views": 1228,
+      "views": 1336,
       "created_at": "2026-12-23T14:05:33Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/nyanners/clip/FlirtyBlightedAppleAMPTropPunch-jJstrkyUa36hSLdo",
-      "title": "faceplant",
-      "creator": "nyanners",
-      "views": 1196,
-      "created_at": "2026-12-23T02:40:13Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/parkenharbor/clip/AliveFunKimchi4Head-LuvysrYMg0m2nqdM",
-      "title": "just a normal interaction",
-      "creator": "parkenharbor",
-      "views": 1101,
-      "created_at": "2026-12-23T01:11:43Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/teawithmandy/clip/HonorableTangibleWaterCurseLit-7fBQ5K1YdKgKrLT2",
       "title": "Perfect landing 😂",
       "creator": "TeaWithMandy",
-      "views": 1028,
+      "views": 1068,
       "created_at": "2026-12-23T07:35:27Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/yourragegaming/clip/WildSpikyAmazonLitFam-tJbvuVTuU7O6yQUB",
-      "title": "wtf 😆😆😆",
-      "creator": "yourragegaming",
-      "views": 997,
-      "created_at": "2026-12-23T03:34:04Z",
+      "url": "https://www.twitch.tv/patstaresat/clip/ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8",
+      "title": "Crazy Talk claims another victim",
+      "creator": "PatStaresAt",
+      "views": 1045,
+      "created_at": "2026-12-24T20:15:16Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/suko/clip/ProductiveGoldenMallardWoofer-CVsstAME9TLFhH1y",
       "title": "HOLY!!!!",
       "creator": "suko",
-      "views": 903,
+      "views": 931,
       "created_at": "2026-12-23T08:50:39Z",
       "permission": "not_verified"
     },
@@ -119,48 +95,72 @@
       "url": "https://www.twitch.tv/staryuuki/clip/AdventurousSpookyDragonYouDontSay-pdC36kXfc8ia6m3g",
       "title": "F YAGO",
       "creator": "Staryuuki",
-      "views": 869,
+      "views": 912,
       "created_at": "2026-12-23T07:06:51Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/staryuuki/clip/PowerfulVivaciousSrirachaCharlieBitMe-K7CBCOT_qScuC4Kk",
-      "title": "TAMBIEN VOLANDO",
-      "creator": "Staryuuki",
-      "views": 839,
-      "created_at": "2026-12-23T04:41:52Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/teawithmandy/clip/WittySilkyBaguetteYouWHY-Y1H3XUC1h92xqPjw",
       "title": "Oops, my bad 😂",
       "creator": "TeaWithMandy",
-      "views": 831,
+      "views": 847,
       "created_at": "2026-12-23T08:13:27Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/zwebackhd/clip/RoundWittyGoshawkFUNgineer-_Qal-rB0D2OVqIs2",
-      "title": "Zwe is an environmentalist",
-      "creator": "zwebackhd",
-      "views": 824,
-      "created_at": "2026-12-23T02:39:15Z",
+      "url": "https://www.twitch.tv/parkenharbor/clip/DarkZanyCarabeefPastaThat-kUbPHnZDulqpzjZD",
+      "title": "LUCIA WHY?",
+      "creator": "parkenharbor",
+      "views": 819,
+      "created_at": "2026-12-24T07:27:56Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/acie/clip/GleamingImpossibleChickenChefFrank-2Wdf2ZAP3gRXleYN",
-      "title": "Papa Audacity down",
-      "creator": "Acie",
-      "views": 775,
-      "created_at": "2026-12-23T02:11:54Z",
+      "url": "https://www.twitch.tv/paigethewitch/clip/AmericanPoorHamPanicBasket-iO9QAgIHBu0Ke5Ha",
+      "title": "Drop And Roll",
+      "creator": "PaigeTheWitch",
+      "views": 781,
+      "created_at": "2026-12-24T00:21:04Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/samwitch/clip/PoorPoisedMetalTakeNRG-8oVdhUKO86Y_WsyM",
+      "title": "done now",
+      "creator": "Samwitch",
+      "views": 780,
+      "created_at": "2026-12-23T21:19:30Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/staryuuki/clip/BlazingBlitheSquidLitty-xR4DHK5L5E6t_aAF",
       "title": "DOS EN UNO",
       "creator": "Staryuuki",
-      "views": 749,
+      "views": 764,
       "created_at": "2026-12-23T06:36:03Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/mads_frandsen/clip/FlirtyCrazyVultureGOWSkull-jHdUDsS1d7GrjDA2",
+      "title": "mads frandsen brækathon",
+      "creator": "Mads_Frandsen",
+      "views": 756,
+      "created_at": "2026-12-23T21:36:15Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/dark_yosip/clip/CrackyRudeButterflyCmonBruh-qDxiLWSanNeIRJjU",
+      "title": "カイキの元へまっすぐに向かうパテ",
+      "creator": "よしぴ",
+      "views": 743,
+      "created_at": "2026-12-23T13:24:52Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/dark_yosip/clip/FragileAbstemiousOrangeHassanChop-vMVPJSBJ3QvRa8Fi",
+      "title": "ボス見てますか？",
+      "creator": "よしぴ",
+      "views": 714,
+      "created_at": "2026-12-24T20:01:07Z",
       "permission": "not_verified"
     }
   ]
