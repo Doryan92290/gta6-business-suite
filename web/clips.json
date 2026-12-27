@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:00:49Z",
+  "updated_at": "2026-12-27T15:28:02Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
@@ -7,87 +7,39 @@
       "url": "https://www.twitch.tv/aryssa614/clip/CovertSaltyRuffNerfBlueBlaster-tjc8HPVxtPwr9X0g",
       "title": "Massive jiggle physics",
       "creator": "Aryssa614",
-      "views": 2744,
+      "views": 3312,
       "created_at": "2026-12-25T18:46:21Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/tvgnobrega/clip/JollyBillowingJaguarSMOrc-5ZrNQ4z9xkh5nlFY",
-      "title": "Capotei o Guicho ruim demais isso hehehe",
-      "creator": "TvgNobrega",
-      "views": 2026,
-      "created_at": "2026-12-25T15:52:07Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/ohnepixel/clip/ModernGleamingDragonfruitTooSpicy-li8tRiQhEb7PaFuI",
       "title": "That was interesting",
       "creator": "ohnePixel",
-      "views": 1995,
+      "views": 2572,
       "created_at": "2026-12-25T19:12:41Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/tvgnobrega/clip/DependableToughMarjoramHoneyBadger-v2tQqn4DUixcjyJf",
-      "title": "TRouxe o carro mas deu ruim de novo",
+      "url": "https://www.twitch.tv/tvgnobrega/clip/JollyBillowingJaguarSMOrc-5ZrNQ4z9xkh5nlFY",
+      "title": "Capotei o Guicho ruim demais isso hehehe",
       "creator": "TvgNobrega",
-      "views": 1633,
-      "created_at": "2026-12-25T15:07:55Z",
+      "views": 2162,
+      "created_at": "2026-12-25T15:52:07Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/tvgnobrega/clip/SwissPowerfulPotJonCarnage-VawTvDvBVcB6xOrK",
       "title": "Caos total vejam isso",
       "creator": "TvgNobrega",
-      "views": 1374,
+      "views": 1390,
       "created_at": "2026-12-25T22:22:41Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/tvgnobrega/clip/OutstandingBlatantCrabTebowing-QXyJnsvE9OVlXrC8",
-      "title": "Bug do Tank",
-      "creator": "TvgNobrega",
-      "views": 1223,
-      "created_at": "2026-12-25T22:23:22Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/tvgnobrega/clip/ResourcefulPunchyPorpoiseOpieOP-Qom5GHLj8yFS5pA-",
-      "title": "Chegamos com o carro nossa ate que enfim uhuhuhuu",
-      "creator": "TvgNobrega",
-      "views": 1197,
-      "created_at": "2026-12-25T15:26:00Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/tvgnobrega/clip/ComfortableColdRaccoonFunRun-VfCMNrTm6pc4SuiQ",
-      "title": "E Caos que Vc quer vem",
-      "creator": "TvgNobrega",
-      "views": 1132,
-      "created_at": "2026-12-25T22:22:59Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/vinesauce/clip/PeacefulColdbloodedEyeballTTours-CPdu_-M3zPj8ZJ0p",
-      "title": "How do I shot parachute",
-      "creator": "Vinesauce",
-      "views": 1120,
-      "created_at": "2026-12-25T18:37:11Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/takamiyarion/clip/SuccessfulPreciousGoatSmoocherZ-JqArVXzJTYU1YdYs",
-      "title": "ロックオン",
-      "creator": "鷹宮リオン_にじさんじ",
-      "views": 1044,
-      "created_at": "2026-12-25T15:04:17Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/lru_rose/clip/LachrymoseSlickLasagnaThunBeast-0M_IvnsoWdoqlmgJ",
       "title": "браток довези",
       "creator": "LRU_ROSE",
-      "views": 1025,
+      "views": 1325,
       "created_at": "2026-12-26T16:42:45Z",
       "permission": "not_verified"
     },
@@ -95,31 +47,79 @@
       "url": "https://www.twitch.tv/berticuss/clip/VibrantBlueKathyTF2John-au5IeoMWuFaz-KVJ",
       "title": "berts custom gun skin",
       "creator": "Berticuss",
-      "views": 1004,
+      "views": 1267,
       "created_at": "2026-12-26T14:58:49Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/tvgnobrega/clip/CrowdedPolishedWormMVGame-P82GaOcxPU1rbTR1",
-      "title": "É uma Maquina + de 200 ja foram aqui ou mais top",
+      "url": "https://www.twitch.tv/vinesauce/clip/PeacefulColdbloodedEyeballTTours-CPdu_-M3zPj8ZJ0p",
+      "title": "How do I shot parachute",
+      "creator": "Vinesauce",
+      "views": 1267,
+      "created_at": "2026-12-25T18:37:11Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/tvgnobrega/clip/OutstandingBlatantCrabTebowing-QXyJnsvE9OVlXrC8",
+      "title": "Bug do Tank",
       "creator": "TvgNobrega",
-      "views": 1002,
-      "created_at": "2026-12-25T23:31:05Z",
+      "views": 1239,
+      "created_at": "2026-12-25T22:23:22Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/tvgnobrega/clip/ResourcefulPunchyPorpoiseOpieOP-Qom5GHLj8yFS5pA-",
+      "title": "Chegamos com o carro nossa ate que enfim uhuhuhuu",
+      "creator": "TvgNobrega",
+      "views": 1211,
+      "created_at": "2026-12-25T15:26:00Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/lru_rose/clip/SteamyCogentPorpoisePastaThat-5GS21gdXeBioOwxj",
+      "title": "ЭЭЭЭЭЭ",
+      "creator": "LRU_ROSE",
+      "views": 1149,
+      "created_at": "2026-12-26T17:50:56Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/tvgnobrega/clip/ComfortableColdRaccoonFunRun-VfCMNrTm6pc4SuiQ",
+      "title": "E Caos que Vc quer vem",
+      "creator": "TvgNobrega",
+      "views": 1143,
+      "created_at": "2026-12-25T22:22:59Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/kiara/clip/RepleteColorfulSeahorseThunBeast-fvTMi2NMHPVoUge-",
+      "title": "The pig is much bigger than the child",
+      "creator": "kiara",
+      "views": 1059,
+      "created_at": "2026-12-26T16:38:27Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/aryssa614/clip/BreakableEncouragingDaikonHeyGirl-55BACK7GrK4Gsb4-",
       "title": "lol",
       "creator": "Aryssa614",
-      "views": 963,
+      "views": 1057,
       "created_at": "2026-12-25T18:41:23Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/tvgnobrega/clip/CrowdedPolishedWormMVGame-P82GaOcxPU1rbTR1",
+      "title": "É uma Maquina + de 200 ja foram aqui ou mais top",
+      "creator": "TvgNobrega",
+      "views": 1010,
+      "created_at": "2026-12-25T23:31:05Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/tvgnobrega/clip/SavoryAverageOrcaBleedPurple-qpFa9HP3n_TrYuAu",
       "title": "Caos e Homens ao Chão",
       "creator": "TvgNobrega",
-      "views": 963,
+      "views": 983,
       "created_at": "2026-12-25T22:45:14Z",
       "permission": "not_verified"
     },
@@ -127,40 +127,40 @@
       "url": "https://www.twitch.tv/tvgnobrega/clip/BoredSparklingPandaDancingBanana-q9GF-iVB4KnbM-ZU",
       "title": "Guerra total só caos",
       "creator": "TvgNobrega",
-      "views": 907,
+      "views": 922,
       "created_at": "2026-12-25T22:22:27Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/lru_rose/clip/SteamyCogentPorpoisePastaThat-5GS21gdXeBioOwxj",
-      "title": "ЭЭЭЭЭЭ",
-      "creator": "LRU_ROSE",
-      "views": 867,
-      "created_at": "2026-12-26T17:50:56Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/takamiyarion/clip/LuckyAdventurousWaffleMrDestructoid-MidiNPvK5OzJMlcd",
-      "title": "困惑",
-      "creator": "鷹宮リオン_にじさんじ",
-      "views": 862,
-      "created_at": "2026-12-25T15:02:45Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/aryssa614/clip/BrightLitigiousApeFunRun-E3z4e2A7zTwdqfyU",
       "title": "admiring art",
       "creator": "Aryssa614",
-      "views": 852,
+      "views": 919,
       "created_at": "2026-12-25T18:18:40Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/kiara/clip/RepleteColorfulSeahorseThunBeast-fvTMi2NMHPVoUge-",
-      "title": "The pig is much bigger than the child",
-      "creator": "kiara",
-      "views": 823,
-      "created_at": "2026-12-26T16:38:27Z",
+      "url": "https://www.twitch.tv/aryssa614/clip/SmellyObliqueSoybeanBudBlast-fKwJ4PuJK6TA3Lkc",
+      "title": "xmas house and xmas dog",
+      "creator": "Aryssa614",
+      "views": 875,
+      "created_at": "2026-12-25T20:29:25Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/gamenem/clip/TriangularChillyJackalHumbleLife-lGCe3-SrCOrgPJxu",
+      "title": "لوسيا هربت من البوليس بذكاء",
+      "creator": "GameNem",
+      "views": 838,
+      "created_at": "2026-12-26T11:17:31Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/aryssa614/clip/NastyVivaciousHamburgerWTRuck-JZubKw2Jl0kctbmp",
+      "title": "New GTA DLC",
+      "creator": "Aryssa614",
+      "views": 822,
+      "created_at": "2026-12-25T18:20:45Z",
       "permission": "not_verified"
     }
   ]
