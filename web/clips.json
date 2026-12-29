@@ -1,53 +1,29 @@
 {
-  "updated_at": "2026-12-29T12:48:23Z",
+  "updated_at": "2026-12-29T22:16:05Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
     {
-      "url": "https://www.twitch.tv/brucedropemoff/clip/CallousWealthyHyenaCorgiDerp-HjDRxQT3HSnBozST",
-      "title": "?",
-      "creator": "BruceDropEmOff",
-      "views": 1425,
-      "created_at": "2026-12-27T20:13:18Z",
-      "permission": "not_verified"
-    },
-    {
       "url": "https://www.twitch.tv/crayator/clip/CrypticSmallDiamondPJSugar-DJspVuEBMeVzbbYL",
       "title": "i used to lick fly screens",
       "creator": "Crayator",
-      "views": 1372,
+      "views": 1598,
       "created_at": "2026-12-29T06:22:53Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/lru_rose/clip/HelpfulOnerousOkapiDogFace-EoneMgE_wXKWOFO5",
-      "title": "голова закружилась",
-      "creator": "LRU_ROSE",
-      "views": 1148,
-      "created_at": "2026-12-27T17:05:22Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/xalisa/clip/UnsightlyDeafFloofPeteZaroll-u9yKv1cjx8BwTLUe",
-      "title": "o",
-      "creator": "xAlisa",
-      "views": 1036,
-      "created_at": "2026-12-27T17:05:49Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/apollolol/clip/OilyBlushingEyeballNotATK-BygF-Pp95VztnYQb",
-      "title": "Reckless ambulacing",
-      "creator": "Apollolol",
-      "views": 958,
-      "created_at": "2026-12-27T15:28:53Z",
+      "url": "https://www.twitch.tv/edybot/clip/ColorfulPiercingSparrowBatChest-StjufuYc1mq68ZtM",
+      "title": "Grinch cut! Dad will never come back for shots!",
+      "creator": "EdyBot",
+      "views": 1449,
+      "created_at": "2026-12-28T04:45:29Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/parkenharbor/clip/VictoriousUgliestSpaghettiBleedPurple-QewJ7664EM2FBQbg",
       "title": "jason splat",
       "creator": "parkenharbor",
-      "views": 944,
+      "views": 1197,
       "created_at": "2026-12-27T23:23:53Z",
       "permission": "not_verified"
     },
@@ -55,79 +31,63 @@
       "url": "https://www.twitch.tv/yayahuz/clip/BombasticCrowdedPanSoBayed-XFfLPmsdhZF0SLDi",
       "title": "QUAL A CHANCE KKKKKKKKKKKKKKKKKKKKK",
       "creator": "yayahuz",
-      "views": 930,
+      "views": 1192,
       "created_at": "2026-12-27T22:57:29Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/xiuder_/clip/GrossHomelyCobblerCharlietheUnicorn-RziutiMcCTEXrjJK",
-      "title": "è successo tutto così in fretta",
-      "creator": "Xiuder_",
-      "views": 879,
-      "created_at": "2026-12-27T12:57:06Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/lru_rose/clip/AstuteSeductiveBatUWot-sy6xJLgVS8wNQW6m",
-      "title": "трюки",
-      "creator": "LRU_ROSE",
-      "views": 852,
-      "created_at": "2026-12-27T17:08:53Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/teawithmandy/clip/RenownedNeighborlyChowderBigBrother-dTS1JFbvOgC4woAf",
-      "title": "boom 💣",
-      "creator": "TeaWithMandy",
-      "views": 849,
-      "created_at": "2026-12-28T08:54:44Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/whatifjulia/clip/SleepyCleverSlothMrDestructoid-bcEOyagqXosN_diB",
       "title": "STRIKE",
       "creator": "WhatifJulia",
-      "views": 838,
+      "views": 1055,
       "created_at": "2026-12-27T23:14:52Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/edybot/clip/ColorfulPiercingSparrowBatChest-StjufuYc1mq68ZtM",
-      "title": "Grinch cut! Dad will never come back for shots!",
+      "url": "https://www.twitch.tv/catsen/clip/ImpartialWealthyButterflyHeyGirl-VIMW1SBKZ2YZXzNU",
+      "title": "Ouch",
+      "creator": "catsen",
+      "views": 992,
+      "created_at": "2026-12-28T06:55:26Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/edybot/clip/AttractiveExcitedPuppyPupper-4nV_V5TmfCSaH2Cx",
+      "title": "Our Sweet Dad",
       "creator": "EdyBot",
-      "views": 819,
-      "created_at": "2026-12-28T04:45:29Z",
+      "views": 985,
+      "created_at": "2026-12-28T04:45:52Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/teawithmandy/clip/RenownedNeighborlyChowderBigBrother-dTS1JFbvOgC4woAf",
+      "title": "boom 💣",
+      "creator": "TeaWithMandy",
+      "views": 879,
+      "created_at": "2026-12-28T08:54:44Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/hiltonerika/clip/ExcitedVainNikudonWow-tCsqLf2y9X-V_5D0",
       "title": "dani apareceu",
       "creator": "hiltonerika",
-      "views": 774,
+      "views": 866,
       "created_at": "2026-12-28T02:13:08Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/lru_rose/clip/YummySquareClipsmomBibleThump-UpNl0MIzizdSVkuO",
-      "title": "щучкой",
-      "creator": "LRU_ROSE",
-      "views": 752,
-      "created_at": "2026-12-27T16:57:08Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/bebahan/clip/PeppyCrepuscularSheepPhilosoraptor-71cy5512t9CbErD-",
-      "title": "The \"thingy\" puzzle, find the right \"key\" fro the lock",
-      "creator": "Bebahan",
-      "views": 718,
-      "created_at": "2026-12-27T13:42:28Z",
+      "url": "https://www.twitch.tv/5opka/clip/FastCleanBattery4Head-NbRu1_sxOZ8Ls5QC",
+      "title": "вот пися кому надо",
+      "creator": "5opka",
+      "views": 850,
+      "created_at": "2026-12-28T18:42:04Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/krysttl/clip/DepressedMiniatureWatercressSoonerLater--0sLasBU1axe6MM6",
       "title": "he had it coming",
       "creator": "krysttl",
-      "views": 662,
+      "views": 758,
       "created_at": "2026-12-28T04:25:54Z",
       "permission": "not_verified"
     },
@@ -135,32 +95,72 @@
       "url": "https://www.twitch.tv/salomelons/clip/MoldyCogentPelicanMVGame-lD-tR6zP3wVyQ6jU",
       "title": "Dress check salome!",
       "creator": "salomelons",
-      "views": 660,
+      "views": 723,
       "created_at": "2026-12-28T04:07:01Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/little_aoi_desu/clip/BumblingIncredulousCoffeeNotLikeThis-PDWI7V9GLbTUpYcG",
-      "title": "今日のばぁあああああ！",
-      "creator": "リトルあおい",
-      "views": 652,
-      "created_at": "2026-12-28T00:41:47Z",
+      "url": "https://www.twitch.tv/yaritaiji/clip/PlumpInquisitiveManateeDatSheffy-rUILRZPPhCMiGn8P",
+      "title": "持論だが、躾に一番効くのは「痛み」だと思う【GTA6】",
+      "creator": "たいじ_たいちゃんねる",
+      "views": 702,
+      "created_at": "2026-12-28T23:25:36Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/fuslie/clip/GracefulSmokyElephantRaccAttack-cM4V9Fx7b4p19CUt",
       "title": "pooped her pants and won't shower",
       "creator": "fuslie",
-      "views": 627,
+      "views": 697,
       "created_at": "2026-12-28T02:50:52Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/edybot/clip/AttractiveExcitedPuppyPupper-4nV_V5TmfCSaH2Cx",
-      "title": "Our Sweet Dad",
-      "creator": "EdyBot",
-      "views": 622,
-      "created_at": "2026-12-28T04:45:52Z",
+      "url": "https://www.twitch.tv/little_aoi_desu/clip/BumblingIncredulousCoffeeNotLikeThis-PDWI7V9GLbTUpYcG",
+      "title": "今日のばぁあああああ！",
+      "creator": "リトルあおい",
+      "views": 669,
+      "created_at": "2026-12-28T00:41:47Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/kandicabri/clip/GorgeousSneakyBarracudaCurseLit-67VazX3-Iiy6Ixht",
+      "title": "Léa qui pousse les PNJ",
+      "creator": "KandiCabri",
+      "views": 620,
+      "created_at": "2026-12-28T04:20:35Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/mahmoojen/clip/ExuberantExpensiveLouseWOOP-RRdQKuyPXIU2Rngb",
+      "title": "que isso",
+      "creator": "MahMoojen",
+      "views": 620,
+      "created_at": "2026-12-27T22:40:37Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/nolzwanted/clip/LongKathishElephantRlyTho-CWKXH7QXr4dwYUYH",
+      "title": "Entering The Multiverse",
+      "creator": "NolzWanted",
+      "views": 592,
+      "created_at": "2026-12-28T16:27:50Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/vinesauce/clip/BelovedNiceWaterStoneLightning-JCCW04C7MLwd6obB",
+      "title": "the perfect escape",
+      "creator": "Vinesauce",
+      "views": 590,
+      "created_at": "2026-12-29T06:56:37Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/pinkgeektv/clip/TrappedFuriousPuffinHotPokket-dYpkJTgseEZyyPMy",
+      "title": "oopso",
+      "creator": "PinkGeekTV",
+      "views": 577,
+      "created_at": "2026-12-28T00:49:32Z",
       "permission": "not_verified"
     }
   ]
