@@ -1,37 +1,53 @@
 {
-  "updated_at": "2026-12-31T06:51:23Z",
+  "updated_at": "2026-12-31T16:31:30Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
     {
+      "url": "https://www.twitch.tv/tminnzy/clip/SmokySarcasticTildeKreygasm-56tdDlu81Y5Zmu7_",
+      "title": "GO FIND YOUR OWN LUCIA 💘",
+      "creator": "Tminnzy",
+      "views": 10317,
+      "created_at": "2026-12-31T03:56:46Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/tminnzy/clip/AgitatedUnsightlyCheeseNotLikeThis--KkgJrp55Thc2yCF",
+      "title": "A TWITCH PARTNER TELLING CHAT NOT TO SUBSCRIBE?🤣",
+      "creator": "Tminnzy",
+      "views": 5874,
+      "created_at": "2026-12-31T06:53:24Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/tminnzy/clip/NurturingVivaciousLettucePeteZaroll-9iLVlYJrMy-UfsKu",
+      "title": "STOP LOOKING AT MY LUCIA LIKE THAT 🤨🫵",
+      "creator": "Tminnzy",
+      "views": 5666,
+      "created_at": "2026-12-31T07:39:56Z",
+      "permission": "not_verified"
+    },
+    {
       "url": "https://www.twitch.tv/squeezie/clip/AffluentBelovedLobsterTakeNRG-tMva_oJvPWDSUnOV",
       "title": "Michou aurait mérité",
       "creator": "Squeezie",
-      "views": 3024,
+      "views": 4836,
       "created_at": "2026-12-29T20:54:40Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/vinesauce/clip/BelovedNiceWaterStoneLightning-JCCW04C7MLwd6obB",
-      "title": "the perfect escape",
-      "creator": "Vinesauce",
-      "views": 1376,
-      "created_at": "2026-12-29T06:56:37Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/julien/clip/RespectfulSmilingLapwingArsonNoSexy-dhF-icB77jAWXHb3",
-      "title": "Watch clip to save streak",
-      "creator": "julien",
-      "views": 1359,
-      "created_at": "2026-12-29T23:32:38Z",
+      "url": "https://www.twitch.tv/catsen/clip/AgitatedRudeCarrotMau5-IBoyD4isYPLf-sBH",
+      "title": "MY GAYDAR WAS RIGHT!!",
+      "creator": "catsen",
+      "views": 1763,
+      "created_at": "2026-12-30T05:14:22Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/realkatieb/clip/RespectfulCharmingCocoaBatChest-XsjKc0Llx5U7-xi9",
       "title": "what eyes?",
       "creator": "RealKatieB",
-      "views": 1324,
+      "views": 1724,
       "created_at": "2026-12-30T19:18:56Z",
       "permission": "not_verified"
     },
@@ -39,47 +55,31 @@
       "url": "https://www.twitch.tv/samwitch/clip/FineCheerfulDeerItsBoshyTime-7skbB8eF2GOPMRJg",
       "title": "not lingering",
       "creator": "Samwitch",
-      "views": 1298,
+      "views": 1461,
       "created_at": "2026-12-30T06:25:37Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/vegetta777/clip/KathishComfortableToothDxAbomb-1xsSXCtqOdpCQXS_",
-      "title": "JAJAJAJAJAJ",
-      "creator": "VEGETTA777",
-      "views": 1252,
-      "created_at": "2026-12-29T16:15:52Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/catsen/clip/AgitatedRudeCarrotMau5-IBoyD4isYPLf-sBH",
-      "title": "MY GAYDAR WAS RIGHT!!",
-      "creator": "catsen",
-      "views": 1230,
-      "created_at": "2026-12-30T05:14:22Z",
+      "url": "https://www.twitch.tv/julien/clip/RespectfulSmilingLapwingArsonNoSexy-dhF-icB77jAWXHb3",
+      "title": "Watch clip to save streak",
+      "creator": "julien",
+      "views": 1441,
+      "created_at": "2026-12-29T23:32:38Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/vinesauce/clip/WimpyVastHippoPrimeMe-H4itXwVX3CM8rEyW",
       "title": "KARMA",
       "creator": "Vinesauce",
-      "views": 1228,
+      "views": 1408,
       "created_at": "2026-12-30T06:44:12Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/yavanah__/clip/FastEnthusiasticWalrusHeyGuys-TVPPBut11CMfZDSh",
-      "title": "séance acrobatie",
-      "creator": "Yavanah__",
-      "views": 1019,
-      "created_at": "2026-12-29T19:26:38Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/fibii/clip/SpeedyGlutenFreeAniseTBTacoLeft-g7O14o6Dv4ngJ017",
       "title": "Augen aufmachen",
       "creator": "Fibii",
-      "views": 933,
+      "views": 1135,
       "created_at": "2026-12-29T18:18:19Z",
       "permission": "not_verified"
     },
@@ -87,31 +87,47 @@
       "url": "https://www.twitch.tv/maximilian_dood/clip/SteamyAcceptableClamCharlieBitMe-_EUuxVI65DA8yfB1",
       "title": "Perfect cut",
       "creator": "Maximilian_DOOD",
-      "views": 874,
+      "views": 1131,
       "created_at": "2026-12-30T11:14:20Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/kwoli/clip/OpenWildSproutAMPEnergy-HcJvSfHBsKg3CwxL",
+      "title": "its the right thing to do",
+      "creator": "Kwoli",
+      "views": 1116,
+      "created_at": "2026-12-30T13:37:03Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/yavanah__/clip/FastEnthusiasticWalrusHeyGuys-TVPPBut11CMfZDSh",
+      "title": "séance acrobatie",
+      "creator": "Yavanah__",
+      "views": 1095,
+      "created_at": "2026-12-29T19:26:38Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/nyanners/clip/BlueCarelessCoyoteOMGScoots-3SRK8-pSJsX88lEe",
       "title": "What was I saying?",
       "creator": "nyanners",
-      "views": 817,
+      "views": 1063,
       "created_at": "2026-12-30T03:02:19Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/peter/clip/OddDullSpindleLeeroyJenkins-BTpFc5ZX3Ez0EeQy",
-      "title": "Peter GTA 6 moment",
-      "creator": "Peter",
-      "views": 779,
-      "created_at": "2026-12-29T08:45:04Z",
+      "url": "https://www.twitch.tv/catsen/clip/SoftOptimisticNeanderthalMrDestructoid-2ZPK_FXTIjvt-Zi4",
+      "title": "Yeah, sure I'm emotionally intelligent",
+      "creator": "catsen",
+      "views": 1029,
+      "created_at": "2026-12-30T08:05:02Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/vinesauce/clip/WealthyGracefulChimpanzeeVoHiYo-8J25yQrwzejDyIu5",
       "title": "Strike!",
       "creator": "Vinesauce",
-      "views": 732,
+      "views": 888,
       "created_at": "2026-12-30T06:43:56Z",
       "permission": "not_verified"
     },
@@ -119,48 +135,32 @@
       "url": "https://www.twitch.tv/samwitch/clip/NaiveHorribleSheepCoolStoryBro-ur-FonhFGwL9fHob",
       "title": "drone per-vert",
       "creator": "Samwitch",
-      "views": 719,
+      "views": 804,
       "created_at": "2026-12-30T06:24:02Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/kwoli/clip/OpenWildSproutAMPEnergy-HcJvSfHBsKg3CwxL",
-      "title": "its the right thing to do",
-      "creator": "Kwoli",
-      "views": 710,
-      "created_at": "2026-12-30T13:37:03Z",
+      "url": "https://www.twitch.tv/thinknerd/clip/ExpensiveProudKumquatTinyFace-jNG-DZXXxuaO0RZm",
+      "title": "loIlo ghosta thinknerd perche è un IeccacuIo",
+      "creator": "thinknerd",
+      "views": 790,
+      "created_at": "2026-12-29T21:42:34Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/urs_toko/clip/YummyAbrasiveStarlingPanicBasket-pVoWemApcoep2TRO",
+      "title": "最後の敬礼",
+      "creator": "とおこ",
+      "views": 750,
+      "created_at": "2026-12-30T18:02:12Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/alcapoutee/clip/SquareFrailDogBatChest-uE1PC_aJoFsoHeNK",
       "title": "Il faut foncer, pas de quartier !",
       "creator": "Alcapoutee",
-      "views": 676,
+      "views": 728,
       "created_at": "2026-12-30T00:09:40Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/catsen/clip/SoftOptimisticNeanderthalMrDestructoid-2ZPK_FXTIjvt-Zi4",
-      "title": "Yeah, sure I'm emotionally intelligent",
-      "creator": "catsen",
-      "views": 658,
-      "created_at": "2026-12-30T08:05:02Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/lru_rose/clip/AdventurousPerfectPoxPJSugar-P_NlcDP9sMZQ7lmR",
-      "title": "трюк",
-      "creator": "LRU_ROSE",
-      "views": 584,
-      "created_at": "2026-12-30T18:28:45Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/chrismelberger/clip/ObliqueWimpyDumplingsRiPepperonis-HMackzVmjVBLIvhe",
-      "title": "chrismelmoo",
-      "creator": "chrismelberger",
-      "views": 559,
-      "created_at": "2026-12-30T00:50:28Z",
       "permission": "not_verified"
     }
   ]
