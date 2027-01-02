@@ -1,21 +1,13 @@
 {
-  "updated_at": "2027-01-01T22:20:29Z",
+  "updated_at": "2027-01-02T06:47:24Z",
   "description": "Twitch API discovery metadata; view counts at detection only. No clip has been cleared for redistribution.",
   "game": "Grand Theft Auto VI",
   "clips": [
     {
-      "url": "https://www.twitch.tv/tminnzy/clip/SmokySarcasticTildeKreygasm-56tdDlu81Y5Zmu7_",
-      "title": "GO FIND YOUR OWN LUCIA 💘",
-      "creator": "Tminnzy",
-      "views": 12062,
-      "created_at": "2026-12-31T03:56:46Z",
-      "permission": "not_verified"
-    },
-    {
       "url": "https://www.twitch.tv/tminnzy/clip/NurturingVivaciousLettucePeteZaroll-9iLVlYJrMy-UfsKu",
       "title": "STOP LOOKING AT MY LUCIA LIKE THAT 🤨🫵",
       "creator": "Tminnzy",
-      "views": 6809,
+      "views": 7210,
       "created_at": "2026-12-31T07:39:56Z",
       "permission": "not_verified"
     },
@@ -23,7 +15,7 @@
       "url": "https://www.twitch.tv/tminnzy/clip/AgitatedUnsightlyCheeseNotLikeThis--KkgJrp55Thc2yCF",
       "title": "A TWITCH PARTNER TELLING CHAT NOT TO SUBSCRIBE?🤣",
       "creator": "Tminnzy",
-      "views": 6468,
+      "views": 6671,
       "created_at": "2026-12-31T06:53:24Z",
       "permission": "not_verified"
     },
@@ -31,23 +23,15 @@
       "url": "https://www.twitch.tv/oladyofdeatho/clip/AgileRoughSproutBCouch-idqz75Hh859URBbE",
       "title": "|18+| What Will We Get Into Tonight!| Happy New Years Eve",
       "creator": "oLadyofDeatho",
-      "views": 1711,
+      "views": 1960,
       "created_at": "2027-01-01T05:00:59Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/vei/clip/PeppyBlightedLapwingDeIlluminati-cq-fqKuC-26K8fnR",
-      "title": "Mr counter",
-      "creator": "vei",
-      "views": 1485,
-      "created_at": "2026-12-31T17:32:15Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/dojacattington/clip/CrackyGoodTofuDuDudu-HdJymKNtEeX_b03k",
       "title": "dojaaaaa",
       "creator": "dojacattington",
-      "views": 1415,
+      "views": 1842,
       "created_at": "2027-01-01T00:39:11Z",
       "permission": "not_verified"
     },
@@ -55,112 +39,128 @@
       "url": "https://www.twitch.tv/sashagrey/clip/PowerfulEphemeralYakinikuDoggo-0NOMINi2myfyCp9g",
       "title": "HAPPY NEW YEAR! STILL SICK... GTA DAY 14 CHPT 4 @SASHAGREY || !PATREON",
       "creator": "sashagrey",
-      "views": 1333,
+      "views": 1796,
       "created_at": "2027-01-01T03:33:45Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/salomelons/clip/RamshackleSillyWallabyHassanChop-hdCBIdgtH3LOUwZi",
-      "title": "Outfit check JESSICA RABBIT",
-      "creator": "salomelons",
-      "views": 849,
-      "created_at": "2026-12-31T03:34:24Z",
+      "url": "https://www.twitch.tv/tvgnobrega/clip/UglySassyOctopusKAPOW-rE0Liki8890spU-y",
+      "title": "Ta pegando kkkk o cara se apavorou sozinhooo",
+      "creator": "TvgNobrega",
+      "views": 1790,
+      "created_at": "2027-01-01T16:48:36Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/vei/clip/PeppyBlightedLapwingDeIlluminati-cq-fqKuC-26K8fnR",
+      "title": "Mr counter",
+      "creator": "vei",
+      "views": 1621,
+      "created_at": "2026-12-31T17:32:15Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/shuzhon/clip/ShortImpossibleChickpeaBuddhaBar-9Qj1a15V-JI31VmW",
+      "title": "Moving Forward",
+      "creator": "shuzhon",
+      "views": 1159,
+      "created_at": "2027-01-01T05:54:26Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/sashagrey/clip/BusyThirstyElephantHeyGuys-dyLTPPW3im7WA4Um",
       "title": "HAPPY NEW YEAR! STILL SICK... GTA DAY 14 CHPT 4 @SASHAGREY || !PATREON",
       "creator": "sashagrey",
-      "views": 810,
+      "views": 1065,
       "created_at": "2027-01-01T03:59:08Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/shuzhon/clip/YawningPiliableCaribouLitFam-NcGxTQdBMihuoOsr",
+      "title": "Worth a Watch",
+      "creator": "shuzhon",
+      "views": 1055,
+      "created_at": "2027-01-01T05:03:42Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/epicvoyages/clip/BigColdQueleaPeteZarollTie-O0A17VVAPjHibBO2",
+      "title": "Happy New Year | 1st Stream of the year | Gta 6 | Let's have some fun",
+      "creator": "EpicVoyages",
+      "views": 992,
+      "created_at": "2027-01-02T00:53:51Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/jynxzi/clip/HotSaltyCroquetteDBstyle-BPvvKB6KWmqQUTQl",
+      "title": "Jynxzi boat trip",
+      "creator": "Jynxzi",
+      "views": 987,
+      "created_at": "2027-01-01T13:51:56Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/erobb221/clip/ProtectiveHealthyGrassOpieOP-oRbsW1Rppl0D0yAK",
       "title": "Erobb understands why Emily doesn't want to show up",
       "creator": "erobb221",
-      "views": 799,
+      "views": 943,
       "created_at": "2027-01-01T01:31:02Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/english_ben/clip/ColdSpikySowPoooound-Kj-W08W2bXDKjo7v",
-      "title": "Speedrunner Relationship Advice",
-      "creator": "English_Ben",
-      "views": 784,
-      "created_at": "2026-12-31T14:34:54Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/staryuuki/clip/TenaciousFairLobsterBlargNaut-u49fZqZBSrSHHgQU",
       "title": "SE DIO A ELLA MISMA",
       "creator": "Staryuuki",
-      "views": 759,
+      "views": 902,
       "created_at": "2026-12-31T07:20:47Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/kyootbot/clip/CallousEagerChinchillaPMSTwin-eYncB6nzOcOH41RE",
-      "title": "free leather, OW OW OWW",
-      "creator": "kyootbot",
-      "views": 692,
-      "created_at": "2026-12-31T01:21:25Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/erobb221/clip/ManlyPhilanthropicNarwhalKappaClaus-tILUni2TvddoI2il",
-      "title": "Emily might clean up Erobb's house after his party",
-      "creator": "erobb221",
-      "views": 632,
-      "created_at": "2027-01-01T01:39:38Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/nolzwanted/clip/GeniusFunFiddleheadsAliens-f6yJrFQ6Giv3B_sT",
-      "title": "In the POOL 🥹😱",
-      "creator": "NolzWanted",
-      "views": 621,
-      "created_at": "2026-12-31T23:56:50Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/dojacattington/clip/ThoughtfulConsiderateTomatoWoofer-CwY9itYKInZ1Hwnk",
-      "title": "Happy New Year",
-      "creator": "dojacattington",
-      "views": 612,
-      "created_at": "2027-01-01T00:45:06Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/nyanners/clip/ComfortableBlitheLardEleGiggle-d0_IXNwRmLLawYAG",
-      "title": "discarded",
-      "creator": "nyanners",
-      "views": 592,
-      "created_at": "2026-12-30T23:21:42Z",
-      "permission": "not_verified"
-    },
-    {
-      "url": "https://www.twitch.tv/zombey/clip/EndearingSillyLegTebowing-M1Y8tK28ntMXi6Fb",
-      "title": "Zombey stiebt am strassen schuld",
-      "creator": "Zombey",
-      "views": 525,
-      "created_at": "2026-12-31T16:44:49Z",
+      "url": "https://www.twitch.tv/english_ben/clip/ColdSpikySowPoooound-Kj-W08W2bXDKjo7v",
+      "title": "Speedrunner Relationship Advice",
+      "creator": "English_Ben",
+      "views": 837,
+      "created_at": "2026-12-31T14:34:54Z",
       "permission": "not_verified"
     },
     {
       "url": "https://www.twitch.tv/catsen/clip/SassyMushyPineappleOSfrog-z3RTGB9Ck5EdlrFi",
       "title": "this clip was made so catsen would see it, no other reason",
       "creator": "catsen",
-      "views": 499,
+      "views": 798,
       "created_at": "2027-01-01T05:13:40Z",
       "permission": "not_verified"
     },
     {
-      "url": "https://www.twitch.tv/vei/clip/SpoopyFitGoatAMPEnergyCherry-ZSi-kQCHblVfn_7b",
-      "title": "No way",
-      "creator": "vei",
-      "views": 485,
-      "created_at": "2026-12-31T17:18:20Z",
+      "url": "https://www.twitch.tv/erobb221/clip/ManlyPhilanthropicNarwhalKappaClaus-tILUni2TvddoI2il",
+      "title": "Emily might clean up Erobb's house after his party",
+      "creator": "erobb221",
+      "views": 745,
+      "created_at": "2027-01-01T01:39:38Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/dojacattington/clip/ThoughtfulConsiderateTomatoWoofer-CwY9itYKInZ1Hwnk",
+      "title": "Happy New Year",
+      "creator": "dojacattington",
+      "views": 722,
+      "created_at": "2027-01-01T00:45:06Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/nolzwanted/clip/GeniusFunFiddleheadsAliens-f6yJrFQ6Giv3B_sT",
+      "title": "In the POOL 🥹😱",
+      "creator": "NolzWanted",
+      "views": 668,
+      "created_at": "2026-12-31T23:56:50Z",
+      "permission": "not_verified"
+    },
+    {
+      "url": "https://www.twitch.tv/zombey/clip/EndearingSillyLegTebowing-M1Y8tK28ntMXi6Fb",
+      "title": "Zombey stiebt am strassen schuld",
+      "creator": "Zombey",
+      "views": 583,
+      "created_at": "2026-12-31T16:44:49Z",
       "permission": "not_verified"
     }
   ]
